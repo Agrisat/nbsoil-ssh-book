@@ -1,0 +1,27 @@
+# Fundamentals of sensing for soil health
+
+The evaluation of soil health involves observing and diagnosing soil conditions across space. Soil health depends not only on edaphic and geological properties but also on land use (agriculture, forestry, urban, mining, etc.). Because the type and intensity of use can strongly influence how soil conditions change, this observation and diagnosis must also be repeated over time.
+
+The preservation of soil integrity and its prudent use are recurring themes in environmental planning. As management paradigms evolve towards holistic, multifunctional approaches, comprehensive knowledge of the territory, including an inventory of its resources and their spatial distribution, becomes an indispensable tool for decision-making and policy design. Geographic Information Systems (GIS) play a fundamental role in mapping this knowledge and making it available to decision-makers. The agroforestry sector, like many other sectors linked to environmental and territorial dynamics, has been profoundly transformed by geomatic technologies.
+
+![Geographic Information System (GIS). Source: https://gisgeography.com/what-is-gis/.](images/image4.png){width="55%" #fig-geographic-information-system}
+
+A wide range of sensors has been developed to observe soil conditions. They provide continuous, geolocated, quantitative data in space and time that support decision-making and help to move from subjective to evidence-based management. Integrating georeferenced sensor data into digital tools facilitates their interpretation and is therefore very useful for soil advisors to improve the monitoring of soil health.
+
+Data collected by sensors are complex and need appropriate processing before they can be used to assess soil status. The advantages and disadvantages of each tool should be weighed carefully before using it, so that the task is carried out effectively in terms of quality, time and cost. Ready-to-use products, which provide pre-processed data and practical information, simplify data acquisition and interpretation. However, even among the many sensors and processed remote sensing products available, the choice must match the requirements of each application. Identifying the most suitable technical characteristics of remote sensing data for the spectral and geometric characterisation of soils is therefore crucial for soil advisors.
+
+To interpret sensor data, it is necessary to understand their specifications, accuracy and limitations. Data processing and mathematical models, such as statistical models or machine learning algorithms, make it possible to interpret the data collected and to predict changes in the soil environment. Combining sensor data with other sources, such as weather forecasts and historical records, helps to validate and contextualise the readings (see the soil monitoring workflow below).
+
+![Soil monitoring workflow.](images/image8.jpg){width="100%" #fig-soil-monitoring-workflow}
+
+Equipping advisors with knowledge of sensing techniques and data interpretation is therefore an important step towards a better understanding of the soil properties of a given area. By understanding the types of sensors, their capabilities and how to select and use them effectively, advisors can make informed decisions that improve productivity, sustainability and profitability on the basis of NBS criteria. This is the main objective of the course. In Level 1 you will:
+
+1.  become aware of the types of data that sensors provide and of the importance of remote sensing tools for monitoring soil and crop health;
+
+2.  gain a foundational understanding of the sensors and platforms used in soil and crop health monitoring;
+
+3.  learn how to select the most suitable sensors and services for a given purpose, knowing their potential and limitations;
+
+4.  discover the ready-to-use products available and how the information they provide is interpreted.
+
+Level 1 lays the foundations for Level 2, where you will learn how to acquire, process and interpret sensor data, including time series, and for Level 3, where you will integrate information from different sensors and use models. Together, they will enable you to make informed, NBS-based decisions and to support the planning and design of operations according to standardised and reproducible workflows.

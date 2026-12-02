@@ -1,0 +1,304 @@
+# Data integration
+
+Soil monitoring involves collecting various types of data to assess soil health, fertility, and environmental impact. However, data from different sources can be inconsistent or incomplete. Data integration and modelling help combine and analyse this information effectively, leading to better decision-making.
+
+## What is data integration?
+
+Soil data integration is the process of combining information from multiple sources --- such as ground sensors, UAVs (drones), satellites, and laboratory analyses --- into a single, unified dataset. This integration improves accuracy and decision-making by leveraging the strengths of each data source:
+
+-   **Ground sensors** provide real-time, highly accurate measurements (e.g. moisture, pH), but they cover small areas.
+
+-   **UAV imagery** offers very high-resolution images at the plot level.
+
+-   **Satellite data** gives regular, wide-scale observations suitable for monitoring large regions over time.
+
+-   **Field surveys and lab tests** add detailed chemical and physical soil characteristics (e.g. organic matter, contamination).
+
+By merging these datasets, land managers and farmers can detect soil degradation earlier, optimise resource use, and make informed decisions based on a fuller picture of the soil system.
+
+### Data fusion techniques
+
+To integrate and extract meaningful insights from multi-source datasets, various fusion approaches are used:
+
+-   **Interpolation** (e.g. Kriging, IDW): transform sparse point data into continuous surface maps.
+
+-   **Layer stacking**: combine raster datasets into multi-band images (e.g. stacking NDVI from UAVs with soil moisture maps from sensors).
+
+-   **Multivariate analysis**: Use statistical models to explore relationships between layers.
+
+-   **Machine Learning**: train models (e.g. Random Forests, Neural Networks) to predict soil health indicators using integrated data from multiple sources.
+
+-   **Bayesian Data Fusion**: combine datasets probabilistically, incorporating uncertainty into predictions.
+
+These techniques are crucial for applications such as land degradation assessment, crop suitability mapping, and precision agriculture.
+
+## Data compatibility and challenges
+
+Soil data integration faces several obstacles:
+
+-   **Different formats**: CSV, GeoTIFF, shapefiles, JSON, etc.
+
+-   **Unit inconsistencies**: e.g. Celsius vs. Kelvin, mg/kg vs. ppm.
+
+-   **Temporal misalignment**: different sampling frequencies.
+
+-   **Spatial discrepancies**: different coordinate reference systems (CRS) and resolutions.
+
+-   **Collection variability**: differences in sensor calibration, field methods, or lab procedures.
+
+**[Solutions include]{.underline}**
+
+-   **Data standardisation** by converting units and harmonising metadata.
+
+-   **Preprocessing workflows**: cleaning, transforming, and normalising raw data.
+
+-   **Using interoperable formats** with the help of platforms and schemas such OGC standards or ISO metadata.
+
+## Spatial data integration
+
+Coordinate reference systems and georeferencing were introduced in Chapter 3; this section explains how to bring layers from different sources into a common reference.
+
+The importance of spatial reference coordinate systems cannot be overlooked in agricultural data integration. A spatial coordinate system ensures that all spatial data layers align correctly, preventing positional errors when combining information from different sources. Without a common spatial reference, inconsistencies in mapping soil properties, crop health indices, and environmental features can arise, leading to inaccurate analysis and decision-making. Geographic Coordinate Systems (GCS) and Projected Coordinate Systems (PCS) play vital roles in determining how data is represented on the Earth\'s surface. The choice of projection impacts measurements such as distance, area, and direction, which are critical for agricultural applications. Properly defining and converting coordinate systems allows for seamless integration of satellite imagery, UAV data, and ground-based sensor data, ensuring spatial accuracy and consistency across all datasets. This standardisation ultimately enhances the reliability of agricultural models, making spatial analysis more precise and reliable.
+
+Spatial coordinate reference systems (CRS) can be classified into different categories based on their function and scope. Local coordinate systems use an arbitrary reference point, typically for small-scale applications like farm plots or construction sites. These systems are useful for relative positioning but lack global consistency. In contrast, absolute coordinate systems use fixed references, such as latitude and longitude to ensure global accuracy and consistency in spatial analysis.
+
+Geographic and cartographic coordinate systems further refine spatial representation. Geographic coordinate systems (GCS) define locations using latitude and longitude on a three-dimensional model of the Earth, such as the widely used WGS84 (World Geodetic System 1984). These systems are essential for global mapping and satellite navigation. Cartographic, or projected coordinate systems (PCS), convert the Earth\'s curved surface into a two-dimensional representation using projections like UTM and Lambert Conformal Conic, making them suitable for detailed regional and local mapping with minimal distortion.
+
+To integrate spatial data accurately, all layers must share the same Coordinate Reference System (CRS). The spatial datasets are often referenced using Coordinate Reference System (CRS) identifiers, commonly designated by EPSG codes (from the registry created by the European Petroleum Survey Group and now maintained by IOGP). These numerical codes correspond to specific coordinate systems and projections, ensuring compatibility between GIS applications and datasets. For example, EPSG:4326 refers to WGS84, a global standard for latitude and longitude, while EPSG:32633 represents UTM Zone 33N. Proper CRS selection and transformation are crucial for accurate spatial data integration, allowing seamless interoperability between different geospatial sources and technologies.
+
+To ensure spatial consistency across datasets, GIS data often needs to be reprojected and resampled to a common CRS. Reprojection involves transforming spatial data from one CRS to another, which can be achieved using GIS software such as QGIS, ArcGIS, or the GDAL library, which can also be scripted in Python (e.g. rasterio) or R (e.g. terra). This process ensures that different datasets align correctly and maintain accuracy in spatial analysis. Resampling, on the other hand, is essential for adjusting the spatial resolution of raster datasets when integrating imagery from various sources. Common resampling methods include nearest neighbour, bilinear interpolation, and cubic convolution, each serving specific purposes depending on the data type and required precision. By properly reprojecting and resampling GIS data, analysts can improve the compatibility of spatial datasets, enhancing their usability for soil and crop applications.
+
+Integrating spatial datasets ensures geographic alignment across sources. This includes:
+
+-   **Georeferencing**: assigning spatial coordinates to data points.
+
+-   **Coordinate Reference Systems (CRS)**: aligning datasets to a common CRS such as WGS84 or UTM.
+
+-   **Projection transformations**: converting spatial data to a unified reference frame.
+
+-   **Spatial resolution harmonisation**: resampling or aggregating raster layers to a common grid size.
+
+These steps are essential for producing reliable composite maps and enabling spatial overlay analysis.
+
+## Temporal data integration
+
+Integrating and harmonising temporal data is as crucial as spatial data integration while working in environmental resources management. Temporal harmonisation ensures that datasets collected at different times align properly for accurate analysis and decision-making. With various data sources such as satellite imagery, UAV observations, ground sensors, and historical cartographic records, achieving consistency in time is essential for effective monitoring and prediction of soil and crop dynamics.
+
+Temporal coordinate systems provide a standardised way to reference time in geospatial datasets. Just as spatial reference systems ensure location accuracy, temporal coordinate systems define how timestamps are recorded and interpreted. These systems can follow absolute time references, such as UTC (Coordinated Universal Time) or local time zones, ensuring synchronisation across different datasets. Some common temporal coordinate systems include:
+
+-   **UTC (Coordinated Universal Time)**: a globally accepted time standard used in most geospatial applications.
+
+-   **GPS Time**: used in Global Positioning System (GPS) applications, GPS time started on January 6, 1980, and does not account for leap seconds.
+
+-   **Unix Time (Epoch Time)**: the number of milliseconds or seconds elapsed since January 1, 1970 (Unix epoch), commonly used in computing and geospatial databases.
+
+-   **TAI (International Atomic Time)**: a high-precision time standard used in scientific applications, running continuously without leap seconds.
+
+-   **Local Time Zones**: time systems adjusted for specific geographic locations, often used for regional datasets.
+
+Proper use of time standards is necessary to prevent misalignment when integrating information from multiple sources, such as satellite passes, UAV flights, and in-situ sensor measurements.
+
+Just like spatial alignment, time alignment is critical when integrating data from sensors, UAVs, and satellites. One of the major challenges in temporal data harmonisation is dealing with inconsistent observation intervals and missing data. Different sensors and platforms collect data at varying frequencies, leading to temporal gaps that can hinder comprehensive analysis. For instance, satellite observations may be available every few days or weeks, while ground-based sensors provide real-time or hourly measurements. To bridge these gaps, temporal interpolation techniques are used to estimate missing values and create a continuous time series for analysis.
+
+Temporal interpolation methods include linear interpolation, spline interpolation, and machine-learning-based approaches. Linear interpolation estimates values between known observations by assuming a constant rate of change, while spline interpolation provides smoother transitions between data points. Advanced machine-learning models can also predict missing values based on historical trends and multi-source correlations, improving accuracy in long-term agricultural monitoring.
+
+By ensuring temporal harmonisation, advisors can generate more reliable insights into soil/vegetation dynamics, soil moisture behaviours, and environmental changes. Combining temporal harmonisation with spatial consistency allows for more precise modelling of agricultural systems, leading to improved yield predictions, resource optimisation, and sustainable land management strategies. Proper integration of time-referenced data enhances decision-support systems, making them more robust for real-time monitoring and forecasting applications in precision agriculture.
+
+Temporal integration aligns datasets collected at different time intervals, durations, or frequencies. Key components include:
+
+-   **Time coordinate systems**: unifying timestamp formats (e.g. ISO 8601).
+
+-   **Time-series alignment**: matching or resampling time steps across datasets.
+
+-   **Gap-filling and interpolation**: estimating missing values using statistical or model-based methods.
+
+-   **Temporal granularity**: aggregating hourly data into daily/weekly means for comparative analysis.
+
+This harmonisation allows for coherent trend detection and temporal modelling across sources.
+
+### Quiz: data integration {.unnumbered}
+
+Which data source provides the broadest spatial coverage for soil monitoring?
+
+A\) UAV imagery.
+
+B\) Laboratory analysis.
+
+C\) Satellite data.
+
+D\) Soil sensors.
+
+***Correct: C)***
+
+Why is integrating ground and satellite data useful in agriculture?
+
+A\) It reduces hardware costs.
+
+B\) It allows skipping fieldwork.
+
+C\) It balances local precision with regional coverage.
+
+D\) It makes data analysis unnecessary.
+
+***Correct: C)***
+
+### Practical activity: comparing data sources (about 1 hour) {.unnumbered}
+
+**Task:** provide students with a table listing UAV, satellite, sensor, and lab data (*Excel file: Practical Activity (\~ 1 Hour) - Compare data sources*).
+
+-   Based on the data samples provided (UAV, satellite, sensor, and lab), match each data type to its strength and limitation. Use evidence from the datasets to support your reasoning.
+
++---------------+--------------------------------------------------------------------------+----------------------------------------------------------------------------+
+| **Data type** | **Observed strength**                                                    | **Observed limitation**                                                    |
++===============+==========================================================================+============================================================================+
+| UAV (Drone)   | Very high spatial resolution; flexible deployment over small areas       | Limited coverage; weather-dependent; requires manual operation             |
++---------------+--------------------------------------------------------------------------+----------------------------------------------------------------------------+
+| Satellite     | Wide area coverage; consistent revisit times; useful for classification  | Lower resolution; cloud interference; less detail for small-scale analysis |
++---------------+--------------------------------------------------------------------------+----------------------------------------------------------------------------+
+| Ground sensor | Real-time continuous data; precise moisture readings at different depths | Only covers specific points; needs maintenance; no spatial overview        |
++---------------+--------------------------------------------------------------------------+----------------------------------------------------------------------------+
+| Lab analysis  | Detailed chemical composition; high accuracy                             | Time-consuming; expensive; not scalable for large areas                    |
++---------------+--------------------------------------------------------------------------+----------------------------------------------------------------------------+
+
+-   Using your analysis of the data types, choose the most suitable combination of sources for each of the following use cases: irrigation management, erosion detection, and land-use planning. You may select one or more data types per case. Justify your choices based on the nature of the task, data resolution, coverage, and practicality.
+
++--------------------------+-------------------------------------------+
+| **Use case**             | **Recommended data sources**              |
++==========================+===========================================+
+| Irrigation management    | UAV + ground sensor                       |
++--------------------------+-------------------------------------------+
+| Erosion detection        | Satellite + UAV                           |
++--------------------------+-------------------------------------------+
+| Land-use planning        | Satellite + Lab analysis                  |
++--------------------------+-------------------------------------------+
+
+**Output**: submit a 1-page table and rationale (Moodle assignment or forum).
+
+1.  **What is one of the main challenges when integrating data from different sources?**
+
+A\) Data are often in vector format only.
+
+B\) All datasets use the same coordinate system.
+
+C\) Sensors collect data in different units and formats.
+
+D\) Ground data are always more accurate.
+
+***Correct answer: C)***
+
+2.  **Which of the following is a spatial inconsistency?**
+
+A\) Missing attribute data.
+
+B\) NDVI values in decimals.
+
+C\) Two layers using different CRS.
+
+D\) Temperature values in Celsius.
+
+::: {.callout-tip collapse="true"}
+## Show answer
+
+Correct: C)
+
+:::
+
+3.  **What does EPSG:4326 refer to?**
+
+A\) UTM projection.
+
+B\) WGS84 geographic coordinates.
+
+C\) Local farm coordinate system.
+
+D\) Satellite altimetry model.
+
+***Correct: B)***
+
+4.  **Which method helps align rasters of different resolutions?**
+
+A\) Buffering.
+
+B\) Geocoding.
+
+C\) Resampling.
+
+D\) Digitisation.
+
+***Correct: C)***
+
+5.  **What is the main purpose of reprojection in GIS?**
+
+A\) Increase image resolution.
+
+B\) Adjust spatial data to a common coordinate system.
+
+C\) Reduce data file size.
+
+D\) Create 3D models
+
+***Correct: B)***
+
+### Practical activity: reprojecting and resampling (about 2 hours) {.unnumbered}
+
+**Task:** provide two rasters with different projections and resolutions (e.g. 30m and 10m).
+
+-   Use QGIS to reproject both rasters to UTM Zone 32N.
+
+-   Resample both rasters to 10m using bilinear interpolation.
+
+-   Overlay to verify alignment.
+
+-   Export and submit new files and one map screenshot.
+
+### Practical activity: fixing a data mismatch (about 1.5 hours) {.unnumbered}
+
+**Task:** provide 3 soil data layers.
+
+-   Raster NDVI in EPSG:3857.
+
+-   Point moisture data in WGS84 (EPSG:4326).
+
+-   Polygon land use in UTM Zone 32N.
+
+**Goal:**
+
+-   Reproject all to a common CRS (e.g. EPSG:32632).
+
+-   Submit screenshots of the corrected layers aligned in QGIS.
+
+-   Reflect on what was wrong and how it was fixed.
+
+6.  **What is a common method for filling gaps in time series data?**
+
+A\) Spatial overlay.
+
+B\) Buffering.
+
+C\) Temporal interpolation.
+
+D\) Georeferencing.
+
+***Correct: C)***
+
+7.  **Why is temporal harmonisation important?**
+
+A\) It speeds up satellite downloads
+
+B\) It helps align observations from different times for analysis
+
+C\) It changes time zones to UTC
+
+D\) It improves spatial resolution.
+
+***Correct answer: B)***
+
+### Practical activity: temporal alignment of NDVI and soil moisture (about 2 hours) {.unnumbered}
+
+**Task:** provide monthly NDVI rasters and daily soil moisture data for 6 months.
+
+-   Aggregate the daily data to monthly averages (QGIS or Excel).
+
+-   Create a two-line chart comparing NDVI and moisture trends.
+
+-   Submit the chart and a short reflection (100--150 words): "What do you notice?"

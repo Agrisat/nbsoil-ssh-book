@@ -1,0 +1,228 @@
+# Spatial and temporal analysis
+
+## Spatial analysis
+
+Spatial analysis is the process of examining data with a geographic component --- data that's linked to a place on Earth. In soil monitoring, it is essential for understanding how soil properties, environmental conditions, and human activities vary across geographic areas. Spatial analysis in Geographic Information Systems (GIS), involves using spatial data, such as satellite imagery, UAV outputs, LiDAR data, and ground sensor measurements, to analyse patterns, relationships, and trends across geographic area.
+
+The main steps and methods involved in spatial analysis are:
+
+### Data collection and preparation
+
+-   **Data Types**. Spatial data in GIS comes in two primary formats:
+
+    -   **Vector data**: represents geographic features like points, lines, and polygons (e.g. roads, rivers, boundaries).
+
+    -   **Raster data**: represents data in grid format, often used for continuous data like the elevation, temperature, and land cover.
+
+-   **Data Sources**. Spatial data can come from satellite imagery (e.g. Sentinel, Landsat), GPS data, UAVs, LiDAR, or data collected by ground sensors.
+
+It is often needed ensuring that spatial data is correctly formatted, accurate, and aligned with the study\'s requirements. For this task a data pre-processing is required and may involve tasks like: reprojection, i.e. converting data to a common coordinate system or data cleaning, i.e. removing errors or irrelevant features.
+
+### Basic spatial analysis operations
+
+Some of the fundamental GIS spatial analysis techniques include:
+
+-   **Buffering**: creating a zone around a feature, such as a 1 km radius around a river, to evaluate impacts or risk areas.
+
+-   **Overlay**: combining multiple spatial layers (e.g. overlaying land use data with flood zones to assess vulnerability) to find relationships.
+
+-   **Proximity analysis**: identifying features within a certain distance from another feature (e.g. finding fields within 500 m of a watercourse).
+
+-   **Clipping**: cutting out a portion of a dataset within a specified area of interest (e.g. clipping a soil map to a farm boundary).
+
+-   **Spatial interpolation**: estimating unknown values (e.g. soil moisture) from known points using methods like Kriging or Inverse Distance Weighting (IDW).
+
+-   **Hotspot & Network analysis**: identifying clusters of activity (e.g. disease outbreaks, urban growth) or optimising routes in transport and logistics.
+
+-   **Spatial Statistics**: exploring spatial autocorrelation and modelling relationships through spatial regression.
+
+📍 *These tools are available in QGIS and other GIS platforms like ArcGIS or Google Earth Engine.*
+
+### Advanced spatial analysis techniques
+
+Spatial interpretation allows for detailed understanding of phenomena such as soil degradation, erosion, or vegetation stress. By combining soil moisture maps with NDVI or other vegetation indices (e.g. SWI, VCI), users can evaluate land health, ecosystem resilience, and the effectiveness of reforestation or agricultural practices.
+
+It also supports:
+
+-   **Change detection** (e.g. urban expansion, deforestation).
+
+-   **Risk mapping** (e.g. flood zones, drought-prone areas).
+
+-   **Precision agriculture** and **forest management** through vegetation monitoring, biomass estimation, and irrigation planning.
+
+These methods allow more complex analysis and modelling. For example, spatial Interpolation tools estimate values at unsampled locations based on sampled data points. This can be used in environmental studies, for example, to predict air quality in unsampled locations. While geospatial modelling combining multiple spatial analysis operations in a model to predict outcomes, such as land suitability for construction or agricultural development.
+
+Other advanced analysis are the hotspot analysis, that try to identify areas where certain events (e.g. crimes, diseases) occur at higher-than-expected rates; or the network analysis that aims at assessing transportation or utility networks (e.g. finding the shortest path between two locations or optimising delivery routes). Additionally, another important advanced toolset is the spatial statistics. They explore statistical properties of geographic data, such as spatial autocorrelation (the degree to which nearby locations share similar values) and spatial regression models.
+
+### Geospatial analysis tools in GIS software
+
+Various GIS software and packages provide the previous mentioned spatial analysis tools. Some of the most popular GIS software are:
+
+-   **ArcGIS**: a comprehensive GIS platform that offers tools for spatial analysis such as buffers, overlays, geostatistics, spatial statistics, and network analysis.
+
+-   **QGIS**: an open-source GIS tool that provides similar functionality to ArcGIS, including spatial analysis tools like clipping, buffering, and geoprocessing tools.
+
+```{=html}
+<!-- -->
+```
+-   **PostGIS**: a spatial extension for PostgreSQL databases, enabling powerful spatial analysis on large datasets.
+
+-   **Google Earth Engine**: cloud platform for large-scale spatial analysis using satellite data.
+
+-   **Google Earth Pro**: desktop tool for geospatial visualisation and analysis.
+
+### Visualisation of results
+
+Once spatial analysis is completed, visualising the results is key to understanding and communicating insights. Visualisation techniques include: (a) thematic maps, i.e. displaying specific data like population density or land use on a map. (b) Heat maps: Highlighting areas with high concentrations of a certain attribute. (c) 3D Visualisation: Displaying data in three dimensions (e.g. terrain models or building heights). (d) Interactive Maps: Allowing users to interact with the map, zooming in and out, and clicking on features to get more information.
+
+Finally, spatial analysis in GIS allows users to understand patterns, relationships, and trends across geographic spaces, enabling better decision-making. Whether it\'s simple proximity analysis or complex predictive modelling, GIS tools provide a wide range of techniques to answer critical questions in diverse fields.
+
+## Temporal analysis
+
+In Level 2, we covered key temporal concepts such as trend detection, seasonality, cycles, and anomalies. In this level, we will apply those concepts to real data using geospatial tools.
+
+Temporal analysis evaluates how soil properties and environmental variables change over time. With time-series data (e.g. NDVI from satellites, sensor logs), you can track **trends** (e.g. long-term decline in vegetation), detect **seasonality** (e.g. crop cycles) or identify **anomalies** (e.g. sudden droughts). It is a key method for understanding how data trends evolve over time and for forecasting future values based on historical patterns. In GIS, time series analysis is often used to study temporal changes in geographic features, such as land use, population, weather patterns, or environmental factors.
+
+👩‍💻 *In QGIS, the Temporal Controller lets you animate time-stamped layers. Google Earth Pro also shows historical imagery.*
+
+**Some common techniques and methods used in time series analysis include:**
+
+-   **Smoothing**: reducing noise and revealing trends or patterns by applying techniques like moving averages or exponential smoothing.
+
+    -   **Simple Moving Average (SMA)**: calculates the average of data points over a specified time period, smoothing short-term fluctuations.
+
+    -   **Exponential Smoothing**: gives more weight to recent observations while still considering past data.
+
+-   **Trend analysis**: identifying and modelling long-term directional changes in the data. Linear regression is often used for this.
+
+-   **Seasonal decomposition**: breaking down the time series data into its seasonal, trend, and residual components (often through the decomposition method like STL -- Seasonal and Trend decomposition using LOESS).
+
+-   **Autoregressive (AR) Models**: used to model time series data by using its own previous values to predict future points.
+
+-   **Fourier Transform**: used for identifying periodic cycles in data, especially when there\'s a complex seasonal pattern.
+
+-   **Forecasting**: using historical time series data to predict future values. The forecasting models range from simpler ones like moving averages to more sophisticated models like ARIMA or machine learning approaches.
+
+-   **Anomaly detection**: identifying unusual spikes or drops in time series data that do not follow the expected patterns.
+
+### Data harmonisation and interpolation
+
+-   **Data harmonisation** is essential when working with datasets collected at different intervals. It aligns time series to a common temporal scale.
+
+-   **Temporal interpolation** estimates missing values by leveraging trends in adjacent data points.
+
+In this framework, visualisation of temporal data is pivotal to interpreting complex temporal dynamics. For this task there are many common visualisation techniques like:
+
+-   **Line graphs**: displays changes over time as a continuous line to show trends and patterns.
+
+-   **Seasonal plots**: shows cyclical patterns, especially for seasonal data.
+
+-   **Heatmaps**: displays data on a grid with colour gradients to show temporal changes.
+
+-   **Box plots**: shows the spread and distribution of data over time to identify outliers.
+
+-   **Animated maps**: reveals changes over time in spatial context through animated maps or graphs (e.g. changes in land cover over decades).
+
+Time series analysis is a powerful tool for examining data that changes over time. It allows for identifying trends, predicting future values, and understanding underlying patterns in both spatial and temporal contexts. With the help of statistical software, GIS tools, and machine learning models, time series analysis can be applied across various fields like soil and vegetation monitoring and planning.
+
+Several tools and software platforms are commonly used for time series analysis, ranging from statistical software to specialised GIS tools.
+
+-   **R**: packages like forecast, tseries, xts, zoo. Particularly useful for modelling, forecasting, and performing decomposition of time series data
+
+-   **Python**: libraries like pandas, statsmodels, prophet.
+
+-   ArcGIS and QGIS: equipped with tools for time-aware spatial data. ArcGIS provides tools such as Time Series Mapping, Space-Time Pattern Mining and Geostatistical Analyst; QGIS includes the Temporal Controller (since version 3.14, replacing the former TimeManager plugin) for visualising and analysing temporal data in a geographic context.
+
+-   Google Earth Engine: a cloud-based platform for large-scale spatial analysis, including time-series analysis of satellite imagery and other remote sensing data to explore long-term environmental changes and trends.
+
+### Practical applications and exercises
+
+Exercises may include:
+
+-   Working with spatial layers of varying resolutions to assess how resolution impacts analytical outcomes.
+
+-   Interpolating sparse field data to generate continuous soil maps.
+
+-   Using overlays to analyse the correlation between land cover types and erosion-prone zones.
+
+By combining spatial and temporal analysis, users can gain a comprehensive understanding of environmental systems, monitor land degradation, plan sustainable land use, and support precision agriculture. These techniques are central to modern geospatial intelligence and essential for data-driven decision-making in both public policy and private sector applications.
+
+### Quiz: spatial and temporal analysis {.unnumbered}
+
+1.  **What does "buffering" mean in spatial analysis?**
+
+A\) Enhancing image resolution.
+
+B\) Creating zones around features.
+
+C\) Merging two rasters.
+
+D\) Normalising attribute tables.
+
+***Correct answer: B)***
+
+2.  **Which spatial analysis method estimates values at unsampled locations?**
+
+A\) Overlay analysis
+
+B\) Clipping
+
+C\) Interpolation
+
+D\) Proximity analysis
+
+***Correct answer: C)***
+
+### Practical activity: interpolated soil moisture map (about 1.5--2 hours) {.unnumbered}
+
+**Task:** load a provided point layer with soil moisture values.
+
+-   Apply IDW and then Kriging.
+
+-   Compare results using symbology.
+
+-   Submit:
+
+    -   A PDF export of both maps.
+
+    -   A reflection (max 150 words): "Which interpolation gave smoother results and why?"
+
+3.  **Which of the following methods helps estimate missing values over time?**
+
+A\) Spline or linear interpolation.
+
+B\) Kriging.
+
+C\) Buffering.
+
+D\) Spectral matching.
+
+***Correct answer: A)***
+
+4.  **Which tool in QGIS helps visualise time-based changes?**
+
+A\) Raster calculator.
+
+B\) Attribute table.
+
+C\) Temporal Controller.
+
+D\) Vector styling.
+
+***Correct answer: C)***
+
+### Practical activity: NDVI change over time (about 2--3 hours) {.unnumbered}
+
+**Task:** load 3--5 NDVI raster files for different months (provided dataset) and activate the Temporal Controller.
+
+-   Use Zonal Statistics or Raster Calculator to extract average NDVI per month
+
+-   Export data and create a line graph showing NDVI trend
+
+-   Submit:
+
+    -   NDVI time-series chart
+
+    -   3 screenshots from QGIS
+
+    -   Short reflection: "Is there evidence of vegetation stress or seasonality?"

@@ -1,0 +1,9 @@
+body { font-family: Times, "Liberation Sans", sans-serif; line-height: 1.45; }
+h1, h2, h3 { color: #2c8486; }
+figure { text-align: center; margin: 1em 0; }
+figcaption, .figure-caption { font-size: 0.85em; font-style: italic; color: #505050; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; font-size: 0.8em; width: 100%; }
+td, th { border: 1px solid #bfbfbf; padding: 3px 5px; vertical-align: top; }
+th { background: #F6E9F4; }
+.callout { border-left: 4px solid #2c8486; padding: 0.4em 0.8em; margin: 1em 0; background: #F9F1F8; }

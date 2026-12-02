@@ -1,0 +1,371 @@
+# Data processing
+
+Data processing plays a vital role in soil monitoring because raw data collected from sensors and weather stations is often imperfect and difficult to interpret. Without proper processing, this information can be noisy, incomplete, or inconsistent, which may lead to wrong conclusions. By carefully cleaning, organising, and transforming data, we can turn these raw measurements into reliable insights that help farmers, scientists, and environmental managers make better decisions about soil health, water use, and crop growth. In other words, good data processing is the bridge between gathering information and understanding what it really means for the land.
+
+## Drone data processing
+
+Drones help us collect data to study soil properties. At first, the process might seem very technical, but today's software can often handle many steps with just one click. Still, the way we prepare and store data is very important. Good preparation ensures that soil analysis is reliable. For example, if we want to measure soil erosion (by calculating volumes), data must be geometrically accurate. Also, to calculate indices like NDVI or NDRE, radiometric and spectral accuracy are crucial.
+
+### Data preparation
+
+Before raw drone data can be effectively used for analysis, several potential issues must be addressed. Firstly, data may be affected by noise, which refers to unwanted distortions caused by environmental factors such as wind during the flight. To mitigate noise, digital filters and other techniques are employed to extract the true signal.
+
+Secondly, radiometric correction is a critical step that ensures the light information captured in the images is accurate. This process is fundamental for calculating vegetation indices such as NDVI and NDRE, as well as for maintaining consistency when comparing data acquired at different times. Radiometric correction may involve using calibration panels (attached to many multispectral cameras) or using the readings of downwelling-light (sunlight) sensors to reflect true surface characteristics.
+
+Geometric correction further refines the data by aligning the images with real-world coordinates, using the drone's GPS data alongside detailed digital elevation models and ground control points. This alignment is crucial for applications like soil erosion studies, where precise measurements, such as soil volumes, are essential; even slight misalignments can lead to significant errors. Such errors accumulate in later steps. Additionally, orthorectification techniques are often applied to create maps from stitched images correlated to the land surface.
+
+Finally, lens distortion compensation addresses optical imperfections inherent in every camera. Modern lenses, particularly wide-angle variants, can introduce distortions such as barrel or pincushion distortion. By employing specialised calibration techniques and algorithms that model the lens characteristics, these distortions are effectively minimised.
+
+### Handling missing data and assessing data quality
+
+In many real-world scenarios, parts of the data may be missing due to technical limitations, adverse weather, or signal loss during transmission. Such gaps can create discontinuities in spatial coverage and may compromise the accuracy of subsequent analyses if not properly addressed.
+
+To overcome this challenge, interpolation methods are widely applied. Missing parts of images can be filled synthetically with \'hole-filling\' algorithms, although the information generated may not be reliable. Later in the workflow (e.g. after calculating NDVI), techniques such as kriging or inverse distance weighting (IDW) estimate missing values from the spatial correlation with neighbouring data points or pixels.
+
+In the context of time-series data, linear interpolation or more advanced time-series modelling approaches can be utilised to fill temporal gaps effectively. Beyond interpolation, filtering and smoothing techniques are implemented to reduce random fluctuations and eliminate outliers that could distort the overall analysis. Automated error detection systems further contribute to data quality by identifying and removing implausible measurements, such as negative soil moisture values or anomalous reflectance levels, which may result from sensor malfunctions or external interference.
+
+### Data normalisation and transformation
+
+Drone data often come with values that vary significantly in scale, which can complicate direct comparisons across different datasets or even within the same dataset over time. To address this challenge, normalisation and transformation techniques are employed to standardise the data, making it easier to analyse and interpret.
+
+One common method is Min-Max Scaling, which transforms data values into a consistent range, typically between 0 and 1, ensuring that no single variable disproportionately influences the analysis.
+
+An example of normalisation is calculation of the most popular vegetation index -- NDVI. By normalising the difference between near-infrared (NIR) and red reflectance by their sum, NDVI provides a reliable measure of vegetation health. The resulting NDVI values typically range from -1 to 1, with values closer to 1 indicating vigorous, healthy vegetation, and lower or negative values suggesting stressed vegetation, bare soil, or non-vegetated surfaces.
+
+In cases where data values span several orders of magnitude---as is often observed in measurements of soil salinity or reflectance---a logarithmic transformation can be applied to compress the range of values, thus facilitating easier analysis. These normalisation techniques not only improve the internal consistency of the dataset but also lay a solid foundation for the application of advanced machine learning and artificial intelligence algorithms.
+
+### Storing the data
+
+Effective data storage is important for ensuring long-term accessibility and utility of the information acquired by drones. Organising the data in a planned scheme allows for efficient access, usage, comparison over time, and integration with other datasets for complex analysis.
+
+Imagery should be stored in a well-structured file system where each image is accompanied by detailed metadata. This metadata should include critical details such as the date, time, weather conditions, type of data, and the specific aerial vehicle (drone) used during data collection. Such record-keeping is important for establishing a historical archive, which enables researchers to track changes in environmental conditions, soil properties, and vegetation health over extended periods.
+
+Furthermore, this organised approach facilitates long-term comparative studies and trend analyses, essential for monitoring the health of agricultural plantations or natural ecosystems. In addition to raw images, the processed results, such as classified vector files that delineate various soil zones, must be stored in a manner that ensures they are easily retrievable and interpretable.
+
+Implementing a robust data management system, possibly leveraging modern database solutions or cloud-based storage with advanced indexing and search capabilities, is critical for handling large volumes of data efficiently. Such a system not only supports current analytical needs but also ensures the data remain a valuable resource for future studies, decision-making processes, and sustainable environmental management practices.
+
+**Summary**
+
+In summary, while the process of handling drone data for soil monitoring might seem complex, modern software often simplifies many tasks. The key is to prepare data carefully to ensure both geometric accuracy (important for volume calculations like erosion) and radiometric/spectral accuracy (critical for calculating vegetation indices). This careful preparation, combined with proper data storage, paves the way for using advanced AI algorithms to further enhance soil analysis.
+
+### Quiz: drone data processing {.unnumbered}
+
+1.  **What is the main reason for preparing drone data?**
+
+A\) To make pretty pictures.
+
+B\) To ensure reliable soil analysis.
+
+C\) To fly the drone better.
+
+D\) To change the weather.
+
+***Correct answer: B***
+
+2.  **What does geometric correction do?**
+
+A\) Makes images more colourful.
+
+B\) Aligns images with the real-world terrain.
+
+C\) Removes clouds from images.
+
+D\) Increases the drone's battery life.
+
+***Correct answer: B***
+
+3.  **Why is radiometric correction important?**
+
+A\) It brightens images.
+
+B\) It fixes light information so we can compare data over time.
+
+C\) It adjusts the drone's flight path.
+
+D\) It organises data into folders.
+
+***Correct answer: B***
+
+4.  **How should photo data be stored?**
+
+A\) Randomly on the computer.
+
+B\) In an organised folder with details like date, time, and weather.
+
+C\) In one large file without any details.
+
+D\) It does not need to be stored.
+
+***Correct answer: B***
+
+5.  **What benefit does normalising data provide?**
+
+A\) It makes data easier to compare.
+
+B\) It helps the drone fly faster.
+
+C\) It changes the view of the map.
+
+D\) It increases the resolution of the camera.
+
+***Correct answer: A***
+
+## Satellite data processing
+
+Raw satellite data must be cleaned and prepared before analysis. Unlike drone data, most of this work is done by the data providers, who distribute products at different processing levels. The user\'s main tasks are to choose the right product level, to screen images for clouds and other artefacts, and to handle the resulting data gaps.
+
+**Corrections applied by the providers**
+
+Radiometric corrections compensate for detector imperfections (dark signal, defective pixels, noise) and convert digital numbers into physical values (radiance or reflectance). Geometric corrections (orthorectification) use the satellite\'s orbit and attitude data, ground control points and a digital elevation model to project each pixel onto its correct position on the Earth\'s surface. Atmospheric corrections remove the effect of gases and aerosols to obtain surface (bottom-of-atmosphere) reflectance. For Sentinel-2, all three corrections are already applied in the Level-2A product (see below), so users rarely need to perform them; the processing details are documented on the Copernicus SentiWiki.
+
+**Clouds, shadows and other artefacts**
+
+Clouds, cloud shadows, haze and dust are the main source of error in optical images. Images with extensive cloud cover are usually discarded, and the remaining cloudy pixels are masked out using the cloud masks or scene classification layers distributed with the products (for example, the Sentinel-2 Level-2A Scene Classification Layer, which flags clouds, shadows, water, snow and vegetation). Radar (Sentinel-1) images are not affected by clouds and can fill gaps in cloudy regions.
+
+**Missing data and data quality**
+
+Masking clouds creates gaps in spatial coverage and in time series, which may compromise later analyses and make near-real-time monitoring difficult. As with drone data, gaps can be filled by spatial interpolation or, more commonly for satellite time series, by temporal interpolation and smoothing between cloud-free dates. When interpreting the values of a field, two further sources of error should be considered: mixed pixels at field borders, which combine the signal of the field with that of roads, hedges or neighbouring plots and should be excluded (for example, by applying an inner buffer to the field boundary); and the signal of other objects within the field, such as weeds or bare patches, which can alter index values. Plotting the time series of a field and comparing complete (interior) pixels with border pixels is a good way to detect these effects.
+
+**Accessing the data**
+
+Sentinel data can be searched, visualised and downloaded free of charge from the Copernicus Data Space Ecosystem (https://dataspace.copernicus.eu), whose Copernicus Browser also computes indices and simple statistics online. Cloud platforms such as Google Earth Engine (https://earthengine.google.com) allow large time series to be processed without downloading the data, and web GIS tools developed for advisors (such as the NBSOIL GIS tool) provide ready-to-use indices for individual plots.
+
+**Which sensor for which surface?**
+
+Optical, radar and thermal data provide complementary biophysical information. Optical bands and vegetation indices describe the state of vegetation and bare soil; radar backscatter is sensitive to soil moisture and surface roughness and to the structure of urban areas; and thermal data provide surface temperature for vegetation, soil and urban surfaces (see the table in Section 7.3).
+
+Earth observation satellites provide digital images with information about the properties of the Earth\'s surface, such as the amount of electromagnetic radiation coming from it, elevation, temperature, and other data. As described in Chapter 5, a digital image is a matrix or grid in which each square in the grid (the scan area) is represented by a point on the screen (a pixel), which is the smallest unit of information that can be identified in an image.
+
+Each scan area is assigned a number that corresponds to the amount of radiation and depends on the equipment\'s ability to distinguish variations. The numerical value of each square in the matrix is transferred to the corresponding pixel with the appropriate coordinates (x, y) for GIS mapping and subsequent spatial analysis. Once the sensor records have been digitised, they can be used for analysis and comparison with other images and maps, as shown in Chapter 7.
+
+In addition to georeferencing, raw satellite images undergo the radiometric, geometric and atmospheric corrections explained above. Providers apply these corrections, but it is still necessary to screen the images and discard those affected by clouds.
+
+An example is the processing chain of Sentinel-2, which produces the following product levels:
+
+-   Level-0 products are compressed raw data containing all the information needed to generate all processing levels in subsequent levels.
+
+-   Level-1A products are uncompressed raw data with co-registered spectral bands and accompanying complementary data.
+
+-   Level-1B products are radiometrically corrected images in radiance values. The physical geometric model is refined using available Earth control points and added to the product, but not applied at this processing level.
+
+-   Level-1C products, based on a process that uses a digital terrain model, provide orthoimages in the WGS84 UTM coordinate system in the zone corresponding to the geographical location, with digital levels corresponding to apparent reflectance values at the top of the atmosphere (TOA, Top-Of-Atmosphere reflectance), and with sub-pixel multispectral registration. Cloud and land/water masks are included in the product.
+
+-   Level-2A products are an evolution of Level-1C, as atmospheric corrections are applied to provide orthoimages with digital levels expressed in real reflectance values at the surface level (BOA, Bottom-Of-Atmosphere reflectance). The product includes a classification map that completes the following classes: clouds, cloud shadows, vegetation, soil/deserts, water, snow, etc.
+
+Satellite files are usually accompanied by text files, generally ASCII, which include metadata on the acquisition of information. The metadata contain a significant amount of information for extracting information from the scene, such as the name of the satellite and sensor, scene identifier (ID), date of acquisition and processing of the scene, number of passes and rows, and projection, as well as information on the sun\'s azimuth angle, sun elevation, distance from Earth to the Sun, available bands, and spatial and radiometric resolution of each band.
+
+### Satellite data formats and distribution
+
+The usual format for satellite images is raster format, one of the most used formats in geographic information systems. This format divides images into regular cells (grids or pixels), which constitute the basic unit of spatial analysis.
+
+There is a wide variety of formats that support raster information, the most common being GeoTIFF/TIFF, JPEG 2000 (JP2), JPG, ECW, MrSID, JP2, IMG, BIL, GRID and ASC. This diversity is explained by the different capacity to store data in pixels, also known as bit depth per pixel, which influences how information is represented. The higher the bit depth, the greater the range of values that can be included in the files. Each of these formats can store a certain number of values in each pixel (or digital levels). Digital images often contain digital values between 0 and 255 (digital levels), which correspond exactly to the capacity of 1 byte on a computer. 1-bit stores two colours and therefore two values; 8 bits store 256 colour values. At higher levels, 16 bits hold more than 65,000 values, and 24 bits allow you to work with 16 million colours. For example, images provided as Sentinel-2 Level-1C (TOA) and Level-2A (BOA) products are provided with a radiometric resolution of 12 bits. The geographical area they cover is 100 km x 100 km and they occupy an average storage volume of 600 MB and 800 MB, respectively.
+
+Formats such as JPG, GIF or PNG usually store 8-bit pixels: they hold a limited range of values but take up little space. Sentinel-2 Level-1C and Level-2A products are distributed in JPEG 2000 (JP2) format. GeoTIFF files can store integer or floating-point values of up to 32 or 64 bits per band, offering a much greater range at the expense of larger files; compression (e.g. lossless compression in Cloud-Optimised GeoTIFFs, or wavelet formats such as ECW) helps to reduce file size.
+
+## Soil sensor and weather station data processing
+
+Soil sensors and nearby weather stations provide essential real-time data for soil monitoring by measuring variables such as soil moisture, temperature, salinity, rainfall, humidity, and solar radiation. Although these measurements are often considered "direct" data, their usefulness depends greatly on how well the data is processed, cleaned, and interpreted.
+
+### Data preparation
+
+Raw data collected from soil and weather sensors is often noisy and messy due to hardware issues, environmental interference, or temporary malfunctions. Preparing this data before analysis involves several key steps:
+
+-   **Signal filtering**: time series data from soil sensors can include sudden spikes or drops caused by connectivity glitches or transient noise. Applying digital filters like moving averages or low-pass filters helps smooth these anomalies.
+
+-   **Calibration and scaling**: each sensor must be calibrated to convert raw signals (e.g. voltage or resistance) into meaningful physical units, such as volumetric water content. Proper calibration is critical for comparing data from multiple sensors.
+
+-   **Unit harmonisation**: since different sensors may report data in different units (e.g. °F vs. °C, or inches vs. millimetres), converting to standardised units ensures consistency across datasets.
+
+### Handling missing data and assessing data quality
+
+Even the best sensors can produce missing or faulty readings due to power interruptions, disconnections, or transmission failures. Handling these gaps and verifying data quality are essential steps:
+
+-   **Interpolation techniques**: small gaps in time series data can be filled using linear interpolation. This means estimating missing values by drawing a straight line between the known data points before and after the gap. For example, if soil moisture readings at 10 AM and 12 PM are 0.2 and 0.6 respectively, the missing value at 11 AM would be estimated as 0.4, halfway between the two.
+
+-   **Quality control flags**: modern sensors often provide reliability flags for each measurement. These flags help identify suspicious values that should be removed or flagged during processing.
+
+-   **Outlier detection**: automated systems can identify extreme values outside normal ranges, such as soil moisture readings over 100% or unrealistic temperature spikes, which likely indicate errors.
+
+-   **Environmental cross-checks**: comparing sensor data against environmental conditions can detect faulty readings. For example, a sudden drop in soil moisture without any corresponding heat or wind event may signal sensor malfunction.
+
+### Data normalisation and transformation
+
+After cleaning and validation, data often require normalisation and transformation to be comparable across different sensors, locations, and timeframes:
+
+-   **Time synchronisation**: aligning timestamps from soil sensors and weather stations is vital for accurately correlating related measurements, such as rainfall events and soil moisture changes.
+
+-   **Standardisation**: variables like soil moisture or temperature can be standardised using methods such as z-scores or min-max scaling to enable comparison across datasets.
+
+    -   **Min-Max scaling method**: *Normalised value = (x - min) / (max - min)*
+
+where x is the original data point, and min and max are the minimum and maximum values in the dataset. This rescales all values to fit between 0 (minimum) and 1 (maximum), making it easier to compare data from different sensors or locations.
+
+-   **Index creation**: derived indicators, like a drought stress index combining soil moisture, temperature, and radiation data, can provide more insightful metrics.
+
+-   **Temporal aggregation**: high-frequency data (e.g. hourly) can be resampled to daily or weekly averages to facilitate trend analysis and integration with other data sources.
+
+-   **Anomaly detection and transformation**: comparing current readings against long-term averages helps identify unusual conditions useful for early warnings in agriculture.
+
+### Storing the data
+
+Proper data storage ensures that valuable soil and weather information is preserved and accessible for long-term monitoring:
+
+-   **Structured databases**: sensor data should be stored with clear time stamps, labelled variables, and units to support efficient querying and integration with spatial analysis platforms.
+
+-   **Metadata tagging**: including metadata such as sensor type, calibration details, installation depth, sampling frequency, and location is essential for correct data interpretation.
+
+-   **Backup and cloud access**: redundant, cloud-based storage systems help prevent data loss and enable remote access and automated ingestion pipelines.
+
+-   **Integration readiness:** data formats should be compatible with analysis tools and support spatial-temporal tagging for easy combination with satellite or drone data.
+
+**Summary**
+
+Although soil and weather sensor data are collected directly from the field, they still require careful processing to be meaningful. Calibration, synchronisation, quality checks, and transformation techniques all play a role in turning raw values into useful insights. With structured storage and integration, these data can complement satellite and drone observations, providing a richer and more accurate view of soil health and environmental conditions.
+
+### Quiz: sensor and weather station data processing {.unnumbered}
+
+**What is the main reason for calibrating soil sensors?**
+
+A\) To make them waterproof.
+
+B\) To convert raw signals into meaningful units.
+
+C\) To make them smaller.
+
+D\) To measure wind speed.
+
+***Correct answer: B***
+
+**Why is it important to synchronise timestamps in sensor data?**
+
+A\) To change the date of data collection.
+
+B\) To compare soil data with historical maps.
+
+C\) To match sensor readings with environmental events.
+
+D\) To save memory on the device.
+
+***Correct answer: C***
+
+**What do digital filters help remove in soil sensor data?**
+
+A\) Wi-Fi signals.
+
+B\) Battery errors.
+
+C\) Unwanted noise or spikes.
+
+D\) Camera lens distortion.
+
+***Correct answer: C***
+
+**What is a common cause of missing data in weather station records?**
+
+A\) Too much sunlight.
+
+B\) Very cloudy weather.
+
+C\) Power failures or transmission loss.
+
+D\) A full memory card.
+
+***Correct answer: C***
+
+**What does data normalisation help with?**
+
+A\) Filling in data gaps.
+
+B\) Making variables easier to compare across time and locations.
+
+C\) Organising metadata files.
+
+D\) Identifying soil types.
+
+***Correct answer: B***
+
+**Why is metadata important when storing sensor data?**
+
+A\) It helps decorate graphs.
+
+B\) It makes data look cleaner.
+
+C\) It tells us the sensor's location, depth, and setup details.
+
+D\) It stores images of the soil.
+
+***Correct answer: C***
+
+**Which of the following is a good reason to remove outliers in sensor data?**
+
+A\) To reduce the file size.
+
+B\) To make charts look nicer.
+
+C\) To avoid incorrect analysis due to extreme or faulty values.
+
+D\) To make data more colourful.
+
+***Correct answer: C***
+
+**What is one way to deal with small gaps in time-series sensor data?**
+
+A\) Ignore gaps.
+
+B\) Use interpolation to estimate missing values.
+
+C\) Reinstall the sensor.
+
+D\) Delete the whole dataset.
+
+***Correct answer: B***
+
+**You are analysing data from a soil moisture sensor. One value appears incorrect and must be handled.**
+
++---------------------+------------------------------------------------+
+| **Time**            | **Soil Moisture (%)**                          |
++=====================+================================================+
+| 08:00               | 25.3                                           |
++---------------------+------------------------------------------------+
+| 09:00               | 26.1                                           |
++---------------------+------------------------------------------------+
+| 10:00               | -5.0                                           |
++---------------------+------------------------------------------------+
+| 11:00               | 27.0                                           |
++---------------------+------------------------------------------------+
+
+a.  **The value at 10:00 is -5.0%, which is not physically possible. What is the best way to process this error?**
+
+A\) Keep it in the dataset.
+
+B\) Replace it with 0.
+
+C\) Mark it as missing and interpolate.
+
+D\) Delete the whole row.
+
+***Correct answer: C***
+
+b.  **If you mark -5.0 as missing, estimate the soil moisture at 10:00 using linear interpolation between 09:00 and 11:00. What value would you assign to 10:00?**
+
+A\) 25.3.
+
+B\) 26.1.
+
+C\) 26.55.
+
+D\) 27.0.
+
+***Correct answer: C (feedback: 🧮 (26.1 + 27.0) / 2 = 26.55)***
+
+c.  **You now want to normalise this series using Min-Max scaling, to a range of 0 to 1. What is the normalised value of your answer to part 'b'?**
+
+A\) 0.65.
+
+B\) 0.70.
+
+C\) 0.735.
+
+D\) 1.0.
+
+***Correct answer: C (Min = 25.3, Max = 27.0 → Normalised value =** **(x-min) / (max-min) → (26.55 - 25.3) / 1.7 = 1.25 / 1.7 ≈ 0.735)***

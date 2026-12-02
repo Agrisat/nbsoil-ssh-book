@@ -1,0 +1,78 @@
+# Introduction to the course {.unnumbered}
+
+In modern agriculture and environmental management, spatial data from ground sensors and from proximal and remote sensing play a crucial role in managing soil and vegetation. Combining existing cartography and digital maps with UAV imagery, satellite data and ground sensor measurements enables comprehensive analysis and better decisions for sustainable land management.
+
+Geographic Information Systems (GIS) make it possible to organise and visualise these diverse datasets, which helps to assess the variability of soil properties, topography and land use. By incorporating remotely sensed data, such as high-resolution UAV imagery and satellite observations, advisors and farmers can monitor vegetation health, soil moisture and stress indicators at regular intervals, and detect patterns that might not be evident through traditional field observations alone.
+
+Digital maps and existing cartographic resources provide historical and baseline information that improves planning. Ground sensors contribute continuous, local measurements of variables such as soil moisture, temperature and nutrient levels, complementing satellite and aerial data with local precision. Integrating these sources improves predictive modelling, early-warning systems for pests and diseases and precision irrigation, ultimately improving yields and resource efficiency while reducing environmental impact.
+
+To combine data from different sensors and dates, the data must be harmonised so that they are spatially and temporally consistent. Differences in spatial resolution, coordinate reference systems and data formats must be reconciled, and spatial and temporal interpolation allows datasets collected at different places and times to be combined for continuous monitoring and trend analysis. Proper harmonisation improves the reliability of models and decision-support systems for soil and vegetation management.
+
+![Workflow followed throughout the course, from planning to decision-making. Level 1 introduces the concepts behind every step; Level 2 covers acquisition, processing and interpretation; Level 3 covers integration and modelling.](images/image181.png){width="100%" #fig-workflow-followed-throughout-t}
+
+# About Advanced Module 3
+
+Advanced Module 3 provides Soil Advisors with the knowledge and skills needed to **acquire**, **process** and **interpret** soil-related data collected with ground sensors, drones (UAVs) and satellites, and to **integrate** them into models that support decisions in:
+
+- agriculture: improving crop productivity and resource use through precision monitoring;
+
+- forestry: assessing soil health for sustainable forest management;
+
+- environmental conservation and restoration: detecting land degradation, monitoring ecosystem change and restoring degraded and post-mining sites;
+
+- urban planning: evaluating soil quality and green and blue infrastructure for sustainable cities.
+
+The module is organised in three consecutive levels, each designed for one of the target profiles described in Part 1. Throughout the course you will gain a comprehensive understanding of the whole data workflow (figure above), with guided exercises, real datasets, step-by-step tutorials and case studies showing how remote sensing and GIS help to detect land degradation, plan fertilisation or analyse vegetation change over time.
+
+# Learning outcomes
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **Level 1 -- Fundamentals of sensing for soil health. By the end of Level 1, you will be able to:**                                                                                               |
+|                                                                                                                                                                                                   |
+| > • understand the concept of sensing, including the difference between proxy data and ground truth (Chapter 1);                                                                                  |
+| >                                                                                                                                                                                                 |
+| > • recognise the role of soil monitoring and GIS in assessing environmental and land-use change and in moving from subjective to evidence-based management (Chapter 1);                          |
+| >                                                                                                                                                                                                 |
+| > • classify sensors by position (ground-based, proximal, remote), output (imaging, non-imaging) and energy source (active, passive), and describe the platforms that carry them (Chapters 1--2); |
+| >                                                                                                                                                                                                 |
+| > • explain the spatial, temporal, spectral and radiometric resolution of sensors and select the most suitable sensor for a monitoring objective (Chapter 3);                                     |
+| >                                                                                                                                                                                                 |
+| > • recognise the main biophysical variables and ready-to-use products that sensors provide, including vegetation indices such as NDVI, LAI and VCI (Chapter 4).                                  |
++===================================================================================================================================================================================================+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **Level 2 -- Acquiring, processing and interpreting sensor data. By the end of Level 2, you will be able to:**                                              |
+|                                                                                                                                                             |
+| > • plan data acquisition and acquire data from ground sensors, weather stations, drones and satellites (Chapter 5);                                        |
+| >                                                                                                                                                           |
+| > • pre-process these data: calibration, correction, quality control, gap filling, normalisation and storage (Chapter 6);                                   |
+| >                                                                                                                                                           |
+| > • interpret data from ground, aerial and satellite sensors using thresholds, visual and numerical spatial analysis and ready-to-use products (Chapter 7); |
+| >                                                                                                                                                           |
+| > • use key platforms such as the Copernicus Data Space Ecosystem and Google Earth Pro (Chapter 7);                                                         |
+| >                                                                                                                                                           |
+| > • perform time-series analysis to detect short-term variations and long-term trends in soil and vegetation conditions (Chapter 7);                        |
+| >                                                                                                                                                           |
+| > • apply these skills in real-world case studies and guided exercises that show how data-driven interpretation improves land management (Chapter 8).       |
++=============================================================================================================================================================+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **Level 3 -- Integrating, analysing and modelling soil data. By the end of Level 3, you will be able to:**                                                                       |
+|                                                                                                                                                                                  |
+| > • integrate soil data from multiple sources (sensors, drones, satellites, laboratory analyses) into unified, spatially and temporally consistent formats (Chapter 9);          |
+| >                                                                                                                                                                                |
+| > • perform spatial analysis in QGIS with tools such as interpolation, raster calculation and multi-layer overlay, and analyse time series of NDVI and sensor data (Chapter 10); |
+| >                                                                                                                                                                                |
+| > • use modelling approaches (empirical, machine learning and geostatistical) to predict soil properties and identify risk zones, and evaluate their accuracy (Chapter 11);      |
+| >                                                                                                                                                                                |
+| > • develop fertilisation strategies with FaST Navigator by entering soil, crop, plot and fertiliser data to obtain tailored nutrient recommendations (Chapter 11);              |
+| >                                                                                                                                                                                |
+| > • interpret model results and apply them to decision-making in agriculture, conservation, land-use planning and NBS implementation (Chapters 11--12).                          |
++==================================================================================================================================================================================+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+## How to use this handbook
+
+The handbook is organised in three levels (see Part 1). Each chapter begins with its learning outcomes and ends with a self-assessment quiz; Levels 2 and 3 also include guided exercises, practical activities and case studies. Quiz questions may have one or more correct answers.

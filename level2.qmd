@@ -1,0 +1,16 @@
+# Acquiring, processing and interpreting sensor data
+
+Level 2 builds on the fundamentals of Level 1 and follows the data workflow step by step: planning and acquiring data with drones, satellites, soil sensors and weather stations (Chapter 5); processing them (Chapter 6); and interpreting them through spatial and temporal analysis (Chapter 7). Case studies (Chapter 8) show how these steps are combined in practice.
+
+::: {.callout-note icon=false}
+## Learning outcomes
+
+Learning outcomes of Level 2. By the end of this level, you will be able to:
+
+- plan data acquisition and acquire data from ground sensors, weather stations, drones and satellites (Chapter 5);
+- pre-process these data: calibration, correction, quality control, gap filling, normalisation and storage (Chapter 6);
+- interpret data from ground, aerial and satellite sensors using thresholds, visual and numerical spatial analysis and ready-to-use products (Chapter 7);
+- use key platforms such as the Copernicus Data Space Ecosystem and Google Earth Pro (Chapter 7);
+- perform time-series analysis to detect short-term variations and long-term trends in soil and vegetation conditions (Chapter 7);
+- apply these skills in real-world case studies and guided exercises that show how data-driven interpretation improves land management (Chapter 8).
+:::

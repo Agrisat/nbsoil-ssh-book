@@ -1,0 +1,274 @@
+# Sources of data: platforms and devices
+
+::: {.callout-note icon=false}
+## Learning outcomes
+
+By the end of this chapter, you will be able to:
+
+- define sensors and their function in environmental and soil monitoring;
+- differentiate between direct and indirect measurement techniques for soil and environmental variables;
+- classify sensors by their positioning (ground-based, proximal, remote) and data acquisition approach (imaging, non-imaging), and describe the platforms that carry them;
+- compare the main platforms (ground devices, drones and satellites) and know where to find ready-to-use products.
+:::
+
+This chapter describes the main platforms and devices that provide data for soil health monitoring: ground-based devices (soil sensors and weather stations), drones (UAVs) and satellites, as well as ready-to-use products and external databases. The sensors mounted on these platforms and their characteristics are described in Chapter 3.
+
+## Ground-based devices: soil sensors and weather stations
+
+Ground-based sensors are non-imaging field sensors and essential tools for accurately measuring key biophysical variables of the soil. They work directly in the field and provide real-time measurements at fixed locations, without the need for complex imaging systems; examples are soil moisture sensors, pH probes and resistivity metres. They are widely used in agriculture, forestry and hydrology to assess soil health, water availability and subsurface properties. The main ground-based sensors used in agriculture, forest management, urban planning and mining are listed in the table below.
+
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Sensor**                               | **Application**                                                                                                       |
++==========================================+=======================================================================================================================+
+| **Agriculture**                          |                                                                                                                       |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Soil Moisture Sensors**                | Measure soil water content to optimise irrigation and crop management.                                                |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Soil pH Sensors**                      | Monitor the acidity or alkalinity of the soil to determine nutrient availability.                                     |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Nutrient Sensors**                     | Detect key nutrients like nitrogen, phosphorus, and potassium in the soil.                                            |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Temperature Sensors**                  | Measure the soil temperature, which impacts plant growth and seed germination.                                        |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Leaf Wetness Sensors**                 | Monitor the presence of water on plant leaves, helping to detect potential disease or optimise irrigation schedules.  |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Electrical Conductivity (EC) Sensors** | Measure the soil's salinity or fertility, useful in understanding soil quality and plant health.                      |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Weather Stations**                     | Collect data on temperature, humidity, wind speed, and rainfall, which affect crop health and growth.                 |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Forestry**                             |                                                                                                                       |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Forest Carbon Sensors**                | Measure carbon dioxide fluxes to understand forest carbon sequestration.                                              |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Soil Moisture Sensors**                | For monitoring moisture levels, essential for forest health and fire prevention.                                      |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Temperature and Humidity Sensors**     | Vital for assessing forest ecosystem conditions and for wildfire risk prediction.                                     |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Air Quality Sensors**                  | Measure pollutants like particulate matter (PM) that may affect forest health.                                        |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Tree Health Sensors**                  | Detect tree vitality, stress, and early signs of disease or pest infestation.                                         |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Ground Penetrating Radar (GPR)**       | Used to analyse soil structure and detect underground structures, useful for forest soil studies.                     |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Urban planning**                       |                                                                                                                       |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Environmental Monitoring Sensors**     | Track air quality (e.g. NO~2~, CO~2~, particulate matter), noise levels, and temperature for better city health.      |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Soil Sensors**                         | Used to study soil conditions for construction purposes, urban farming, and green spaces.                             |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Pavement Condition Sensors**           | Monitor the wear and tear on roads, assisting in infrastructure maintenance and planning.                             |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Traffic Flow Sensors**                 | Collect real-time data on vehicle movements to improve traffic management and planning.                               |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Ground Vibration Sensors**             | Used in urban areas to monitor seismic activity or construction-related vibrations.                                   |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Flood Sensors**                        | Measure water levels and predict flooding in urban environments, crucial for city planning and disaster preparedness. |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Mining**                               |                                                                                                                       |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Seismic Sensors**                      | Used to detect vibrations and ground movement to prevent mining accidents.                                            |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Ground Penetrating Radar (GPR)**       | Helps map underground structures, including ore bodies and tunnels.                                                   |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Gas Detection Sensors**                | Measure hazardous gases like methane or carbon monoxide in mines.                                                     |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Soil and Water Quality Sensors**       | Used to monitor contaminants from mining activities in the surrounding environment.                                   |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Strain Gauges**                        | Measure deformations in materials (e.g. mining structures, tunnels) to ensure safety and stability.                   |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Geotechnical Sensors**                 | Assess rock stability, moisture content, and other soil parameters crucial for mining operations.                     |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+| **Temperature Sensors**                  | Track heat levels in underground mines to maintain safe working conditions.                                           |
++------------------------------------------+-----------------------------------------------------------------------------------------------------------------------+
+
+: Main ground-based sensors used in agriculture, forest management, urban planning and mining. {#tbl-main-ground-based-sensors-used}
+
+Soil probes and weather stations rely on dataloggers, devices that automatically record sensor measurements over time. Dataloggers collect the data from the sensors, store them securely and, in many cases, transmit them to remote systems for real-time monitoring or further processing. In this way, all measurements are systematically collected and reported, allowing consistent monitoring and informed decision-making.
+
+![](images/image10.png){width="45%"}
+
+The variables measured are used to support decisions in different settings. However, each sensing technique and data collection method has particularities that must be known to collect adequate data. The sensing techniques and data collection methods of the most common sensors are outlined below.
+
+**Soil moisture.** Soil moisture can be measured directly or indirectly. The direct (gravimetric) method consists of taking a soil sample at a predetermined depth, weighing it, drying it in an oven at 105 °C and weighing it again. The result is converted into volumetric water content using the soil bulk density. Indirect methods do not measure the water content itself but a property related to the water in the soil, and they allow soil moisture to be monitored continuously at different depths.
+
+![Evaluation of soil moisture by the direct (gravimetric) method.](images/image11.png){width="100%" #fig-evaluation-of-soil-moisture-by}
+
+Soil water content is directly related to plant growth, to the physical and chemical properties of the soil and to the activity of soil microorganisms. Knowing how water moves through the soil profile and interacts with the plant makes it possible to decide when and how much water to apply when irrigating. The main indirect methods are listed in the table below.
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **Neutron probe**. This equipment is based on measuring the flux of thermal neutrons through a tube installed in the ground. This flux is proportional to the amount of water (hydrogen atoms interacting with the neutrons) present in the soil.                                                                                                                                                                                                                                                                                                                 | ![](images/image12.png){width="1.9166666666666667in" height="1.65625in"}                                                                                                |
+|                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |                                                                                                                                                                          |
+| It measures volumetric moisture by means of a suitable calibration line                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |                                                                                                                                                                          |
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **Time-Domain Reflectometry (TDR).** This method measures the [dielectric constant]{.underline} of the soil by means of the time taken for an electromagnetic pulse to travel through two steel rods inserted into the soil, which serve as a guide for the probes. Mobile sensor equipped for connection to a data logger; can be installed at different soil depths.                                                                                                                                                                                            | ![](images/image13.png){width="1.9375in" height="1.7708333333333333in"}![](images/image14.png){width="1.2708333333333333in" height="1.5104166666666667in"}             |
+|                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |                                                                                                                                                                          |
+| They measure volumetric moisture by means of a suitable calibration line                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |                                                                                                                                                                          |
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **Capacitance probes (Frequency-Domain Reflectometry; FDR)**. This method measures the [electrical capacitance of the soil by means of a wave previously emitted by the sensor]{.underline}. The capacitance varies as a function of soil moisture.                                                                                                                                                                                                                                                                                                               | ![](images/image15.png){width="1.0104166666666667in" height="1.5520833333333333in"}![](images/image16.png){width="1.3020833333333333in" height="1.4791666666666667in"} |
+|                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |                                                                                                                                                                          |
+| They measure volumetric moisture by means of a suitable calibration line                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |                                                                                                                                                                          |
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **Tensiometers**. These devices measure the matrix potential of the soil. It consists of a [porous ceramic capsule filled with water which is buried in the soil at the measuring depth and connected to a manometer or vacuum gauge through the water-filled tube]{.underline}. The ceramic capsule is permeable to water and solutes, but not to air. They usually measure between 0 and -0.85 bar.                                                                                                                                                             | ![](images/image17.png){width="1.7708333333333333in" height="1.1041666666666667in"}                                                                                     |
+|                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |                                                                                                                                                                          |
+| They display data in potential values, requiring soil water retention curves to convert potential into volumetric water content.                                                                                                                                                                                                                                                                                                                                                                                                                                  |                                                                                                                                                                          |
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **Electrical resistance blocks**. This is a block of porous material (gypsum or ceramic) which allows the movement of water between the soil and the block in such a way that the potentials between the two are equalised. In this type of sensor, what is measured is [the electrical resistance to the passage of current in it.]{.underline} They measure potentials between 0 and 200 cb; between 0 and 20 cb represent field capacity conditions; between 20-60 cb indicate irrigation conditions; above 80-100 cb the crop shows water deficit conditions. | ![](images/image18.png){width="2.2916666666666665in" height="1.4791666666666667in"}                                                                                     |
+|                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |                                                                                                                                                                          |
+| They display data in potential values, requiring soil water retention curves to convert potential into volumetric water content.                                                                                                                                                                                                                                                                                                                                                                                                                                  |                                                                                                                                                                          |
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+: Main equipment and sensors for the indirect measurement of soil moisture. {#tbl-main-equipment-and-sensors-for}
+
+**Soil pH**. Soil pH sensors are used to measure the acidity or alkalinity of the soil, which is a key factor in determining the availability of nutrients to plants and can affect the soil\'s microbial activity. They typically provide continuous readings and can be used either as stand-alone devices or in combination with other environmental sensors such as temperature and moisture. Their use is important for managing soil health, ensuring crops are planted in optimal conditions, and preventing nutrient deficiencies or toxicities that may arise from an improper pH.
+
+![](images/image19.png){width="25%"}
+
+**Soil temperature.** Soil temperature sensors measure temperature at different depths. They are usually installed permanently and record continuously, either as stand-alone sensors or combined with other sensors (moisture, electrical conductivity, salinity). They are useful, for example, to determine the right sowing or planting time for crops in cold areas.
+
+![](images/image20.png){width="1.2451596675415573in" height="1.1553029308836396in"} ![](images/image21.png){width="2.34375in" height="1.28125in"}
+
+**Electrical conductivity and salinity.** Electrical conductivity (EC) sensors measure this parameter at different soil depths to monitor salinity and to support fertilisation decisions, particularly in fertigation.
+
+![](images/image21.png){width="2.34375in" height="1.28125in"} ![](images/image22.png){width="3.2291666666666665in" height="1.0833333333333333in"}
+
+**Soil fertility (NPK).** These sensors are designed to estimate the nitrogen, phosphorus and potassium (NPK) content of the soil and thus to support a systematic evaluation of soil fertility. They can remain buried for long periods and are built to be waterproof and resistant to corrosion and electrolysis. They are used in precision agriculture, forestry, soil research and horticulture. Their readings are indicative and should be checked periodically against laboratory soil analyses.
+
+![](images/image23.png){width="30%"}
+
+**Weather stations.** Monitoring atmospheric variables near the Earth\'s surface is an important part of soil monitoring, because these variables strongly influence plant water needs, soil biological activity and processes such as soil evaporation and crop transpiration. Weather stations are equipped with sensors that measure, record and store data on key atmospheric conditions; their configuration depends on the application.
+
+Most stations are fixed and record data continuously, providing a constant stream of information for agricultural and environmental monitoring. Installation conditions depend on the specific goals of the station.
+
+![](images/image24.png){width="3.5208333333333335in" height="2.5625in"} ![](images/image25.png){width="1.9583333333333333in" height="2.5625in"}
+
+**Figure 13.** General view of an agroclimatic station in two installation situations (under vegetation cover and on bare soil), showing the measurement sensors, the data acquisition system (datalogger) and the data transmission system (radio, GPRS, Wi-Fi, etc.).
+
+Agroclimatic stations must be installed in open, uniform areas, away from sources of heat or cold, steep slopes and obstacles such as windbreaks that could interfere with the measurements. In irrigated areas, the station may focus on measuring reference evapotranspiration (ET₀) or on identifying extreme weather events such as frosts or hailstorms, which are important for agricultural insurance and decision-making.
+
+The main atmospheric variables measured by these stations and the sensors used are:
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------+
+| **Temperature and relative humidity of the air** (thermo-hygrometer). Provides precise data on temperature and moisture levels critical for understanding plant and soil conditions.                                      | ![](images/image26.png){width="2.1041666666666665in" height="1.5833333333333333in"} |
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------+
+| **Wind speed and direction (cup anemometer and wind vane).** The cup anemometer measures wind speed, and the wind vane indicates wind direction. This data helps assess evaporation rates and potential impacts on crops. | ![](images/image27.png){width="2.4791666666666665in" height="1.5833333333333333in"} |
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------+
+| **Precipitation (rain gauge).** It measures the amount of rainfall over time, essential for water management and understanding of soil moisture levels.                                                                   | ![](images/image28.png){width="1.5833333333333333in" height="1.5833333333333333in"} |
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------+
+| **Global solar radiation (pyranometer)**. It captures sunlight intensity, providing key insights into energy inputs for photosynthesis and soil warming.                                                                  | ![](images/image29.png){width="1.5833333333333333in" height="1.5833333333333333in"} |
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------+
+
+Some of the commercially available sensors that currently exist for the measurement of the main soil bio-physical variables (humidity, temperature, salinity, electrical conductivity and fertility) are listed in Annex A.
+
+## Aerial and space platforms: drones and satellites
+
+The distance between the sensor and the observed object determines what each type of sensor can observe. Ground-based and proximal sensors are usually stationary and acquire data at a single geolocated point, whereas remote sensors provide images that make it possible to map the situation, geometry and properties of objects on the Earth\'s surface. Distance also conditions the level of detail. **Satellites** such as Sentinel-2 provide images whose pixels cover between 10 m and 60 m on the ground (spatial resolution), and Landsat 8 and 9 between 15 m and 30 m (100 m for the thermal bands), while very high-resolution commercial satellites such as WorldView-3 reach about 0.3 m. **Drones (unmanned aerial vehicles, UAVs)** provide images with centimetre-level resolution and can reach areas that are difficult to access. Compared with satellites, drones offer greater flexibility in mission planning and can be adapted to different working scales, from several hectares to individual properties (agricultural plots, single forest stands or green infrastructure). However, their use is limited by flight autonomy, sensitivity to weather and the need to comply with aviation regulations, and drone surveys require more time for planning, flying and post-processing. Satellite missions such as Sentinel-2 or Landsat, in contrast, provide systematic, open-access, ready-to-use products.
+
+![Sentinel-2 satellite. Source: https://www.esa.int/Enabling_Support/Operations/Sentinel-2_operations.](images/image5.png){width="65%" #fig-sentinel-2-satellite-source-ht}
+
+![Drone used for aerial surveys. Source: Łukasiewicz -- Institute of Aviation.](images/image6.jpg){width="70%" #fig-drone-used-for-aerial-surveys}
+
+Sentinel-2 and Landsat provide ready-to-use products, but their coarser spatial resolution and the effect of clouds can limit data quality at plot level. Drones complement satellite monitoring by providing detailed, on-demand data at field level. Equipped with multispectral cameras and other specialised sensors, they are highly effective for local applications, although they generate large volumes of data that require significant processing capacity.
+
+Satellites provide a global, systematic and long-term perspective, which makes them suitable for large-scale monitoring and historical analysis. Their open-access datasets, such as those of the Copernicus Sentinel missions and the NASA/USGS Landsat programme, are freely available and have been archived for decades (Landsat since 1972).
+
++--------------------+----------------------------------------------------------------------------------------------+-----------------------------------------+
+| **Characteristic** | **Satellites**                                                                               | **Drones**                              |
++====================+==============================================================================================+=========================================+
+| Coverage           | Global, large areas                                                                          | Localised, specific areas               |
++--------------------+----------------------------------------------------------------------------------------------+-----------------------------------------+
+| Spatial resolution | From about 0.3 m (commercial) to 10--60 m (Sentinel-2) or 30 m (Landsat)                     | Very high (centimetres)                 |
++--------------------+----------------------------------------------------------------------------------------------+-----------------------------------------+
+| Frequency          | Fixed by the revisit cycle (e.g. 5 days for Sentinel-2); clouds reduce usable optical images | High, with controlled frequency         |
++--------------------+----------------------------------------------------------------------------------------------+-----------------------------------------+
+| Accessibility      | Easy access to historical data                                                               | Requires physical access to the area    |
++--------------------+----------------------------------------------------------------------------------------------+-----------------------------------------+
+| Cost               | Free (open data) to high (commercial very high-resolution imagery)                           | High (requires equipment and operators) |
++--------------------+----------------------------------------------------------------------------------------------+-----------------------------------------+
+
+: Comparison of satellites and drones for monitoring soil and vegetation. {#tbl-comparison-of-satellites-and-d}
+
+The combination of satellite and drone data makes it possible to take advantage of the best of both technologies: global coverage and local accuracy. This not only improves the accuracy of environmental monitoring but also helps to develop more effective strategies for land management, resource conservation and climate change adaptation.
+
+## Ready-to-use products and external databases
+
+In addition to raw images and sensor readings, soil advisors can use ready-to-use products: pre-processed maps of biophysical variables (vegetation indices, soil moisture, land surface temperature, land cover, etc.) derived from satellite data and distributed free of charge by services such as the Copernicus Land Monitoring Service or NASA. They are described in Chapter 4 and listed in Annex C. Other external databases, such as soil maps, digital elevation models, historical weather records or regional land-use inventories, provide baseline information that helps to contextualise and validate sensor data.
+
+## Self-assessment quiz
+
+Quiz questions (one or more correct answers)
+
+**What is the main function of a datalogger in a soil sensor or weather station network?**
+
+A\) To calibrate the sensors automatically.
+
+B\) To record, store and, in many cases, transmit sensor measurements over time.
+
+C\) To measure soil moisture directly.
+
+D\) To replace laboratory analyses.
+
+::: {.callout-tip collapse="true"}
+## Show answer
+
+Correct answer: B)
+
+Feedback: dataloggers collect and store the readings of the sensors connected to them and often send them to a cloud platform; they do not measure or calibrate anything themselves.
+
+:::
+
+**What does a tensiometer measure?**
+
+A\) Volumetric water content.
+
+B\) Soil water tension (matric potential).
+
+C\) Soil electrical conductivity.
+
+D\) Soil temperature.
+
+::: {.callout-tip collapse="true"}
+## Show answer
+
+Correct answer: B)
+
+Feedback: tensiometers measure how strongly water is held by the soil; a soil water retention curve is needed to convert tension into water content.
+
+:::
+
+**A farmer needs to detect variability within a 0.3 ha plot every week. Which platform is most suitable?**
+
+A\) Landsat 8 (30 m, 16 days).
+
+B\) Sentinel-2 (10 m, 5 days).
+
+C\) A drone with a multispectral camera.
+
+D\) A geostationary weather satellite.
+
+::: {.callout-tip collapse="true"}
+## Show answer
+
+Correct answer: C)
+
+Feedback: a 0.3 ha plot contains only about 30 Sentinel-2 pixels and 3 Landsat pixels, too few to map within-plot variability; a drone provides centimetre-level detail on demand.
+
+:::
+
+**Where should an agroclimatic weather station be installed?**
+
+A\) Next to a building, to protect it from the wind.
+
+B\) Over an asphalt surface, to keep it clean.
+
+C\) In an open, uniform area over grass or bare soil, away from obstacles and heat sources.
+
+D\) Under a tree, to avoid direct sunlight.
+
+::: {.callout-tip collapse="true"}
+## Show answer
+
+Correct answer: C)
+
+Feedback: buildings, trees and artificial surfaces distort temperature, wind and radiation measurements.
+
+:::

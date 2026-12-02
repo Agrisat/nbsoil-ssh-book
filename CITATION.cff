@@ -1,0 +1,94 @@
+# Citation metadata for GitHub ("Cite this repository" button).
+# Validate at https://citation-file-format.github.io/cff-initializer-javascript/ before publishing.
+cff-version: 1.2.0
+message: "If you use this handbook, please cite it as below."
+type: dataset
+title: "Soil Sensing Handbook (SSH): Sensing and digital tools for soil health monitoring"
+abstract: >-
+  Open handbook of Advanced Module 3 of the Soil Academy. It covers the principles of sensing,
+  ground sensors, drones (UAVs) and satellites for soil health monitoring, and the acquisition,
+  processing, interpretation, integration and modelling of sensor data, in three levels.
+authors:
+  # Replace with the real authors (one block per person). ORCID is optional but recommended.
+  - family-names: "Pareja-Serrano"
+    given-names: "Elena"
+    affiliation: "AgriSat Iberia, SL"
+    orcid: "https://orcid.org/0000-0002-0218-454X"
+  - family-names: "Spiralski"
+    given-names: "Marcin"
+    affiliation: "Lukasiewicz Research Network - Institute for Aviation (ILOT)"
+    orcid: "https://orcid.org/0000-0003-2147-2026"
+  - family-names: "Kubiak"
+    given-names: "Katarzyna"
+    affiliation: "Lukasiewicz Research Network - Institute for Aviation (ILOT)"
+    orcid: "https://orcid.org/0000-0002-4156-3139"
+  - family-names: "De Petris"
+    given-names: "Samuele"
+    affiliation: "UNITO"
+    orcid: "https://orcid.org/0000-0001-8184-9871"
+  - family-names: "Corrado Borgogno"
+    given-names: "Enrico"
+    affiliation: "UNITO"
+    orcid: 
+  - family-names: "Wawer"
+    given-names: "Rafal"
+    affiliation: "IUNG"
+    orcid: "https://orcid.org/0000-0001-9266-9577"
+  - family-names: "Olivas del Rey"
+    given-names: "Almudena"
+    affiliation: "ITAP"
+    orcid: "https://orcid.org/0000-0002-2982-0227"
+  - family-names: "Latorre Pastor"
+    given-names: "Guayente"
+    affiliation: "ITAP"
+    orcid: "https://orcid.org/0000-0001-6053-8740"
+  - family-names: "Coblinski"
+    given-names: "Joao"
+    affiliation: "IUNG"
+    orcid: "https://orcid.org/0000-0002-8184-5632"
+  - name: "NBSOIL consortium"
+version: "1.0.0"
+date-released: "2026-11-30"
+license: CC-BY-4.0
+url: "https://Agrisat.github.io/nbsoil-ssh-book/"
+repository-code: "https://github.com/Agrisat/nbsoil-ssh-book"
+doi: "10.5281/zenodo.24681281"   # uncomment once you have reserved the DOI on Zenodo
+keywords:
+  - soil health
+  - remote sensing
+  - proximal sensing
+  - UAV
+  - Sentinel-2
+  - GIS
+  - nature-based solutions
+  - soil advisors
+preferred-citation:
+  type: book
+  title: "Soil Sensing Handbook (SSH): Sensing and digital tools for soil health monitoring"
+  authors:
+    - family-names: "Pareja-Serrano"
+      given-names: "Elena"
+    - family-names: "Spiralski"
+      given-names: "Marcin"
+    - family-names: "Kubiak"
+      given-names: "Katarzyna"
+    - family-names: "De Petris"
+      given-names: "Samuele"
+    - family-names: "Corrado Borgogno"
+      given-names: "Enrico"
+    - family-names: "Wawer"
+      given-names: "Rafal"
+    - family-names: "Olivas del Rey"
+      given-names: "Almudena"
+    - family-names: "Latorre Pastor"
+      given-names: "Guayente"
+    - family-names: "Coblinski"
+      given-names: "Joao"
+    - name: "NBSOIL consortium"
+  year: 2026
+  edition: "1.0.0"
+  publisher:
+    name: "Zenodo"
+  url: "https://Agrisat.github.io/nbsoil-ssh-book/"
+  # doi: "10.5281/zenodo.24681281"
+  license: CC-BY-4.0

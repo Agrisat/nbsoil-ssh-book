@@ -1,0 +1,850 @@
+# Modelling and digital tools
+
+## Introduction to modelling networks in soil sensing
+
+Modelling networks are structured systems that use multiple data sources --- satellite images, UAVs, ground sensors, weather --- to simulate or predict soil behaviour over space and time. Data modelling involves using mathematical, statistical, and computational methods to simulate real-world soil processes and generate predictions. In soil monitoring, models support better decision-making by translating complex datasets (e.g. interactions between vegetation indices, rainfall, and soil texture) into actionable insights. They can be used to predict changes in soil moisture based on weather conditions, estimate nutrient depletion over time or assess risks of erosion or degradation in vulnerable areas.
+
+Different model types are chosen based on the objective and the available data. Each has strengths and limitations:
+
++---------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **Model Type**                  | **Description**                                                                                                                                                                                                 |
++=================================+=================================================================================================================================================================================================================+
+| **Empirical**                   | Based on observed relationships. Quick to apply but limited in generalizability. Example: NDVI vs. soil moisture regression.                                                                                    |
++---------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **Mechanistic / Process-based** | Simulate physical, chemical, or biological processes (e.g. infiltration, evaporation, nutrient cycling). More robust and realistic but require more complex input.                                              |
++---------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **Machine Learning**            | Use AI algorithms to analyse large, complex datasets. Good at pattern recognition (e.g. classifying soil types or predicting soil health indicators), but require extensive data and may be less interpretable. |
++---------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **Hybrid**                      | Combine two or more approaches. Often used to enhance accuracy and flexibility.                                                                                                                                 |
++---------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+: Types of models. {#tbl-types-of-models}
+
+**Examples of modelling networks**
+
+-   **Bayesian networks**: probabilistic models representing conditional dependencies among variables.
+
+-   **Decision trees**: visual tools for guiding predictions based on feature inputs.
+
+-   **Ensemble models**: combine several models (e.g. Random Forest) to improve performance and reduce overfitting.
+
+-   **Neural networks**: use layers of weighted connections to detect complex patterns in large datasets.
+
+**Network-based modelling typically involves:**
+
+-   **Data collection**: aggregating inputs from satellites, in-situ sensors, UAVs, lab analyses, and weather stations.
+
+-   **Spatial prediction**: estimating soil conditions at unsampled locations using interpolation, remote sensing, and predictive analytics.
+
+-   **Continuous updating**: integrating new data over time to refine predictions and adapt strategies.
+
+These networks enable near real-time monitoring over large geographic areas---an essential capability for scalable and responsive soil management.
+
+**Uncertainty and model validation**
+
+All models involve uncertainty. To ensure reliability and transparency, it is essential to:
+
+-   Apply **cross-validation** techniques (e.g. k-fold).
+
+-   Report **performance** using appropriate metrics (e.g. accuracy, RMSE, confusion matrices).
+
+-   Consider both the model's **predictive power and interpretability**, especially when used in operational or policy settings.
+
+## Predictive modelling
+
+Predictive modelling uses statistical or machine learning algorithms to estimate unknown values based on available data. For example, estimate soil carbon using satellite imagery and lab tests, or predict erosion risk using slope and rainfall. This is a cornerstone of digital soil mapping.
+
+**Predictive modelling workflow**
+
+1.  **Data preprocessing**
+
+    -   **Cleaning**: remove missing or outlier data.
+
+    -   **Normalisation**: scale input values (0--1 or Z-score).
+
+    -   **Encoding**: convert categorical to numeric (if necessary).
+
+2.  **Variable selection**
+
+    -   **Correlation analysis**: identify redundant inputs.
+
+    -   **Principal Component Analysis** (PCA): reduce dimensionality.
+
+3.  **Model training and testing**
+
+    -   **Split data**: e.g. 70% for training, 30% for testing
+
+    -   Use supervised **learning algorithms**. Some common algorithms are:
+
++------------------------+---------------------------------------------------------------+---------------------------------------------------+
+| **Algorithm**          | **Description**                                               | **Suitability**                                   |
++========================+===============================================================+===================================================+
+| Linear regression      | Fits a straight line to model relationships between variables | Simple relationships and quick interpretation     |
++------------------------+---------------------------------------------------------------+---------------------------------------------------+
+| Random forest          | Ensemble of decision trees that vote or average predictions   | Robust, handles noisy data, and easy to interpret |
++------------------------+---------------------------------------------------------------+---------------------------------------------------+
+| Support vector machine | Finds the optimal boundary that separates data classes        | Best for complex, high-dimensional datasets       |
++------------------------+---------------------------------------------------------------+---------------------------------------------------+
+
+4.  **Model Evaluation through statistical metrics:**
+
++------------------+--------------------------------------------------------------------------------------------------+
+| **Metric**       | **Description**                                                                                  |
++==================+==================================================================================================+
+| R² (R-squared)   | Proportion of variance in the target variable explained by the model (0 to 1)                    |
++------------------+--------------------------------------------------------------------------------------------------+
+| RMSE             | Root Mean Square Error -- penalizes large prediction errors                                      |
++------------------+--------------------------------------------------------------------------------------------------+
+| MAE              | Mean Absolute Error -- average of the absolute differences between predictions and actual values |
++------------------+--------------------------------------------------------------------------------------------------+
+| Confusion matrix | Used for classification -- shows how many instances were correctly and incorrectly predicted     |
++------------------+--------------------------------------------------------------------------------------------------+
+
+## Spatial modelling and GIS
+
+Spatial modelling refers to techniques that use spatial relationships to create maps or derive new spatial products (e.g. suitability, risk, or interpolation maps). GIS platforms play a crucial role in spatial modelling by integrating, processing and visualising geographically referenced data. Applications include:
+
+-   **Soil mapping**: generating high-resolution digital soil maps using model outputs.
+
+-   **Risk analysis**: identifying erosion-prone areas or nutrient-depleted zones.
+
+-   **Zoning and classification**: supporting land-use decisions through spatial analysis layers.
+
+-   **Decision support tools**: providing farmers and land managers with model-driven recommendations.
+
+Spatial models also integrate terrain data, hydrology, land cover, and climatic factors for holistic assessments.
+
+**Spatial interpolation**
+
+Used to estimate values in unsampled locations based on known sample points.
+
+-   **IDW** (Inverse Distance Weighting): closer points weigh more.
+
+-   **Kriging**: geostatistical interpolation with spatial autocorrelation.
+
+-   **Spline**: smooth surface based on local polynomials.
+
+**Map algebra**
+
+Combine raster layers using mathematical operations. For example: suitability = 0.5 × slope score + 0.3 × rainfall score + 0.2 × organic matter score, where each layer has first been rescaled to a common 0--1 score (with the slope score inverted so that gentler slopes score higher).
+
+**Multi-criteria evaluation (MCE)**
+
+-   Assign weights to layers based on importance.
+
+-   Use multi-criteria decision analysis (MCDA/AHP) plugins in QGIS, or the Raster Calculator.
+
+-   Apply normalisation and overlay.
+
+**GIS tools**
+
+-   **QGIS**: open-source GIS software with support for raster/vector operations.
+
+-   **GRASS / SAGA plugins**: advanced spatial analysis modules.
+
+## Digital tools
+
+### QGIS
+
+QGIS (https://qgis.org) is a free, open-source GIS used for visualising, analysing, and processing spatial data. It is a versatile platform for monitoring soil conditions by importing and integrating satellite imagery, soil samples, drone data, and other spatial datasets. It supports both simple and advanced spatial analysis operations, making it ideal for land managers, researchers, and non-experts.
+
+**📌 Key uses for soil monitoring**
+
+-   Visualising and mapping soil properties (e.g. pH, moisture, organic matter).
+
+-   Processing UAV imagery (e.g. NDVI, thermal, soil moisture maps).
+
+-   Performing spatial interpolation (e.g. Kriging, IDW).
+
+-   Conducting raster calculations and map algebra.
+
+-   Analysing soil-plant relationships through data fusion.
+
+-   Visualising time-series trends from remote sensing data.
+
+**🔗 Getting started**
+
+**1. Importing your data into QGIS**
+
+**Load Point Sensor Data:**
+
+Start by importing your point sensor data (e.g. soil moisture readings, NDVI values, temperature) from CSV or shapefiles:
+
+-   Go to **Layer → Add Layer → Add Delimited Text Layer** (for CSV files).
+
+-   Or choose **Add Vector Layer** (for shapefiles).
+
+-   Make sure the data contains geographic coordinates (latitude and longitude) for proper georeferencing.
+
+**Load Raster Data:**
+
+To add raster files (e.g. NDVI from UAVs or satellite imagery):
+
+-   Go to **Layer → Add Raster Layer** and select your raster file (e.g. GeoTIFF format).
+
+-   These layers can be overlaid with point data or other raster layers for spatial comparison.
+
+**2. Using interpolation methods (kriging, IDW) to create continuous maps**
+
+Interpolation helps convert scattered point data into continuous surface maps for spatial analysis.
+
+**Kriging:**
+
+-   A geostatistical method that considers spatial correlation between data points
+
+-   Kriging is not available in the QGIS core menus: run it from the Processing Toolbox with the SAGA or GRASS providers (e.g. ordinary kriging), or install a plugin such as Smart-Map.
+
+-   Select the point layer and the field with measurement values (e.g. pH, moisture).
+
+-   Set resolution and extent → Click **Run** to generate the interpolated surface.
+
+**IDW (Inverse Distance Weighting):**
+
+-   Assigns more influence on nearby points.
+
+-   Go to Processing Toolbox → Interpolation → IDW interpolation.
+
+-   Choose the appropriate field and define the output raster parameters.
+
+**3. Combining NDVI from UAVs and soil moisture from ground sensors**
+
+**Import Both Layers:** NDVI typically as raster; soil moisture as point data.
+
+**Spatial Join:**
+
+-   Link point and raster data by location to assess relationships.
+
+-   Go to Processing Toolbox → Raster analysis → Sample raster values.
+
+-   Select the moisture points as the input layer and the NDVI raster as the raster layer; the NDVI value under each point is added to the attribute table.
+
+**Analysing the Combined Data:**
+
+-   Identify patterns such as low NDVI in low-moisture zones.
+
+-   Use symbology and layer transparency to create meaningful overlays.
+
+**Creating a Composite Map:**
+
+-   Use the **Layer Styling** panel to control visibility and colour ramps.
+
+-   Export maps as images or PDFs for reporting and presentations.
+
+**4. Advanced analysis in QGIS**
+
+**Raster Calculations:**
+
+-   Combine layers using **Raster → Raster Calculator**.
+
+-   Example: (normalised NDVI × 0.6) + (normalised moisture × 0.4) to create a simple vegetation--moisture index (both layers rescaled to 0--1 first).
+
+-   Apply conditional thresholds to highlight problem areas (e.g. drought stress).
+
+**Hotspot Analysis:**
+
+-   Identify critical areas with poor soil-vegetation status using cluster analysis or manually flagged zones.
+
+-   Useful for targeting interventions or monitoring degradation.
+
+**5. Time-series analysis in QGIS**
+
+**Load Temporal Raster Data:**
+
+-   Import multiple Sentinel-2 NDVI or moisture images (different dates).
+
+-   Use the Copernicus Data Space Ecosystem or USGS EarthExplorer to download imagery.
+
+**Activate the Temporal Controller:**
+
+-   Go to **View → Panels → Temporal Controller**.
+
+-   Enable and configure time properties for your raster layers.
+
+**Animate or Compare Time Steps:**
+
+-   Create animated sequences to observe changes across seasons or years.
+
+-   Useful for monitoring vegetation cycles, drought impacts, or recovery trends.
+
+**Apply Raster Calculations Over Time:**
+
+-   Compute NDVI differences between dates (e.g. NDVI_June - NDVI_April).
+
+-   Highlight changes in vegetation greenness or moisture content.
+
+**Generate Time-Series Graphs:**
+
+-   Use the DataPlotly plugin or the Temporal/Spectral Profile Tool plugin.
+
+-   Extract pixel trends from key zones or sample points.
+
+-   Export results as CSV or PNG graphs.
+
+**📖 Further resources and training**
+
+-   **QGIS Training Manual**:
+
+<https://docs.qgis.org/latest/en/docs/training_manual/>.
+
+-   Plugins to explore: DataPlotly, Semi-Automatic Classification Plugin (SCP) and GEE Timeseries Explorer.
+
+**🔑 Key takeaways**
+
+-   QGIS provides powerful tools for visualising and analysing soil and environmental data.
+
+-   Interpolation methods like Kriging and IDW help generate continuous surfaces from sparse measurements.
+
+-   Combining drone (NDVI) and in-situ sensor data offers enhanced insights into vegetation and soil dynamics.
+
+-   Time-series capabilities support long-term monitoring and early warning.
+
+-   With free plugins and community resources, QGIS is a flexible and scalable platform for digital soil monitoring and spatial decision-making.
+
+**Summary**
+
+By combining data integration, predictive algorithms, and GIS-based spatial analysis, modelling enables a comprehensive understanding of soil dynamics. These tools not only enhance scientific research but also empower non-experts---like farmers, technicians, and policy-makers---to make **data-driven decisions** for improving soil sustainability and agricultural productivity.
+
+### Guided exercise: mapping soil moisture and NDVI together {.unnumbered}
+
+-   **Step 1:** load UAV NDVI raster and ground moisture sensor data in QGIS.
+
+-   **Step 2:** apply **Inverse Distance Weighting (IDW)** to create a moisture map.
+
+-   **Step 3:** overlay the two maps to identify problem areas.
+
+-   **Step 4 (Quiz for Self-Assessment in Moodle):**
+
+    -   Where is soil moisture highest?
+
+    -   Why might some areas have low moisture?
+
+    -   How do NDVI and soil moisture correlate?
+
+    -   What actions would you recommend?
+
+### FaST Navigator
+
+FaST Navigator is a free web-based platform developed to assist users in making informed decisions about soil fertility and sustainable fertilisation practices. It is designed to be accessible for non-experts such as farmers, advisors, and land managers, offering visual and data-driven outputs to support agronomic planning.
+
+**📌 Key uses for soil monitoring and fertilisation planning**
+
+-   Generate nutrient recommendations (N, P, K) based on plot-specific data.
+
+-   Estimate environmental risks and nitrogen balances.
+
+-   Compare alternative fertilisation scenarios.
+
+-   Integrate user-provided field data with scientific models.
+
+-   Support sustainable land and nutrient management.
+
+**🔗 Getting started with FaST Navigator**
+
+**1. Accessing the platform**
+
+FaST Navigator is available online. You can open it in your browser without installation:
+
+🌐 <http://navigator-dev.teledeteccionysig.es/>
+
+The interface is multilingual and intuitive, designed to guide users step-by-step through the process.
+
+![](images/image107.jpg){width="95%"}
+
+To perform a fertilisation analysis in FaST Navigator, users must first navigate to the "**Nutrients**" tab on the platform. This section allows you to run a nutrient recommendation simulation based on the information provided in the input blocks (crop, soil, plot, and fertilisation data).
+
+![](images/image108.png){width="55%"}
+
+Once inside the Nutrients section, the tool follows a structured methodology organised into **four key functional steps**, known as **F1 to F4**. These steps represent increasing levels of data integration and complexity, progressively enhancing the quality and specificity of the recommendations. Here\'s how each one works:
+
+**F1 -- Daily monitoring and indicators**
+
+In this first stage, the platform collects essential daily data to establish the current status of the field. It helps to get a real-time picture of crop and soil conditions. It includes:
+
+-   Daily nutrient balance.
+
+-   Water balance (hydrological).
+
+-   Fertilisation efficiency indicators.
+
+-   NDVI (Normalised Difference Vegetation Index) based on satellite data.
+
+**F2 -- Data filtering and specific analysis**
+
+F2 allows you to **filter and refine** the information from F1 to focus on more specific areas or indicators. It narrows down the data to help identify trends or problem zones, so it focuses the analysis on key issues or zones within the plot. It includes:
+
+-   Daily nutrient and water balances.
+
+-   Fertilisation adjustment tools.
+
+**F3 -- Framing seasonal trends (core step)**
+
+This is the **most important analytical step** of the platform. Instead of focusing on day-to-day data, F3 moves into a **seasonal perspective** to help users understand medium-term patterns and behaviours, so understanding the full-cycle context to make smarter, more sustainable decisions. It includes:
+
+-   **Seasonal nutrient balance** -- identifying cumulative nutrient surpluses or deficits.
+
+-   **Advanced fertilisation guidance** -- based on full-season needs.
+
+**📌 Why F3 matters**
+
+F3 builds a structured framework that explains why certain nutrient or water trends are occurring by connecting crop type, rainfall, soil conditions, and practices. It gives a bigger picture, helping detect:
+
+-   Risk of soil degradation.
+
+-   Long-term nutrient imbalance.
+
+-   Strategic intervention points.
+
+**F4 -- Forecast and recommendations**
+
+This final step F4 offers many of the benefits of F3, but with a **reduced data burden**. It is designed for users who have some sensor, lab, or remote data, but not the full range required for a complete F3 analysis. Perfect for farmers or technicians with access to limited digital tools or recent measurements. It provides:
+
+-   Simplified nutrient recommendations using key available inputs.
+
+-   Practical results adapted to real-life constraints and available resources.
+
+```{=html}
+<!-- -->
+```
+-   Nutrient management recommendations with environmental considerations.
+
+🔍 *In this guide, we will focus especially on step F3 -- Framing Seasonal Trends, as it is the most practical and useful for understanding soil behaviour over time and supporting real-world fertilisation planning.*
+
+**2. Entering your data into FaST Navigator**
+
+To generate a fertiliser recommendation, you'll be asked to provide data across four input blocks. Each section includes tooltips and predefined values to help users complete the fields even with limited technical background.
+
+![](images/image109.png){width="95%"}
+
+**🌾 Block 1: Crop information**
+
+-   **Crop** (e.g. wheat, corn, legumes).
+
+-   **PK strategy**. If you have a soil test, choose from the first three options; if not, choose a maintenance strategy.
+
+![](images/image110.png){width="20%"}
+
+-   **Sufficiency strategy**: apply P and K only when the content given in the soil analysis is below the minimum sufficiency threshold for the soil type considered.
+
+-   **Accumulation and maintenance strategy** (minimum fertiliser): add fertiliser to compensate for the P and K exported by the crop, and also progressively increase the soil content to the minimum threshold values, only in case the current content is below the threshold.
+
+-   **Accumulation and maintenance strategy** (maximum yield): similar to the previous strategy but, in this case, using the parameters leading to maximum yield.
+
+-   **Maintenance strategy**: in case no soil analysis is available, this strategy consists of adding fertilisers to compensate for the P and K exported by the harvestable part of the crop. It is assumed that the user considers that the levels of P and K in the soil are not limiting for the crop yield, this being a \"zero balance\" approach.
+
+```{=html}
+<!-- -->
+```
+-   **Expected yield** (kg/ha).
+
+-   **Export residue** (%). Percentage of residue removed from the harvest.
+
+-   **Percentage of harvest** (%). Percentage of the total harvest retained by the farmer.
+
+-   Coefficient of variation (%): variability of the expected yield (leave the default value).
+
+-   **Nutrients** (NPK, %).
+
+![](images/image111.png){width="95%"}
+
+Default factors that can be modified by the user if he/she is aware of these data.
+
+**🌱 Block 2: Soil data**
+
+-   **Soil texture**.
+
+-   **Tillage**.
+
+-   **Cation exchange capacity** (CEC).
+
+-   **Pc** **Method**.
+
+-   **Concentration of nutrients in the soil** (initial soil N, final soil N, P, K).
+
+-   **pH**.
+
+-   **Organic matter content** (OM).
+
+-   **Soil depth**.
+
+![](images/image112.png){width="95%"}
+
+Default factors that the user can modify if they are aware of them. Therefore, and to get the most out of the platform, it is recommended to carry out soil analyses.
+
+**Important: review the units and methodology for obtaining the parameters.**
+
+![Example of soil analysis.](images/image113.png){width="60%" #fig-example-of-soil-analysis}
+
+**📍 Block 3: Plot information**
+
+-   **Climate zone**. Select one from the list according to the following map:![](images/image114.png){width="1.4077384076990376in" height="0.28117344706911634in"}
+
+```{=html}
+<!-- -->
+```
+-   Alpine.
+
+-   Atlantic.
+
+-   Continental.
+
+-   North.
+
+-   South.
+
+![](images/image115.png){width="35%"}
+
+-   **Vulnerability to N**.
+
+-   **Water supply** and **type of irrigation**.
+
+-   Irrigation volume (m³/ha or mm) and efficiency (%).
+
+-   **Nitrate concentration in water** (ppm).
+
+-   Annual and autumn--winter precipitation (mm).
+
+![](images/image116.png){width="95%"}
+
+Default factors that can be modified by the user if he/she is aware of these data.
+
+**It is advisable to test your irrigation water for nitrate content.**
+
+**💧 Block 4: Fertiliser information**
+
+-   **Listings of available fertilisers and price updates**. You can use the default document and then update it to current prices.
+
+-   **Selection of fertilisers best suited to the farmer\'s needs**.
+
+-   **Selection of previous fertilisations, mineral and organic.**
+
+    a.  **Yes**: choose fertilisers from the drop-down menu, indicate whether it has been applied in sowing or top-dressing, whether the application is annual or biannual, quantity and price.
+
+    b.  No: leave blank.
+
+![](images/image117.png){width="95%"}
+
+**3. Balance and fertilisation recommendations**
+
+Once all four input blocks are filled, click the "Nutrients" button.
+
+![](images/image118.png){width="40%"}
+
+The platform processes your inputs and generates:
+
+-   **Nutrients balance report**. It is divided into inputs (mineralisation, fixation, irrigation, initial soil, applied fertiliser, recommended fertiliser) and outputs (leaching, absorption, end of soil, denitrification, volatilisation).
+
+![](images/image119.png){width="95%"}
+
+-   **Recommended fertilisation**. Best technical-economic combination of fertilisers to be used by the farmer to apply the NPK units resulting from the balance.
+
+![](images/image120.png){width="95%"}
+
+When finished, we can generate a PDF output with a summary of our inputs and the results obtained.
+
+![](images/image121.png){width="3.0418657042869643in" height="3.5251399825021874in"} ![](images/image122.png){width="3.188976377952756in" height="3.045179352580927in"}
+
+**4. Saving and reloading your work**
+
+Once you have completed your fertilisation analysis in FaST Navigator, you can save your work for future use. To do this:
+
+-   Navigate to the "Save" tab in the main menu.
+
+-   Choose the file format you prefer: JSON or CSV.
+
+    -   **JSON**: ideal for reloading the full project with all input details and settings.
+
+    -   **CSV**: suitable for reviewing and sharing data in spreadsheet format.
+
+![](images/image123.png){width="55%"}
+
+After saving your file, you can return to FaST Navigator at any time and upload your saved project to continue working without starting from scratch.
+
+![](images/image124.png){width="45%"}
+
+This feature is especially useful for comparing multiple fertilisation strategies or maintaining a record of different fields and seasons.
+
+✅ **Tip**: Use clear file names (e.g. \"Wheat_Field_Spring2025.json\") to easily identify your projects later.
+
+A short video explaining the FaST Navigator tool (in Spanish, with subtitles in other languages) is available \[link to be added\].
+
+FaST Navigator effectively integrates agronomic and environmental data to support fertilisation decisions, providing users with both clear numeric recommendations and intuitive visual outputs. Its guided interface and structured input system make it accessible even to non-experts, enabling a broad range of users---from farmers to advisors---to navigate the tool with ease. Additionally, the ability to compare multiple fertilisation scenarios empowers users to make more informed and sustainable management choices based on their specific field conditions and objectives.
+
+### Exercise: designing a fertilisation plan with FaST Navigator {.unnumbered}
+
+In this exercise, you will have to choose a **real use case** (not a fictional example!) from your own work in agriculture, land management, or advisory services to use the **FaST Navigator** platform.
+
+Using FaST Navigator to assess a **real fertilisation plan** is a valuable exercise. It helps generate field-specific nutrient recommendations, identify risks of nutrient imbalance or inefficiencies, and compare alternative fertilisation strategies over time.
+
+The main objective of this exercise is to evaluate one field or plot using the FaST Navigator tool, focusing especially on the **F3 -- Framing Seasonal Trends step**. This part of the tool helps build a medium-term understanding of soil and crop behaviour, supporting more sustainable fertilisation planning.
+
+You should **use your own data** (crop, soil, plot, fertilisation) wherever possible. If you don't have complete data available, you may use a **standard dataset** provided by the instructors.
+
+To complete the assessment, you will need information from your own records or soil analyses. You may also find that some additional data needs to be collected in order to assess all input blocks properly.
+
+Once your analysis is complete, you are expected to include a **short interpretation of the results**, discussing the fertilisation recommendations, balance outputs, and possible improvements or concerns identified.
+
+### Quiz: modelling and digital tools {.unnumbered}
+
+1.  **A researcher is analysing soil maps generated from ground sensor data and UAV imagery. What interpolation technique could they use to estimate soil moisture in areas without sensors?**
+
+A\) Contour mapping.
+
+B\) Kriging or Inverse Distance Weighting (IDW).
+
+C\) Direct visual analysis of the maps.
+
+D\) Random sampling without spatial modelling.
+
+***Correct Answer: B)***
+
+2.  **A city is using spatial analysis to identify contamination hotspots in urban soils. What data combination would provide the most accurate insights?**
+
+A\) Soil sensor readings and historical pollution records.
+
+B\) NDVI maps alone, since vegetation indicates soil health.
+
+C\) LiDAR elevation models to detect contamination.
+
+D\) Thermal images of roads and buildings.
+
+***Correct Answer: A)***
+
+3.  **A conservationist is mapping deforestation impact using spatial data. What would indicate a significant environmental threat?**
+
+A\) Increasing NDVI and stable land surface temperatures.
+
+B\) Declining forest cover with rising LST and reduced soil moisture.
+
+C\) High vegetation index values across all regions.
+
+D\) Random variations in vegetation cover over short periods.
+
+***Correct Answer: B)***
+
+4.  **Which data combination is most suitable for assessing soil health during overcast conditions?**
+
+A\) NDVI from Sentinel-2 only.
+
+B\) RGB UAV imagery and temperature sensors.
+
+C\) Soil moisture sensors + Sentinel-1 SAR.
+
+D\) NDVI from UAV only.
+
+***Correct Answer: C)***
+
+5.  **Match the spatial analysis method with its purpose.**
+
++----------------------------------+---------------------------------------------------+
+| **Method**                       | **Purpose**                                       |
++==================================+===================================================+
+| Kriging                          | Interpolating values based on spatial correlation |
++----------------------------------+---------------------------------------------------+
+| Inverse Distance Weighting (IDW) | Estimating values using distance-based weights    |
++----------------------------------+---------------------------------------------------+
+
+***Correct Answer: Kriging-Interpolating values\...; IDW-Estimating values\...***
+
+6.  **NDVI rasters from UAVs and Sentinel-2 can be overlaid on sensor data in QGIS.**
+
+A\) True
+
+B\) False.
+
+::: {.callout-tip collapse="true"}
+## Show answer
+
+Correct Answer: A)
+
+:::
+
+7.  After interpolation, a zone shows an NDVI value of 0.25 and an interpolated soil moisture of 38%. Based on the thresholds given in Section 7.1.1, does this indicate a drainage problem?
+
+A\) Yes.
+
+B\) No.
+
+::: {.callout-tip collapse="true"}
+## Show answer
+
+Correct Answer: B) No -- 38% is within the optimal range for most soils, so the low NDVI should be explained by other causes (crop stage, nutrients, pests or soil compaction).
+
+:::
+
+8.  **Which model type simulates physical or chemical processes in soil?**
+
+A\) Empirical.
+
+B\) Mechanistic.
+
+C\) Random.
+
+D\) Visual.
+
+***Correct answer: B)***
+
+9.  **Which of these is a machine learning algorithm?**
+
+A\) Linear interpolation.
+
+B\) NDVI difference.
+
+C\) Random Forest.
+
+D\) Buffer tool.
+
+***Correct answer: C)***
+
+10. **Why is cross-validation important in modelling?**
+
+A\) It makes the map prettier.
+
+B\) It removes missing values.
+
+C\) It helps test model accuracy.
+
+D\) It increases resolution.
+
+***Correct answer: C)***
+
+Which FaST Navigator step analyses seasonal nutrient balances?
+
+A\) F1.
+
+B\) F2.
+
+C\) F3.
+
+D\) F4.
+
+***Correct answer: C)***
+
+What does FaST Navigator require to generate a fertilisation plan?
+
+A\) Just an NDVI image.
+
+B\) Crop, soil, plot (including climate) and fertiliser data.
+
+C\) GPS coordinates only.
+
+D\) A drone flight.
+
+***Correct answer: B)***
+
+### Practical activity: model evaluation (basic) {.unnumbered}
+
+**Task**: provide a small dataset (CSV) with known values of soil organic carbon and input variables (e.g. NDVI, slope, clay content).
+
+*(Excel file Practical Activity - Model Evaluation (Basic)).*
+
+Students will:
+
+1.  Use a pre-filled spreadsheet or notebook (Python or Excel)
+
+2.  Train a simple regression or Random Forest model
+
+3.  Calculate R² and RMSE
+
+4.  Submit metrics and 3-line interpretation
+
+**Questions**:
+
+1.  **Which of the following is part of a model training workflow?**
+
+A\) Changing coordinate systems.
+
+B\) Joining shapefiles.
+
+C\) Splitting data into training and test sets.
+
+D\) Exporting NDVI images.
+
+***Correct answer: C)***
+
+2.  **What does R² (R-squared) indicate?**
+
+A\) The speed of interpolation.
+
+B\) The amount of noise in a CSV.
+
+C\) The percent of variance explained by a model.
+
+D\) The distance between GPS points.
+
+***Correct answer: C)***
+
+3.  **Which method is used to combine raster layers mathematically?**
+
+A\) Map Algebra.
+
+B\) Raster Export.
+
+C\) Vector Join.
+
+D\) Image Clipping.
+
+***Correct answer: A)***
+
+4.  **In spatial interpolation, what does IDW stand for?**
+
+A\) Internal Data Width.
+
+B\) Inverse Distance Weighting.
+
+C\) Interpolated Digital Wetness.
+
+D\) Input Data Workflow.
+
+***Correct answer: B)***
+
+### Practical activity: creating a suitability map {.unnumbered}
+
+**Task**: provide a raster slope map, a raster organic matter map and raster rainfall map.
+
+Students will identify zones suitable for wheat cultivation:
+
+1.  Normalise rasters (scale to 0--1)
+
+2.  Use the Raster Calculator to apply weights (e.g. 0.5 × slope score + 0.3 × rainfall score + 0.2 × OM score, with the slope score inverted so that gentle slopes score high).
+
+3.  Style output and export as PDF
+
+4.  Submit the map and a 100-word interpretation
+
+**Questions**:
+
+1.  **What is the purpose of normalising rasters in the suitability map exercise?**
+
+A\) To increase the resolution of the rasters.
+
+B\) To remove unnecessary data from the rasters.
+
+C\) To scale raster values to a range of 0--1 for comparability.
+
+D\) To convert all raster values to the same unit of measurement.
+
+***Correct answer: C)***
+
+2.  **Which tool in QGIS is used to combine normalised rasters with weights to create a suitability map?**
+
+A\) Reproject Layer.
+
+B\) Raster Calculator.
+
+C\) Hillshade Analysis.
+
+D\) Clip Raster by Mask Layer.
+
+***Correct answer: B)***
+
+3.  **Why is it important to export the final suitability map as a PDF?**
+
+A\) To reduce the file size of the raster data.
+
+B\) To provide a high-quality, shareable output for interpretation.
+
+C\) To make the map editable in other GIS software.
+
+D\) To ensure the map is georeferenced.
+
+***Correct answer: B)***

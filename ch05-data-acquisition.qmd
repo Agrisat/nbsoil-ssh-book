@@ -1,0 +1,855 @@
+# Data acquisition
+
+## Planning data acquisition
+
+Data acquisition is a fundamental process in any soil monitoring project, serving as the backbone for informed decision-making, analysis, and long-term planning. It involves the systematic gathering of information from various sources---ground-based, airborne, satellite, or embedded soil sensors---with the aim of understanding the condition, behaviour, and evolution of natural resources like soil and vegetation.
+
+Effective data acquisition starts with clearly defining the objectives: What specific information is needed, and why? This clarity guides every subsequent decision, from the selection of data sources to the methods of collection and interpretation. Relevance is key---only data that directly supports the goals of the study should be collected. Just as important is quality: data must be accurate, reliable, and consistent. Coverage also plays a vital role; spatial and temporal gaps can weaken the study's conclusions, so it\'s essential to ensure all necessary areas and time frames are included.
+
+![](images/image65.jpeg){width="70%"}
+
+Once objectives are set, the next step is choosing suitable sampling techniques. Depending on the study's purpose, this could involve random, systematic, or stratified sampling methods. Determining how frequently samples should be taken is also crucial to capture meaningful changes over time. Beyond methodology, logistical elements such as organising personnel, equipment, and transportation must be factored in. Budget constraints often influence these decisions, so it's important to balance cost with the value of the data collected.
+
+There are three main types of data acquisition technologies:
+
+-   **Ground-based systems**: involve direct measurements using physical instruments or manual surveys. They offer high accuracy but may be limited in coverage and frequency.
+
+-   **Airborne systems**: include drones and airplanes equipped with cameras and sensors to capture data over larger areas with flexibility and moderate resolution.
+
+-   **Satellite systems**: provide consistent, large-scale data over time, ideal for tracking long-term trends, although they may lack the fine detail of ground or airborne systems.
+
+Selecting the right mix of these technologies depends on the project's scope, objectives, budget, and the required spatial and temporal resolution.
+
+In summary, successful data acquisition for soil monitoring requires thoughtful planning, methodological rigor, and strategic use of technology. By aligning data sources with research goals and practical constraints, projects can generate meaningful insights to support sustainable environmental and agricultural management.
+
+## Criteria for selecting data and planning surveys
+
+Information and communication technologies (ICT) allow technicians to develop operational tools that are also suitable for non-specialists and that are capable of:
+
+-   Performing complex analyses of agro-forestry and territorial data in a guided, simple and economical way.
+
+-   Supporting planning and design decisions of operations according to standardised, reproducible workflows.
+
+-   Promoting integration between technicians, sector operators, policy makers and the social community, while ensuring the transparency of the management operations of agro-forestry assets, on the basis of shared, standardised and highly accessible information platforms (e.g. Web-GIS and mobile applications).
+
+While aerial and satellite remote sensing allow continuous data acquisition over large territories, in-situ soil sensors strengthen the accuracy and relevance of the data. Ground-based sensors that monitor soil moisture, pH, temperature, electrical conductivity or nutrient levels provide real-time, local information that complements the spatially broader but temporally discrete data from airborne and spaceborne platforms.
+
+Thanks to the integration of medium- to low-cost sensors and platforms, applications for monitoring vegetated surfaces and underlying soil conditions have become more accessible. Aircrafts and drones equipped with spectral and photogrammetric sensors provide high-resolution data on vegetation structure and condition. Simultaneously, **soil sensors enable continuous, on-site monitoring**, facilitating site-specific management decisions and adaptive interventions.
+
+The current availability of freely accessible multispectral satellite data further enables integrated monitoring scenarios, wherein spectral, morphometric, and soil data converge to form a more comprehensive understanding of land and soil dynamics.
+
+With these premises, both remote and proximal sensing arrive at a new paradigm in the context of soil management. The synergy between spaceborne, airborne, and in-situ data sources contributes to a robust decision-support framework. In particular, soil sensors introduce an essential dimension for continuous monitoring and calibration of remote-sensing models, enhancing the reliability and resolution of derived management strategies.
+
+From the perspective of technicians and land managers, identifying the most suitable technical features for using sensing technologies ---whether remote or ground-based--- is a strategic priority. Although many processed remote sensing products are readily available, **integrating them with real-time data from field-based soil sensors allows for a more nuanced and responsive approach** to soil and vegetation management.
+
+It is essential to understand the difference between raw data, pre-processed data and ready-to-use products. Raw data require radiometric and geometric calibration, which is usually carried out by specialists. Pre-processed images (e.g. Sentinel-2 Level-2A surface reflectance) and remote-sensing-derived products such as NDVI, leaf area index or soil moisture maps are far more accessible to non-expert users.
+
+In this extended monitoring ecosystem, **soil sensors play a key role in validating and fine-tuning satellite or aerial interpretations**. For example, a spike in NDVI may indicate healthy vegetation, but without soil moisture or nutrient data, its sustainability cannot be confirmed. Thus, real-time sensor networks enhance the analytical depth of remote observations and support precision agriculture and sustainable forestry practices.
+
+Finally, when selecting remotely sensed imagery or planning airborne surveys, users must consider phenological stages, weather conditions, and the temporal dynamics of the target area. Similarly, deploying soil sensors requires careful calibration, correct spatial distribution, and ongoing maintenance to ensure data consistency.
+
+![](images/image66.jpeg){width="35%"}
+
+## Data acquisition with drones (UAVs)
+
+The use of drones, or Unmanned Aerial Vehicles (UAVs), has transformed the way we monitor and manage agriculture and the environment. These devices allow for precise mapping of large areas for tasks such as soil erosion management, pest and weed monitoring, vegetation mapping, and irrigation control. Maps created by drones make it possible to monitor the health of plants and animals, helping to identify changes or threats before they become major issues. Furthermore, UAVs can detect soil and irrigation problems before they have a critical impact on agriculture and wildlife.
+
+While detailed soil analysis still requires actual soil sampling, drones equipped with multispectral and RGB sensors can identify critical areas of concern. This helps to analyse mineral levels, detect topsoil degradation, and spot topographical changes before they cause irreversible damage. Additionally, drones can be paired with soil sensors to directly measure soil properties like moisture content, temperature, and pH. This combined approach allows for more detailed and accurate monitoring, making it easier to detect issues such as soil compaction or nutrient imbalances before they negatively affect crop yields.
+
+When flying a drone, it's important to remember that there are many formalities to follow before taking off. These include requirements for the pilot/operator as well as technical specifications for the drone system. In this section, we will focus on how to capture aerial photography using UAVs in the European Union. The rules and regulations for drone operations in Europe are set by EASA (European Union Aviation Safety Agency).
+
+![Infographic on the European rules for drones. Source: https://www.easa.europa.eu/en/document-library/general-publications/infographics-drones.](images/image67.png){width="80%" #fig-infographic-on-the-european-ru}
+
+### Key rules for safe and legal drone operation
+
+Operating a drone involves following certain safety rules. Here are the most important things you need to know:
+
+1.  You are responsible for each flight -- follow the rules and the drone's instruction manual.
+
+2.  Register as a drone operator.
+
+3.  Complete the online training and tests.
+
+4.  Always keep your drone in sight.
+
+5.  Do not fly higher than 120 m above the ground.
+
+6.  Keep the proper distance from people and properties.
+
+7.  Stay away from airfields, airports, and aircraft.
+
+8.  Check where you are allowed to fly.
+
+9.  Know how to operate your drone.
+
+10. Prepare your drone before each flight.
+
+11. Respect people\'s privacy.
+
+### Regulations and categories of drone operations
+
+Regulations (EU) 2019/947 and 2019/945, applicable since 31 December 2020, govern drone operations in all EU Member States and in the other EASA member countries (Norway, Iceland, Liechtenstein and Switzerland). They classify operations into three categories according to risk: open, specific and certified. This section focuses on the open category, which covers most general drone use in agriculture and environmental monitoring. Always check the current national implementation and any updates published by EASA before flying.
+
+![Categories of operations and drone classes. Source: https://www.easa.europa.eu/en/document-library/general-publications/infographics-drones.](images/image68.png){width="85%" #fig-categories-of-operations-and-d}
+
+### Choosing the right drone for soil analysis
+
+Remote sensing and optical sensors such as RGB, multispectral, SWIR and thermal cameras and LiDAR play a crucial role in soil monitoring for precision agriculture and environmental protection (see Chapter 4). Each tool has advantages and disadvantages, so all aspects should be considered carefully before use to ensure that the task is carried out effectively in terms of quality, time and cost.
+
+Once you have defined your task and needs, the next step is selecting the right drone. Here are the main factors to consider when making your choice:
+
+1.  **Mapping Area Size** -- If your area is large or remote, look for drones with longer flight times. A drone with greater endurance allows you to cover more ground without having to return frequently to base.
+
+2.  Payload capacity -- the drone\'s ability to carry different sensors. Make sure the drone can carry the camera or sensor you need and that sensors are easy to swap if necessary.
+
+3.  **Drone Software** -- Modern drones are equipped with advanced software that handles flight planning, GPS navigation, and even autonomous flight, reducing the complexity for users.
+
+💡 Always read the user manual before using the drone.
+
+### Pre-flight checks
+
+Before every flight, you need to perform a series of checks to ensure the drone is ready:
+
+1.  **Inspect the UAV** -- Check the overall condition of the drone, including the payload and gimbal.
+
+2.  **Motors and Propellers** -- Ensure the motors and propellers are in good condition and securely fastened.
+
+3.  **Controller and Battery** -- Check the condition of the controller and the battery levels.
+
+4.  **Flight Permissions** -- Verify the airspace permissions for the area. Each country has its own way of checking airspace; before the flight, the pilot should check the NOTAM/AUP/UUP, notifications provided by aviation authorities to inform pilots about the operation of aircraft in specific areas or airspace.
+
+5.  **Weather Conditions** -- Ensure the weather is suitable for flying. Cloud cover, rain, fog, or strong winds can interfere with drone imaging or even lead to mission cancellation.
+
+6.  **Memory and Storage** -- Check that the drone has enough storage space for the data it will collect.
+
+7.  **Calibration** -- If using a multispectral camera, ensure that the calibration panel is ready.
+
+### Factors to consider before flying
+
+Once you\'ve chosen the right **sensor** (camera or other type of sensor) based on your project needs, the next step is to plan the **flight**. The way you fly---altitude, direction, speed, and how much images overlap---**directly affects the quality and accuracy of your data**.
+
+Let's break it down into simple concepts.
+
+**Resolution of the acquired data**
+
+When we capture aerial images to study the soil, they are usually in a **raster format**, meaning a grid made up of pixels. Each pixel represents a small area on the ground, and the size of that area is called the **spatial resolution** or **GSD (Ground Sample Distance)**. It can be calculated according to the following formula:
+
+![](images/image69.png){width="15%"}
+
+-   H: flight altitude.
+
+-   f: focal length of the camera.
+
+-   P: physical size of the pixel on the sensor.
+
+The GSD depends then on the height of the drone or aircraft during flight, and on the type of camera (its lens and pixel size).
+
+**The smaller the GSD, the more ground detail we can see in the image.**
+
+For example:
+
+-   For plant-level observations (individual plants, weeds, early stress), a GSD of 1--5 cm is recommended; for field-scale crop mapping and 3D terrain models, 5--20 cm is usually sufficient.
+
+-   For forest areas, a GSD of 20--50 cm is often enough.
+
+-   Some sensors (e.g. thermal or hyperspectral cameras) are usually flown with a larger GSD to increase the signal-to-noise ratio.
+
+There are also other important types of resolution:
+
+-   **Spectral resolution** refers to the range of wavelengths (or \"colours\") a sensor can capture.
+
+    -   RGB cameras capture only 3 bands: red, green, and blue. These are used to produce true-colour images.
+
+    -   Thermal cameras capture a single band in the thermal infrared range, which shows temperature differences.
+
+    -   Multispectral and hyperspectral sensors capture many bands and can be used to identify and analyse vegetation types and conditions.
+
+-   **Temporal resolution** refers to how often images of the same area can be taken.
+
+    -   Satellites provide regular, systematic revisits of the same area (every few days), although clouds can reduce the number of usable optical images.
+
+    -   Drones and aircraft can be flown on demand, but in practice repeat surveys are less frequent because flights depend on weather, cost and logistics.
+
+**3D precision**
+
+When a set of aerial images is captured, it must be processed to extract useful information for soil and vegetation analysis. This is done using digital photogrammetry, which creates 3D models from overlapping images.
+
+The 3D precision---how accurate the height and position measurements are---depends on:
+
+-   The flight altitude.
+
+-   The flight plan (especially the spacing between images).
+
+-   The camera's technical specifications (focal length and pixel size).
+
+Usually, the **vertical precision** (height accuracy) is the most limited. This can be estimated before the flight to make sure the results will meet the needs of your project.
+
+For example:
+
+-   In agroforestry, your maps should be accurate enough to match the scale of existing maps.
+
+-   The height precision must be good enough to correctly describe the shape and size of crops or trees.
+
+**Image overlap**
+
+To cover the entire area, the aircraft must fly in parallel lines, like mowing a lawn. The distance between these lines depends on the size of each image and the required lateral overlap. To create good quality 3D models and avoid \"holes\" in the data, each image must overlap with the next ones:
+
+-   **Frontal overlap** = how much each photo overlaps with the next one in the flight direction.
+
+-   **Side overlap** = how much each row of photos overlaps with the next row, sideways.
+
+![Image overlap during a drone flight. source: https://www.aerotas.com/overlap-flight-pattern.](images/image70.png){width="90%" #fig-image-overlap-during-a-drone-f}
+
+This ensures a complete coverage, better 3D reconstruction, and fewer errors during processing.
+
+**Speed and timing**
+
+The drone or aircraft must take photos at regular intervals, based on:
+
+-   The **distance between two photos** (called the *baseline*).
+
+-   The **speed of the aircraft.**
+
+From these, the shutter interval (the time between two consecutive photos) is calculated.
+
+🟡 Important: the shutter interval must not be shorter than the minimum interval the camera can handle (typically 1--3 s for mapping cameras). If the computed interval is too short, the camera will not have time to take the next photo: reduce the flight speed (or fly higher, if a coarser GSD is acceptable).
+
+### Mission planning
+
+When planning a drone flight for mapping, it's crucial to consider the following factors:
+
+1.  **Flight Altitude** -- The lower you fly, the more accurate the images. Ensure the altitude is consistent across the entire mission.
+
+2.  Flight speed -- the drone must fly at a speed that allows the camera to capture every image. The maximum speed is v = B / tₛ, where B is the baseline (the distance between consecutive photo centres, B = (1 − frontal overlap) × along-track image footprint) and tₛ is the minimum shutter interval of the camera.
+
+3.  **Flight path** -- To create an orthoimage or scan a large area, the drone needs to follow a specific flight path.
+
+    a.  **Side overlap**: for regular photos, it should be at least 70-80%, and for LiDAR data, it should be around 30-40%.
+
+    b.  **Frontal overlap**: for the best results, it should be at least 80%.
+
+4.  Ground sampling distance (GSD) -- check the GSD before the mission; otherwise you risk collecting inaccurate data or a map that is not useful. Free online calculators can be used to check the expected accuracy before the mission.
+
+![Low versus high GSD. Source: https://www.hammermissions.com/post/ground-sampling-distance-gsd.](images/image71.jpg){width="70%" #fig-low-versus-high-gsd-source-htt}
+
+5.  **Geotagging** -- Using RTK (Real Time Kinematic) geotagging ensures that each image captured by the drone is assigned precise geographic coordinates, typically with accuracy down to a few centimetres. This allows the images to be aligned with the correct coordinate system, making it easier to compare data from other sources. RTK geotagging provides high-quality, accurate results, and some UAV manufacturers offer this service, ensuring that the images are ready for precise analysis and mapping.
+
+💡 **Practical Tip**: you can use **mission planning software** (like [Mission Planner](https://ardupilot.org/planner/)). These tools are especially helpful if the terrain is uneven, or if your sensor has limitations (e.g. big pixels or a narrow lens).
+
+### Field data collection
+
+Most drone manufacturers offer dedicated mission-planning software, but not all systems include it, so this should be checked before choosing a UAV system.
+
+![How aerial data collection works. Source: https://www.landpoint.net/services/aerial-data-collection-uav-uas-drones/.](images/image72.png){width="95%" #fig-how-aerial-data-collection-wor}
+
+This section uses the flight app of DJI, one of the most widespread drone manufacturers, to illustrate the procedure (menu names may differ between apps and versions):
+
+-   From the main menu choose Flight Route.
+
+-   Click "Create a Route" or import prepared KMZ file.
+
+-   Choose Route type (usually Mapping will be the best choice).
+
+![](images/image73.png){width="60%"}
+
+-   Tap the screen to define the target area.
+
+![](images/image74.png){width="65%"}
+
+-   Select area to map, put the name of the job, Select Camera, and flight route altitude.
+
+-   The terrain-follow option allows the UAV to follow the terrain. Two options are available: Real-Time Follow and DSM (Digital Surface Model) Follow.
+
+-   Set the take-off speed (maximum 15 m/s) and the speed when performing the flight route (remember that the flight speed should depend on the flight altitude and the shutter camera speed), Course Angle -- by default course angle will be calculated for the shortest mission time. You can adjust the angle manually if needed.
+
+-   Elevation optimisation -- if set on, the aircraft will take an extra group of photos to optimise the elevation data.
+
+![](images/image75.png){width="65%"}
+
+-   Upon Completion - defines the action, after the mission is completed. Choose Return To Home.
+
+-   Go to Advanced Settings, this is one of the most important parts of the procedure. In this place we will set up the Overlap, it refers to the degree to which successive aerial images overlap each other. A high degree of overlap ensures greater accuracy and quality of data, which is crucial in the process of creating maps and terrain models. The overlapping of images allows for better triangulation of key points and enhances the accuracy of resulting 3D maps. However, increasing the coverage (especially side overlap ratio) reduces the distance between flight lines, thereby increasing the number of flight lines, which significantly extends the flight time. For the best result use recommended settings:
+
+    -   Side Overlap Ratio \> 70 %
+
+    -   Frontal Overlap Ratio \> 80 %
+
+![](images/image76.png){width="70%"}
+
+-   Photo mode -- the best results are obtained with Distance Interval Shot.
+
+-   After setting all parameters, tap the save icon to save the mission.
+
+-   Perform the mission by pressing this button.
+
+-   During the mission pay attention to battery life, RTK (Real Time Kinematic) status, Image Exposure and microSD card storage, obstacle avoidance and the mission progress.
+
+-   After the mission is finished land the aircraft, check and transfer data to a computer.
+
+### Ground control points
+
+Before the flight, you can mark and measure several ground control points for data accuracy. Control points in photogrammetry are physical markers or features with precisely known geographic coordinates. These points serve as reference points for accurately aligning and orienting images during the photogrammetric process. They are typically established using highly accurate surveying techniques such as GNSS (Global Navigation Satellite System) or TS (Total Station). They are strategically positioned across the area of interest to ensure proper georeferencing and spatial accuracy in the resulting products.
+
+![Example of the location of ground control points (GCPs). Source: Łukasiewicz -- Institute of Aviation.](images/image77.png){width="50%" #fig-example-of-the-location-of-gro}
+
+![Examples of ground control point markers. Source: Łukasiewicz -- Institute of Aviation.](images/image78.png){width="45%" #fig-examples-of-ground-control-poi}
+
+## Data acquisition with satellites
+
+### Introduction to satellite Earth observation
+
+The objective of satellite remote sensing is Earth observation (EO), i.e. observing objects on the Earth\'s surface. Satellites acquire georeferenced data by scanning the Earth\'s surface as they orbit the planet.
+
+![Satellite acquiring georeferenced data from the Earth\'s surface along its orbit.](images/image79.png){width="40%" #fig-satellite-acquiring-georeferen}
+
+The scanning technique used by satellites is similar to that used by aircraft or drones but differs in that satellites scan the Earth\'s surface from space, in specific orbits.
+
+![Several Earth observation satellites acquiring data, each following a specific orbit.](images/image80.png){width="40%" #fig-several-earth-observation-sate}
+
+For the satellite data acquisition, satellites transport sensors capable of measuring the amount of electromagnetic radiation reflected or emitted by small areas of the Earth\'s surface (pixels) using active or passive methods, as seen in Level 1. The mosaic composition of these pixels forms what is known as a digital image. These digital images provide a constant and repeated overview of large geographical areas, which is useful for the continuous monitoring of large areas in space and time.
+
+The interest in satellite information is growing because products that are already available and free of charge are becoming increasingly common. In recent years, satellites have been launched for various purposes, including communications, Earth observation, navigation and astronomy. Some examples are:
+
+-   Earth observation satellites: Landsat, SPOT, ERS, Envisat, RESURS and the Copernicus Sentinels.
+
+-   ESA Earth Explorer missions: research satellites of ESA\'s FutureEO programme, such as GOCE, SMOS and CryoSat-2.
+
+-   High-resolution commercial optical satellites, such as IKONOS, QuickBird, WorldView or Pléiades, which differ mainly in spatial resolution (from about 0.3 m to a few metres), revisit capability and price; their images generally have to be purchased.
+
+By contrast, Sentinel-2 data are free. Sentinel-2 images have a pixel size of 10 m × 10 m in the visible and near-infrared bands, which allows the analysis of within-field variability in fields larger than about 0.5 ha, with a revisit frequency of five days that is suitable for agricultural applications.
+
+The number and type of bands on a satellite are designed to represent the spectral signature of objects on the Earth\'s surface. For instance, each Sentinel-2 satellite carries a MultiSpectral Instrument (MSI) that records 13 spectral bands in the visible, near-infrared and short-wave infrared ranges. The red-edge bands, for example, are sensitive to chlorophyll content and photosynthetic activity. These bands support land cover classification, change detection, atmospheric correction and cloud and snow discrimination, with applications in land use planning, forest and vegetation monitoring, crop monitoring and the management of natural resources such as carbon and water. Sentinel-2 data are freely available to all users under the Copernicus open data policy and can be accessed through the Copernicus Data Space Ecosystem (https://dataspace.copernicus.eu), including its Copernicus Browser, or through cloud platforms such as Google Earth Engine.
+
+A digital image is a matrix or grid in which each square, or pixel, records a number that corresponds to the amount of electromagnetic radiation received by the sensor. These numbers are commonly referred to as digital numbers (DN) and are transferred to the corresponding pixel, which is georeferenced with its coordinates (x, y). The size of the pixels, i.e. the spatial resolution of the satellite image, depends on the sensitivity of the sensors, the satellite\'s distance from the Earth\'s surface, and the field of view.
+
+The sensor data is sent to ground centres in raw format, where it is processed, stored and distributed. The most common distribution format for satellite images is raster, which is widely used in Geographic Information Systems. Image processing is necessary for proper manipulation and interpretation. This process requires georeferencing of the information and light correction, depending on the type of sensor, orbital altitude, and position of the sensor relative to the Earth\'s surface. Depending on the level of processing, for example, progressively more processed Copernicus products are obtained, from unprocessed raw data (Level 0) through radiometrically and geometrically corrected data (Level 1) to data corrected for atmospheric effects (Level 2); see Chapter 6.
+
+Finally, manipulation and interpretation must be performed in accordance with the objective of the geospatial analysis. For example, a map can illustrate the distribution of a single aspect, such as temperature or photosynthetic activity, in the space using a single band; in this case, the design of the colour legend is crucial (see Chapter 7). A detailed representation allows fine distinctions between cells to be perceived, whereas detail is lost if values are grouped into too few classes. Furthermore, multiple bands can be used in a false colour composition, or the map can be manipulated by adding, subtracting, multiplying or dividing other maps or data sources. The map can also be interpreted by analysing the numerical values using simple geospatial analysis techniques, such as histograms.
+
+Before continuing, let us take a brief look at the history of satellite data acquisition.
+
+During the First World War, the precursors of modern remote sensing systems were developed, and aerial photography played a crucial role in this. Reconnaissance aircrafts equipped with conventional cameras flew over enemy territory to observe troop movements. Examining these photographs made it possible to determine the position and strength of enemy forces.
+
+This technique was developed even further during World War II. As part of the preparations for the Normandy landings (D-Day), aerial photographs were used to map the coastal conditions in order to identify the most suitable landing sites. By measuring the waves near the coast, it was possible to determine the wavelength and thus calculate the water depths. In addition, infrared film was used to identify green vegetation and distinguish it from camouflage nets.
+
+The 1960s saw the development of film sensitive to different wavelengths, which could be used to map different types of vegetation, for example. At the same time, mapping experiments were carried out using airborne radar systems. In 1960, TIROS 1, the first meteorological satellite, was launched into orbit. This satellite provided the US Weather Bureau with daily images of cloud formations and was a milestone in weather forecasting.
+
+Following the launch of Landsat 1 (originally named ERTS-1) in 1972, the first satellite of the Landsat programme, non-photographic remote sensing advanced rapidly. Landsat 1 carried a new type of sensor, the Multispectral Scanner (MSS), a considerable advance that led to major developments in digital image processing.
+
+Another milestone was the launch of the Copernicus Sentinel-2 mission in 2015. With its wide coverage and five-day revisit, Sentinel-2 provides continuity with, and extends the capabilities of, the French SPOT and US Landsat missions.
+
+### Satellite orbits
+
+Sensors mounted on satellites collect georeferenced data from the Earth\'s surface by scanning Earth from space as they move around it on specific orbits.
+
+An orbit is defined as the path travelled by an object in space due to the gravitational pull of another object, in this case, the Earth. The orbital height is the distance between the satellite and the Earth. For applications that require high-resolution images of a specific area, such as monitoring a lake or vegetation density, a high-resolution sensor must be used. Typically, this type of sensor captures a narrow strip and is located on a low Earth orbit (LEO) satellite, typically between about 450 km and 800 km above the Earth, as in the case of QuickBird (about 450 km) or Sentinel-2 (786 km).
+
+![Illustration of different satellite orbits around Earth --- including Low Earth Orbit (LEO), Medium Earth Orbit (MEO), Geostationary Earth Orbit (GEO), and Earth Observation (EO) satellites --- each positioned at varying altitudes for specific applications.](images/image81.png){width="60%" #fig-illustration-of-different-sate}
+
+A satellite stays in orbit because its high horizontal speed balances the Earth\'s gravitational pull: it is continuously \'falling\' around the Earth. Because there is almost no air resistance at these altitudes, its speed remains nearly constant. The lower the orbit, the stronger the gravitational pull and the faster the satellite must travel: a satellite at about 800 km moves at roughly 27,000 km/h and completes an orbit in about 100 minutes.
+
+The orbital period, together with the swath width of the sensor and the orbit design, determines how often the satellite passes over the same area, i.e. its revisit time or temporal resolution. A sun-synchronous satellite completes about 14 orbits a day, but because the Earth rotates beneath it, each orbit observes a different strip; the satellite returns to exactly the same ground track only after a complete repeat cycle. For example, each Sentinel-2 satellite has a revisit time of 10 days at the equator; with two satellites in the same orbit, 180° apart, the revisit improves to 5 days, and even more often at higher latitudes, where adjacent swaths overlap.
+
+**Low Earth orbits (LEO)**
+
+The low Earth orbit (LEO) is circular (or elliptical) and is located at an altitude of between 200 km and 2,000 km. The orbital period varies between 88 minutes and 127 minutes. Satellites in this orbit travel at around 27,000 km/h and make between 12 and 16 revolutions around the Earth per day. However, due to their proximity to Earth, their coverage area is smaller than that of other types of satellites. Constellations of LEO satellites are often launched in groups to form a network surrounding the Earth. In this way, they can cover large areas simultaneously by working together. This orbit is used by most Earth observation satellites (including Sentinel-1, -2 and -3), the International Space Station and the Hubble Space Telescope.
+
+Two special cases of this type of orbit are the polar orbit and the sun-synchronous orbit. In a polar orbit, satellites pass approximately over the poles; its inclination (the angle between the orbital plane and the equator) is close to 90°. This allows the satellite eventually to pass over nearly every point on Earth, which makes it ideal for global observation. The sun-synchronous orbit (SSO) is a near-polar orbit (inclination of about 98°), usually at 600--800 km, whose orbital plane keeps the same orientation with respect to the Sun throughout the year.
+
+![Satellite in a Sun Synchronous Orbit (SSO), illustrating its consistent Sun-Earth alignment and near-polar trajectory at an altitude between 600 km and 800 km.](images/image82.png){width="80%" #fig-satellite-in-a-sun-synchronous}
+
+The orbital inclination and altitude of these spacecraft are calibrated so that they always cross a given location at the same local solar time. This ensures that the lighting conditions for obtaining images are constant, making these satellites the ideal choice among all types of passive satellites for Earth observation and environmental monitoring.
+
+This also means that historical and current images from SSO satellites are very well suited for detecting changes such as crop growth dynamics, deforestation, forest fire prevention and monitoring, flooding and changes in the coastline.
+
+Passive optical sensors, commonly flown on sun-synchronous satellites, depend on sunlight. To compare images recorded over a period, measurements should be taken at the same local solar time so that illumination conditions are as similar as possible. The sun-synchronous orbit ensures this: the satellite always crosses a given latitude at the same local time (e.g. 10:30 for Sentinel-2). The Sun\'s elevation still changes with the seasons, so seasonal differences in illumination and shadows remain; they must be taken into account, for example by comparing images from the same season or by applying corrections.
+
+**Other orbits**
+
+Medium Earth orbits (MEO) lie between about 2,000 km and 35,786 km and are mainly used by navigation satellites such as GPS, Galileo and GLONASS. Geostationary orbits (GEO) lie at 35,786 km above the equator.
+
+Satellites in geostationary orbit appear motionless from the Earth because their orbital period equals the Earth\'s rotation period (23 h 56 min 4 s, the sidereal day). They therefore view the same region permanently and can record images at very short intervals, which is particularly important for weather observation (e.g. the Meteosat satellites), although their spatial resolution is coarse because of the large distance.
+
+### Satellite data acquisition
+
+Earth observation satellites vary depending on the type of orbit they follow, the payload they carry, and, in terms of remote sensing instruments, the spatial resolution, spectral characteristics, and swath width of the sensors.
+
+The type of orbit determines the spatial and temporal resolution of the images generated. Therefore, when choosing the type of orbit, all these parameters are defined at the beginning of the mission, considering its purpose, the data to be obtained and the services to be offered. Likewise, the objectives of monitoring missions determine the type of sensors used.
+
+In this section, we will explore how the chosen orbit impacts image acquisition and determines the data processing required, with a special focus on the Copernicus Sentinel-2 mission, the most widely used for vegetation monitoring.
+
+### The Copernicus programme
+
+This section focuses on the European Union\'s Copernicus programme, whose space component is coordinated by the European Space Agency (ESA), because of its high value for environmental observation in Europe and worldwide.
+
+The Copernicus programme was specifically designed to provide global data in near real time, which would also be applicable to local and regional needs, allowing us to better understand our planet and sustainably manage the environment in which we live.
+
+Copernicus operates its own satellites, the Sentinels, organised into families (Sentinel-1 to Sentinel-6) according to their mission objectives and instruments. Each family consists of one or more satellites working together, and they are complemented by contributing missions, i.e. other commercial or public satellites whose data are made available to Copernicus. The families most relevant to soil monitoring are:
+
+-   Sentinel-1: C-band synthetic aperture radar (SAR) imaging, day and night and in all weather conditions.
+
+-   Sentinel-2: high-resolution multispectral optical imaging of land surfaces.
+
+-   Sentinel-3: medium-resolution optical and thermal imaging and altimetry of land and ocean surfaces (e.g. land surface temperature).
+
+-   Sentinel-4 and Sentinel-5: atmospheric composition monitoring from geostationary and polar orbits, respectively (Sentinel-5P has been in orbit since 2017). Technical documentation for all missions is available on the Copernicus SentiWiki (https://sentiwiki.copernicus.eu).
+
+The programme became operational in 2014 with the launch of Sentinel-1A and is continuously being renewed and expanded: Sentinel-1C (2024) and Sentinel-1D (2025) ensure the continuity of the radar mission, and several new expansion missions are in preparation.
+
+Sentinel-2 provides systematic global coverage of land surfaces. The mission was designed as a constellation of two identical satellites in the same sun-synchronous orbit at 786 km, phased 180° apart to optimise coverage. Sentinel-2A was launched on 23 June 2015 and Sentinel-2B on 7 March 2017. Sentinel-2C, launched in September 2024, took over the operational role of Sentinel-2A on 21 January 2025, while Sentinel-2A continued in an extended campaign providing additional acquisitions. Sentinel-2D will eventually replace Sentinel-2B.
+
+By synchronising the orbit of the satellite with the Sun's angle, the angle of sunlight on the Earth\'s surface remains approximately constant during measurement, which minimises the potential impact of shadows and changes in ground illumination levels. The orbit inclination is 98.62°, and the Mean Local Solar Time (MLST) at the descending node occurs at 10:30 a.m. This MLST value was chosen as a compromise between an adequate level of solar illumination and minimisation of potential cloud cover. The MLST value is close to the local pass time of Landsat and almost identical to that of SPOT-5, which facilitates the integration of Sentinel-2 data with these existing and historical missions and contributes to the collection of time series data. The images and measurements collected by Sentinel-2 are compiled and processed at the Copernicus Ground Segment, where data are corrected, calibrated, and organised into global mosaics and time series products that are then made available to users through dedicated online platforms.
+
+The mission coverage (between latitudes 56° south and 84° north), together with the large field of view (covering an orbital swath width of 290 km) and its high revisit frequency (of 10 days at the equator with one satellite and 5 days with two satellites under cloud-free conditions), facilitate the monitoring and surveillance of variability in land surface conditions through the production of geospatial information at local, regional, national and international scales, covering land surfaces, large islands and coastal waters.
+
+![Example of Copernicus satellite imagery showing wide-swath coverage under partially cloudy conditions, used to monitor land surfaces and coastal regions across multiple spatial scales.](images/image83.jpg){width="80%" #fig-example-of-copernicus-satellit}
+
+The relative orbit positions of the Sentinel-2 satellites for a complete repeat cycle (143 orbits) are available as a KML file on the Sentinel-2 pages of the Copernicus SentiWiki.
+
+## Data acquisition with soil sensors
+
+Satellite imagery and drone-based surveys offer valuable aerial perspectives, but they often require ground validation to ensure accuracy. Soil sensors complement these technologies by delivering continuous, localised data from beneath the surface.
+
+The use of ground-based soil sensors has revolutionised how we monitor and manage agricultural systems and natural environments. These devices provide real-time, in-situ data about essential soil properties, enabling more precise and sustainable land management practices. From monitoring soil moisture and temperature to tracking pH and nutrient levels, soil sensors play a critical role in improving irrigation efficiency, optimising fertiliser application, and detecting potential issues like compaction or salinity before they impact crop productivity. This allows farmers and environmental scientists to gain a deeper understanding of the soil's health and behaviour across different seasons and weather conditions.
+
+When integrated into smart farming systems, soil sensors contribute to data-driven decisions that reduce resource waste, boost yields, and support long-term soil conservation. They are also used in educational and citizen science contexts to teach environmental monitoring principles.
+
+Before deploying soil sensors, it\'s important to consider factors such as sensor placement, calibration, and compatibility with data management platforms. This section focuses on how to effectively use soil sensors for environmental monitoring and precision agriculture, providing best practices for installation, data collection, and interpretation.
+
+### Soil sensor installation and data collection
+
+Proper **sensor installation** ensures accurate **data collection**.
+
+The *depth* at which sensors are placed depends on the crop type. For shallow-rooted crops, sensors are typically installed at depths of 10--20 cm, whereas deeper-rooted crops require placement at 30--60 cm. To obtain a comprehensive soil profile, it\'s advisable to use sensors at multiple depths.
+
+Sensor *location* is equally important. Sensors should be installed in at least two different locations within the study area to capture variations across different areas. This ensures that data reflects natural heterogeneity and improves the reliability of the analysis. It is not about verifying if both sensors give identical results but rather capturing meaningful differences across the terrain. Avoid placing sensors near field edges, tractor tracks, or any areas with irregular soil conditions. Instead, select representative areas with homogeneous soil properties. In fields with significant variability, deploying multiple sensors across different zones helps ensure reliable data collection.
+
+Sensor *stability* is crucial for consistent readings. Sensors must be in firm contact with the soil to avoid air gaps, which can lead to inaccurate measurements. In dry conditions, pre-wetting the soil before insertion can improve sensor-soil contact.
+
+The **frequency** of data collection should align with the monitoring objectives. For applications like irrigation scheduling, data might be collected every 15--30 minutes. Seasonal or long-term crop health monitoring typically requires 2--4 data points per day, while research projects may need custom or high-frequency collection schedules. Do consider how to balance frequency with available resources: for example, higher frequency also increases demands on data storage and transmission. Before implementing, ask yourself: do you have the resources to implement your planned frequency data collection schedule? Regular **calibration** is vital to maintain sensor accuracy. While factory calibration provides a baseline, field calibration is often necessary --- especially for sensors measuring moisture and salinity --- to account for specific soil characteristics. Over time, sensors can drift, so periodic verification using manual soil samples or laboratory analysis is recommended.
+
+### Methods for retrieving soil sensor data
+
+Collecting data from soil sensors is a key step in monitoring environmental conditions and ensuring accurate analysis. Data can be retrieved through local storage methods or via remote transmission, depending on the sensor system and available infrastructure.
+
+**A) Local storage**
+
+In this method, the sensor or datalogger stores measurements internally (e.g. in flash memory or on an SD card). Data must be **manually downloaded** by connecting the device to a computer or by accessing the memory card.
+
+To retrieve the information:
+
+-   Power off the device (if required).
+
+-   Remove the SD card or connect the sensor/datalogger using a USB cable.
+
+-   Transfer the data files to your computer.
+
+-   Open the files using spreadsheet software (e.g. Excel or Google Sheets). Files are typically in **.csv format**, with each column representing a variable such as time, soil moisture, or temperature.
+
+![Example of a .csv file with sensor data.](images/image84.png){width="100%" #fig-example-of-a-csv-file-with-sen}
+
+💡 **Practical Tip**: rename files with the date and location to keep your dataset organised.
+
+**B) Remote transmission**
+
+Advanced systems allow for **wireless data transfer** using technologies like Wi-Fi, or mobile networks (4G/5G). In these setups, data is sent to a **cloud platform** and can be accessed through a **mobile app**:
+
+-   Open the platform\'s web or mobile interface (e.g. the manufacturer\'s cloud service, such as METER ZENTRA Cloud).
+
+-   Log in with your credentials.
+
+-   Select the sensor or site.
+
+-   View data in real time or access historical records through tables and graphs.
+
+-   Use the "Export" or "Download" function to retrieve data in formats like **.csv** or **.xlsx**.
+
+### Hands-on practice: retrieving data from a ZL6 datalogger
+
+💡 Practical example: how to obtain data from a METER ZL6 datalogger, a widely used model.
+
+**Downloading the data**
+
+-   **USB Cable Connection**: connect the ZL6 to a computer or tablet using a USB cable to download stored data manually.
+
+![](images/image85.png){width="45%"}
+
+-   **Or use your Bluetooth with the ZENTRA Utility App**: use the **ZENTRA Utility** mobile app to wirelessly download data via Bluetooth. The app also allows device configuration and management.
+
+![](images/image86.png){width="100%"}
+
+-   **Or use the ZENTRA Cloud (Mobile Connection):**
+
+The ZL6 includes a **built-in SIM card** that transmits data to **ZENTRA Cloud**, provided a **yearly subscription** is active.
+
+![](images/image87.jpg){width="50%"}
+
+Users can monitor data in near real time, access historical trends, download data remotely, and configure devices online through the ZENTRA Cloud dashboard or the ZENTRA Utility software for Windows.
+
+A stable **mobile network signal** is required at the installation site.
+
+To activate cloud services, the **Serial Number** and **Password** (found inside the device) are needed.
+
+![](images/image88.png){width="60%"}
+
+**Visualising the data**
+
+Once the data is retrieved, it's essential to visualise and analyse it effectively. The **recommended tool for graphing soil sensor data is a spreadsheet program**, such as **Microsoft Excel or Google Sheets**. These applications allow users to plot variables like soil moisture, temperature, or salinity over time, making it easier to identify patterns, track trends, and make informed decisions. Creating graphs from sensor data helps highlight fluctuations that might not be obvious in raw numbers, supporting better interpretation and communication of findings.
+
+## Data acquisition with weather stations
+
+The use of weather stations has significantly enhanced the way we monitor and understand local climate conditions in both agricultural and environmental contexts. These systems collect accurate, real-time data on key atmospheric variables such as temperature, humidity, wind speed, rainfall, solar radiation, and barometric pressure. By providing hyper-local weather information, weather stations support better decision-making in areas like irrigation scheduling, pest and disease forecasting, crop protection, and natural resource management.
+
+Although weather forecasts from national services and satellite data provide valuable regional insights, on-site weather stations offer the granularity needed for precision agriculture and localised environmental monitoring. When integrated into farm management systems or environmental models, these stations help identify microclimate patterns and track weather-related risks, such as frost, drought, or excessive rainfall, and prepare plans to mitigate (or avoid) significant damage. This enables farmers and researchers to respond proactively and optimise operations based on real conditions rather than general forecasts.
+
+Setting up a weather station involves selecting the right sensors, ensuring proper placement, and configuring data logging or transmission systems. This section focuses on how to install and operate weather stations for field monitoring, with an emphasis on ensuring data accuracy and long-term reliability.
+
+### Installation and data collection
+
+To ensure accurate data collection, proper installation and site selection are essential. Air temperature and humidity sensors should be mounted 1.2--2.0 m above the ground, and wind sensors are typically installed at 2 m (agrometeorological stations) or 10 m (standard WMO height). The location of the station strongly influences data reliability: it should be placed in an open area, away from buildings, trees or other obstructions that can interfere with airflow or create artificial temperature fluctuations, ideally over natural grass or bare soil, since nearby concrete or asphalt surfaces distort temperature readings because they absorb and re-radiate heat.
+
+**Logging intervals** vary depending on the parameter being monitored and the specific application. Soil moisture data may be logged every 15 to 60 minutes to support responsive irrigation planning. Rainfall is often recorded at 10- to 15-minute intervals for runoff modelling during storm events. For temperature-based analyses such as frost tracking or growing degree day calculations, hourly to daily intervals are typically sufficient.
+
+Maintaining the accuracy and longevity of weather station components requires regular **calibration and upkeep**. For example, temperature and humidity sensors usually require factory recalibration annually. In terms of maintenance, it is important to keep sensors clean and free from debris or corrosion that could interfere with measurements. Additionally, checking for firmware updates and verifying signal strength ensures consistent data transmission and system reliability.
+
+### Methods for retrieving weather station data
+
+**Data** from weather stations can be **collected and stored** through a variety of methods. Many stations are equipped with onboard loggers that store data on internal memory or SD cards for manual download. Others use wireless transmission technologies such as LoRa, Zigbee, Wi-Fi, or mobile networks (3G/4G), depending on the distance between the station and the receiving system, as well as the landscape. Increasingly, weather stations are integrated with cloud platforms that enable real-time data access, historical tracking, and automated alerts through web interfaces or mobile apps.
+
+To enhance the interpretation of soil moisture patterns, it is highly beneficial to **compare sensor readings with local weather data**, particularly **precipitation and temperature**. Weather conditions have a direct impact on soil water availability---rainfall increases moisture levels, while high temperatures and wind can accelerate evaporation and drying. By correlating these climate variables with soil sensor data, researchers and farmers can better understand the causes behind observed trends, validate anomalies, and improve irrigation and land management decisions. This integrated approach helps ensure that changes in soil moisture are interpreted within the broader context of environmental conditions.
+
+## Self-assessment quiz
+
+Quiz questions (★ = suggested core question if the quiz is reduced to about ten questions)
+
+**★ Which of the following is NOT a characteristic of pre-processed remotely sensed data?**
+
+A\) They have already undergone geometric and radiometric calibration.
+
+B\) They are typically provided by international space agencies such as NASA or ESA.
+
+C\) They require specialised technicians to perform calibration before use.
+
+D\) They allow spatial and multi-temporal comparisons at a global scale.
+
+***Correct answer: C***
+
+Feedback: pre-processed data and products have already been calibrated by the provider, so they can be used by non-experts; A, B and D are true characteristics of pre-processed data.
+
+Why are satellite missions often preferred for continuous soil or vegetation monitoring?
+
+A\) They acquire data systematically and frequently over the same areas and keep long archives.
+
+B\) They provide higher geometric resolution than aerial surveys.
+
+C\) They do not require any calibration before use.
+
+D\) They only capture data during leaf-off periods, ensuring soil visibility.
+
+::: {.callout-tip collapse="true"}
+## Show answer
+
+Correct answer: A
+
+Feedback: satellites revisit the same area on a fixed schedule and provide multi-year archives; their geometric resolution is usually coarser than that of aerial surveys (B), they still require calibration (C) and they acquire data all year round (D).
+
+:::
+
+**What is one of the primary benefits of using drones equipped with sensors in agro-forestry management?**
+
+A\) They eliminate the need for Geographic Information Systems (GIS).
+
+B\) They provide high-resolution data for measuring vegetation structure and morphometry.
+
+C\) They replace the need for satellite remote sensing data.
+
+D\) They can only be used for small-scale agricultural monitoring.
+
+***Correct answer: B***
+
+*Feedback: drones provide very high-resolution data on vegetation structure and morphometry; they complement, but do not replace, GIS (A) and satellite data (C), and they are not limited to small agricultural plots (D).*
+
+**★ Which factor is crucial when selecting remotely sensed images for soil and vegetation analysis?**
+
+A\) The availability of low-cost aerial surveys only.
+
+B\) The sensor's technical attributes and the phenological cycle of the vegetation.
+
+C\) The assumption that all remote sensing data are suitable for any application.
+
+D\) The use of only raw images, as they do not require processing.
+
+::: {.callout-tip collapse="true"}
+## Show answer
+
+Correct answer: B
+
+Feedback: the choice of images must match the sensor\'s technical attributes and the phenological stage of the vegetation; not all data suit every application, and raw images do require processing.
+
+:::
+
+**★ What does Ground Sample Distance (GSD) represent in aerial imagery?**
+
+A\) The total number of pixels in an image.
+
+B\) The physical size of the camera sensor.
+
+C\) The ground dimension of a pixel in the image.
+
+D\) The altitude of the satellite capturing the image.
+
+***Correct answer: C***
+
+*Feedback: GSD is the ground distance covered by one pixel; it is not the number of pixels (A), the sensor size (B) or the platform altitude (D).*
+
+**★ Which parameter in the GSD formula can be adjusted in the flight plan design?**
+
+A\) The camera's focal length (f).
+
+B\) The relative flight altitude (H).
+
+C\) The physical size of the pixel on the sensor (p).
+
+D\) The spectral resolution of the sensor.
+
+***Correct answer: B***
+
+*Feedback: focal length and pixel size are fixed by the camera; the flight altitude is the parameter set in the flight plan.*
+
+Why are thermal and hyperspectral sensors often flown with a larger GSD?
+
+A\) To improve the image\'s colour accuracy.
+
+B\) To increase the signal-to-noise ratio of these sensors.
+
+C\) To capture more bands in the visible spectrum.
+
+D\) To increase the frequency of data acquisition.
+
+***Correct answer: B***
+
+*Feedback: a larger ground pixel collects more energy, which increases the signal-to-noise ratio; GSD does not affect colour accuracy, the visible bands captured or the acquisition frequency.*
+
+What is the primary advantage of high spectral resolution in agroforestry applications?
+
+A\) It improves the ability to differentiate and recognise vegetation.
+
+B\) It reduces the need for aerial surveys.
+
+C\) It eliminates the influence of weather conditions on image quality.
+
+D\) It decreases the cost of remote sensing technologies.
+
+***Correct answer: A***
+
+*Feedback: more and narrower bands allow finer discrimination of vegetation types and conditions; spectral resolution does not remove the need for surveys, the influence of weather or costs.*
+
+Why do satellite missions usually provide more frequent repeat observations than airborne surveys?
+
+A\) They operate at lower altitudes.
+
+B\) They use higher-resolution cameras.
+
+C\) They can conduct frequent observations without high operational costs.
+
+D\) They are unaffected by weather conditions.
+
+***Correct answer: C***
+
+*Feedback: once in orbit, satellites revisit the same area systematically at no extra operational cost; they fly much higher than aircraft (A), usually have coarser resolution (B), and optical sensors are affected by clouds (D).*
+
+**★ What does the baseline (B) between frames depend on?**
+
+A\) The size of the aircraft.
+
+B\) The latitudinal overlap of the images.
+
+C\) The flight altitude and image overlap percentage.
+
+D\) The camera\'s spectral resolution.
+
+***Correct answer: C***
+
+*Feedback: the baseline is the distance between consecutive photo centres; it depends on the image footprint (a function of flight altitude and camera) and on the required overlap.*
+
+★ If the calculated shutter interval (tₛ) is shorter than the minimum interval allowed by the camera, what should be done?
+
+A\) Increase the altitude of the flight.
+
+B\) Reduce the aircraft\'s speed.
+
+C\) Increase the focal length of the camera.
+
+D\) Increase the physical pixel size of the sensor.
+
+***Correct answer: B***
+
+*Feedback: reducing the speed lengthens the time between photos for the same baseline. Increasing the altitude also lengthens the baseline but makes the GSD coarser, so it is only an option if a coarser GSD is acceptable.*
+
+Why is flight planning software such as Mission Planner useful?
+
+A\) It eliminates the need for remote sensing data calibration.
+
+B\) It automates the entire data acquisition process without human intervention.
+
+C\) It helps define flight characteristics such as altitude, speed, and coverage to meet survey requirements.
+
+D\) It replaces the need for photogrammetric processing.
+
+***Correct answer: C***
+
+*Feedback: planning software calculates altitude, speed, flight lines and overlap to meet the survey requirements; calibration, supervision and photogrammetric processing are still needed.*
+
+**Which type of sensor is required to detect thermal anomalies or evapotranspiration balances?**
+
+A\) RGB sensor.
+
+B\) Hyperspectral sensor.
+
+C\) Thermographic sensor.
+
+D\) LiDAR sensor.
+
+***Correct answer: C***
+
+*Feedback: thermal anomalies and evapotranspiration are related to surface temperature, which only thermal (thermographic) sensors measure.*
+
+**★ Why is it important to install sensors in at least two different locations within the study area?**
+
+A\) To measure different moisture levels in different parts of the soil.
+
+B\) To ensure that both sensors give the same data.
+
+C\) Because they only work correctly in pairs.
+
+D\) For the sensors to measure air temperature as well.
+
+***Correct answer: A)***
+
+*Feedback: two or more locations capture the natural variability of the field; the aim is not to obtain identical readings, and sensors do not need to work in pairs.*
+
+**Which tool is recommended for plotting soil sensors data?**
+
+A\) A spreadsheet (such as Excel).
+
+B\) A text editor (such as Word).
+
+C\) Image processing software.
+
+D\) Map editing tools.
+
+***Correct answer: A)***
+
+*Feedback: spreadsheets (or similar tools) plot time series of sensor readings easily; text editors, image software and map editors are not designed for this.*
+
+**★ What additional data is useful to compare with the observed moisture patterns?**
+
+A\) Climatic data for the study area (such as precipitation or temperature).
+
+B\) Historical land use data.
+
+C\) Aerial photographs of the area.
+
+D\) Topographic maps.
+
+***Correct answer: A)***
+
+*Feedback: precipitation and temperature directly explain increases and decreases in soil moisture; the other data are useful context but do not explain short-term changes.*
+
+**What type of sensor needs to emit radiation to obtain images?**
+
+A\) Thermal sensor
+
+B\) Active (radar) sensor
+
+C\) Hyperspectral sensor
+
+D\) Multispectral sensor
+
+***Correct answer: B)***
+
+*Feedback: radar is an active sensor: it emits microwaves and records the backscattered signal; thermal, hyperspectral and multispectral sensors are passive.*
+
+**★ Which type of orbit is best suited to monitor an area at the same local time each day?**
+
+A\) Geostationary
+
+B\) Heliosynchronous (SSO)
+
+C\) Medium (MEO)
+
+D\) Low (LEO)
+
+***Correct answer: B)***
+
+*Feedback: a sun-synchronous orbit crosses each latitude at the same local solar time; a geostationary satellite sees the same area permanently but at very coarse resolution.*
+
+Which of these satellites was the first to carry a multispectral scanner (MSS)?
+
+A\) Sentinel-2.
+
+B\) SPOT.
+
+C\) LANDSAT-1.
+
+D\) IKONOS
+
+***Correct answer: C)***
+
+*Feedback: Landsat 1 (1972) carried the first Multispectral Scanner (MSS); SPOT, IKONOS and Sentinel-2 were launched later.*
+
+**What is the advantage of using LEO satellite constellations such as Sentinel-2A and 2B?**
+
+A\) Lower launch cost.
+
+B\) Higher thermal resolution.
+
+C\) Higher revisit frequency and global coverage.
+
+D\) Better images at night
+
+***Correct answer: C)***
+
+*Feedback: two satellites in the same orbit, 180° apart, halve the revisit time (5 days for Sentinel-2) and provide systematic global coverage.*
+
+**★ What does \"Level 2\" represent in the Copernicus data processing levels?**
+
+A\) Uncalibrated and uncorrected data.
+
+B\) Grayscale display only.
+
+C\) Ready-to-use thematic maps.
+
+D\) Atmospherically and geometrically corrected data, ready for quantitative analysis
+
+***Correct answer: D)***
+
+*Feedback: Level-2A products are orthorectified, atmospherically corrected surface reflectance, ready for quantitative analysis; Level-0 and Level-1 data are less processed.*
+
+**What is the main reason for discarding satellite images in agricultural analysis?**
+
+A\) Poor thermal calibration.
+
+B\) Presence of persistent clouds.
+
+C\) Very small pixel size.
+
+D\) Low zoom level.
+
+***Correct answer: B)***
+
+*Feedback: persistent clouds hide the surface in optical images and are the most frequent reason for discarding scenes.*
+
+**What happens if geometric errors in satellite imagery are not corrected?**
+
+A\) True colour is lost.
+
+B\) Images are not correctly aligned with the terrain.
+
+C\) Spectral resolution is reduced.
+
+D\) NDVI cannot be calculated.
+
+***Correct answer: B)***
+
+*Feedback: uncorrected geometric errors misalign images with the terrain and with other layers, which prevents accurate comparisons.*

@@ -1,0 +1,15 @@
+# Integrating, analysing and modelling soil data
+
+Level 3 builds on the foundations and practical skills developed in Levels 1 and 2. It focuses on accessible workflows for integrating data from multiple sources (Chapter 9), analysing them spatially and over time (Chapter 10) and using models and decision-support tools such as QGIS and FaST Navigator (Chapter 11). A final case study (Chapter 12) brings these skills together.
+
+::: {.callout-note icon=false}
+## Learning outcomes
+
+Learning outcomes of Level 3. By the end of this level, you will be able to:
+
+- integrate soil data from multiple sources (sensors, drones, satellites, laboratory analyses) into unified, spatially and temporally consistent formats (Chapter 9);
+- perform spatial analysis in QGIS with tools such as interpolation, raster calculation and multi-layer overlay, and analyse time series of NDVI and sensor data (Chapter 10);
+- use modelling approaches (empirical, machine learning and geostatistical) to predict soil properties and identify risk zones, and evaluate their accuracy (Chapter 11);
+- develop fertilisation strategies with FaST Navigator by entering soil, crop, plot and fertiliser data to obtain tailored nutrient recommendations (Chapter 11);
+- interpret model results and apply them to decision-making in agriculture, conservation, land-use planning and NBS implementation (Chapters 11--12).
+:::

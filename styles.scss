@@ -1,0 +1,10 @@
+/*-- scss:defaults --*/
+$primary: #2c8486;
+$link-color: #2b00b2;
+$font-family-sans-serif: Arial, "Liberation Sans", Helvetica, sans-serif;
+
+/*-- scss:rules --*/
+h1, h2, h3 { color: #2c8486; }
+h4 { color: #404040; }
+.callout-note { border-left-color: #948d1d !important; }
+figure figcaption { font-size: 0.85em; color: #505050; }

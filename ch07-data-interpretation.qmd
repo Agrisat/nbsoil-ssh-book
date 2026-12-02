@@ -1,0 +1,1513 @@
+# Data interpretation
+
+This chapter shows how to interpret the data acquired and processed in Chapters 5 and 6. It starts with ground sensors (Section 7.1) and weather stations (Section 7.2) and continues with drone and satellite images (Section 7.3), for which two complementary approaches are used: spatial analysis, either visual (colour legends and identification of objects such as vegetation, water or bare soil) or numerical (histograms and statistics such as the mean, extremes and standard deviation); and temporal analysis (time series and change detection, Section 7.6). Guided exercises (Section 7.4), the main digital tools (Section 7.5) and the case studies in Chapter 8 complete the picture.
+
+In this section, we will focus on the critical skill of interpreting data gathered through digital tools for soil monitoring. As we explore various data sources, including satellite imagery, vegetation indices, and environmental measurements, you will learn how to interpret these data to monitor soil health, track changes over time, and apply Nature-Based Solutions (NBS). Interpreting soil data is fundamental to ensuring the successful implementation of NBS, as it enables us to restore ecosystems and enhance resilience to environmental challenges.
+
+Data interpretation refers to the process of analysing and making sense of raw data to extract meaningful insights, identify patterns, and draw conclusions. By understanding the context of data, we can make informed decisions and develop strategies that lead to effective land management.
+
+![](images/image89.jpg){width="80%"}
+
+To analyse and interpret soil data, a variety of tools are commonly used, such as:
+
+-   **GIS** (Geographic Information Systems): to generate spatial maps showing the distribution of soil parameters.
+
+-   **Statistical analysis software** (Excel, R, Python, MATLAB): to process datasets, identify trends, and create predictive models.
+
+-   **Cloud-based monitoring platforms**: some sensor networks transmit real-time data to web or mobile applications, enabling dynamic data interpretation.
+
+It's important to note that the interpretation of soil sensor data varies depending on the context and the goals of the analysis. The same data can have different implications in agricultural systems, forestry, environmental assessments, or urban development. Collecting data is only the first step --- values must be compared to established thresholds, analysed through models, and linked to other factors to support well-informed decisions.
+
+Let\'s dive into the key concepts and techniques that will equip you with the skills to interpret soil data and apply it effectively in real-world scenarios.
+
+## Interpretation of data from ground sensors
+
+Ground sensors provide **real-time measurements** of soil conditions, making them essential for tracking rapid changes. Interpreting these data involves comparing recorded values with optimal ranges and analysing their impact on ecosystems or agricultural production. This information is key for making informed decisions regarding irrigation, fertilisation, and land management.
+
+In **Level 1**, we explored the main variables measured by soil sensors, including moisture, temperature, electrical conductivity, pH, and fertility. Building on that foundation, we will now focus on how to interpret these readings and apply them effectively in soil monitoring. This involves strategically placing sensors in different soil zones, recording readings at regular intervals to detect fluctuations, and analysing trends over time. By integrating sensor data with remote sensing technologies, we can achieve a more comprehensive understanding of soil health, improving long-term resource management and sustainability.
+
+### Soil moisture
+
+Soil moisture is expressed as volumetric water content (%) or, when measured with tensiometers, as soil water tension (centibars, cb). It affects plant water availability, microbial activity and nutrient mobility. Thresholds depend strongly on soil texture: ideally, readings should be compared with the field capacity and wilting point of each soil. The volumetric values below are indicative.
+
+**🔍 Interpretation**
+
+-   Low moisture (below about 8--10% in sandy soils or 20--25% in clay soils): water deficit, which may cause water stress in crops.
+
+✅**Recommendation**: increase irrigation or improve water retention with organic matter.
+
+-   Optimal moisture (about 10--20% in sandy soils, 30--45% in clay soils): good balance for plant growth.
+
+-   Excess moisture (close to saturation, above about 30--35% in sandy soils or 50% in clay soils): may indicate poor drainage or over-irrigation and increases the risk of oxygen deficiency (anoxia) and root diseases.
+
+✅ Recommendation: improve drainage or reduce irrigation.
+
+![](images/image90.jpg){width="90%"}
+
+### Soil temperature
+
+Measured in degrees Celsius (°C), soil temperature influences seed germination, root growth and biological activity.
+
+**🔍 Interpretation**
+
+-   **Low temperature** (\<10°C). Slows down root growth and microbial activity, as well as delaying seed germination.
+
+✅**Recommendation**: use mulching or irrigation with warm water in greenhouses.
+
+-   **Optimal temperature** (15-25°C). Indicative of optimal crop growth.
+
+-   **High temperature** (\>30°C). Causes excessive evaporation, crop stress and microbial death.
+
+✅**Recommendation**: increase irrigation or provide shade.
+
+![](images/image91.jpg){width="90%"}
+
+### Electrical conductivity (EC)
+
+EC measures the amount of dissolved salts in the soil, expressed in dS/m or mS/cm.
+
+**🔍 Interpretation**
+
+-   **Low EC** (\<0.2 dS/m). Indicates low fertility or nutrient deficiency.
+
+✅**Recommendation**: apply fertilisers.
+
+-   **Optimal EC** (0.2-2 dS/m). Indicates good fertility level, no excess salts.
+
+-   **High EC** (\>2 dS/m in sensitive crops, \>4 dS/m in resistant crops). Indicates excessive salinity, which can affect water absorption by roots.
+
+✅**Recommendation**: deep irrigation (soil flushing) or using salt-tolerant crops.
+
+![](images/image92.jpg){width="90%"}
+
+### Soil pH
+
+Measured on a scale from 0 to 14, soil pH controls the solubility and absorption of nutrients.
+
+**🔍 Interpretation**
+
+-   Acidic soil (pH \< 5.5): may indicate calcium and phosphorus deficiency and possible aluminium toxicity.
+
+✅**Recommendation**: apply agricultural lime.
+
+-   Optimal pH (about 6.0--7.5): best range for nutrient availability for most crops (some crops tolerate or prefer more acidic soils).
+
+-   Alkaline soil (pH \> 7.5): may indicate iron, manganese and/or zinc deficiencies.
+
+✅**Recommendation**: apply organic matter or elemental sulphur.
+
+![](images/image93.jpg){width="90%"}
+
+### Soil fertility (organic matter and nutrients)
+
+Organic matter content (%) and nutrient availability (N, P, K, etc.) determine the soil\'s capacity to support crop growth.
+
+**🔍 Interpretation**
+
+-   **Low organic matter** (\< 2%). Indicates a soil poor in nutrients and water retention.
+
+✅**Recommendation**: add compost or manure.
+
+-   **Optimal organic matter** (2-5%). Indicates a fertile and healthy soil ideal for plant growth.
+
+-   High organic matter (\> 5%): generally beneficial; very high values, typical of organic or poorly drained soils, may be associated with waterlogging and slow decomposition.
+
+✅ Recommendation: if waterlogging occurs, improve drainage and aeration.
+
+![](images/image94.jpg){width="90%"}
+
+Interpreting multiple parameters together provides **a more complete soil analysis**:
+
+-   **Low moisture + high EC** → Salt accumulation**.**
+
+**✅ Recommendation**: soil flushing.
+
+-   **High pH + low EC** → Alkaline soil with poor nutrients.
+
+✅ **Recommendation:** apply amendments.
+
+-   **High temperature + low humidity** → Water stress.
+
+✅ **Recommendation:** adjust irrigation.
+
+Interpretation of these data allows **soil management optimisation** across different fields. In **agriculture**, soil monitoring improves irrigation and fertilisation patterns, while in **forestry** it supports reforestation projects and helps evaluate the impact of climate change and carbon sequestration in forests. As for **environmental conservation**, soil monitoring allows detection and identification of contaminants in the environment, along with detection of soil degradation. Finally, in **urban** settings, soil monitoring facilitates determination of soil capacity to support infrastructure and urban green spaces.
+
+### Quiz: ground sensor data {.unnumbered}
+
+1.  **You are monitoring soil moisture in a clay soil field and notice levels are consistently above 60%. What is the best course of action?**
+
+A\) Increase irrigation frequency to ensure water availability.
+
+B\) Improve drainage or reduce irrigation to prevent root diseases.
+
+C\) Apply fertiliser to compensate for excess moisture.
+
+D\) Ignore it, as high moisture levels always benefit plant growth.
+
+***Correct answer: B)***
+
+2.  **A farmer installs a soil pH sensor and gets a reading of 5.0. What potential problem could arise, and how can it be corrected?**
+
+A\) The soil is too alkaline, and plants may suffer from zinc toxicity; apply agricultural lime.
+
+B\) The soil is optimal for most crops; no action is needed.
+
+C\) The soil is too acidic, which may cause phosphorus deficiency; apply agricultural lime.
+
+D\) The soil lacks nitrogen; increase irrigation to flush out acidity.
+
+***Correct answer: C)***
+
+3.  **A vineyard owner wants to check if their soil has adequate fertility. Which of the following soil sensor readings would indicate a need for organic matter improvement?**
+
+A\) Organic matter \>5% and EC = 3 dS/m.
+
+B\) Soil pH of 6.8 and organic matter at 4%.
+
+C\) Soil temperature of 18°C and high moisture retention.
+
+D\) Organic matter \<2% and EC \< 0.2 dS/m.
+
+***Correct answer: D)***
+
+## Interpretation of weather station data
+
+Weather stations help us understand atmospheric conditions in a region in real-time. Below, we explain how to interpret the main weather variables, and their impact on soil.
+
+### Air temperature and humidity
+
+Air temperature and humidity affect soil moisture retention, microbial activity, and plant transpiration.
+
+**Air temperature**
+
+Measured in degrees Celsius (°C) or Fahrenheit (°F).
+
+**🔍 Interpretation**
+
+-   **Frost risk** (0ºC or lower). Frost can damage crops and natural vegetation.
+
+✅ **Recommendation:** protect crops with covers or irrigation techniques to reduce temperature drops.
+
+-   **Decrease in temperature**. May signal a cold front, nighttime cooling, or transition to winter.
+
+-   **Increase in temperature**. Can indicate the arrival of a heatwave or a seasonal change to summer.
+
+✅ **Recommendation:** use irrigation and mulching to prevent soil drying.
+
+**Air humidity**
+
+Expressed as a percentage (%) of saturation.
+
+**🔍 Interpretation**
+
+-   **Low humidity** (\<30%). Air is dry, which can dry out soil, increase wildfire risk, and reduce plant growth.
+
+✅ **Recommendation:** use irrigation and mulching to prevent soil drying.
+
+-   **High humidity** (\> 70%). Air is saturated with water vapour, which can lead to rain, fog, or storms and increase disease risk in crops.
+
+-   **100% Humidity**. Air is fully saturated and cannot hold any more water vapour, leading to rain or fog formation.
+
+### Atmospheric pressure
+
+Measured in hectopascals (hPa) or millibars (mb), atmospheric pressure changes can predict upcoming weather conditions.
+
+**🔍 Interpretation**
+
+-   **Low pressure** (\< 1013 hPa). Associated with storms, rain, and unstable weather.
+
+✅ **Recommendation:** before storms, improve field drainage to prevent waterlogging.
+
+-   **High pressure** (\> 1013 hPa). Generally associated with clear skies and stable weather. High pressure can cause periods of drought.
+
+✅ **Recommendation:** in drought conditions monitor irrigation.
+
+-   **Rapid pressure drops**. Often a signal of approaching storms or cold fronts.
+
+### Wind direction and speed
+
+Direction from which wind is blowing (in degrees) and its speed (in km/h or m/s).
+
+**🔍 Interpretation**
+
+-   **Wind direction**. Indicates where wind is coming from. For example, a North wind indicates that wind is blowing from the North to the South. Winds can influence the local climate, as in the case of ocean winds, which bring moisture, or continental winds, which are usually dry.
+
+-   **Wind speed**.
+
+    -   **Light winds** (\< 10 km/h). May not have a direct impact on climate, but relevant in the dispersion of pollen, or in moisture balance.
+
+    -   **Strong winds** (\> 40 km/h). May be associated with storms or bad weather fronts. Can increase evaporation and cause soil erosion.
+
+✅ **Recommendation:** plant windbreaks (trees, hedges) to reduce soil erosion. In dry regions, use cover crops or mulch to prevent soil particles from blowing away.
+
+-   **Extreme winds** (\> 100 km/h). Usually indicate severe storms or hurricanes.
+
+### Precipitation
+
+Directly influences soil moisture, erosion, and nutrient leaching, usually expressed in millimetres (mm).
+
+**🔍 Interpretation**
+
+-   **Light rainfall** (\< 2 mm). Helps keep soil moist but does not significantly change soil conditions.
+
+✅ **Recommendation:** in drought conditions, store rainwater for irrigation and use soil moisture sensors to optimise water use.
+
+-   **Heavy rainfall** (\> 20 mm). Can cause flooding, landslides, and soil erosion.
+
+✅ **Recommendation:** improve soil drainage and use cover crops to prevent erosion.
+
+-   **Short but intense rain**. Can lead to water runoff and soil nutrient loss.
+
+-   **Long, steady rain**. More likely to recharge groundwater but may also cause long-term flooding.
+
+### Solar radiation
+
+Measured in W/m² (watts per square metre). Significantly impacts soil temperature, microbial activity, and plant growth.
+
+**🔍 Interpretation**
+
+-   **Low solar radiation** (\< 100 W/m²). Usually occurs on cloudy days or at night, reducing photosynthesis.
+
+✅ **Recommendation:** choose plant species that tolerate lower light levels.
+
+-   **High solar radiation** (\> 600 W/m²). Indicates a sunny, clear day, which favours photosynthesis in plants and solar energy production but increases soil drying.
+
+✅ **Recommendation:** use shading techniques and apply organic mulches to retain soil moisture.
+
+### Concentration of gases (CO₂, O₃, NO₂, etc.)
+
+Measures the concentration of different gases in the atmosphere, affecting soil chemistry, microbial communities, and plant health.
+
+**🔍 Interpretation**
+
+-   **High CO~2~ levels**. Linked to human activities like industry and transportation; may indicate climate change impacts.
+
+-   **High O~3~ and NO~2~ levels**. Signs of air pollution, which can harm soil and human and plant health.
+
+✅ **Recommendation:** use soil amendments to improve microbial activity and reduce pollutant effects. Near industrial areas, regularly monitor soil health to detect contamination early.
+
+The analysis of atmospheric data provides key insights into soil health management across various sectors, including agriculture, forestry, environmental conservation, and urban planning. In **agriculture**, the measurement of these variables allows to predict the weather. This allows for adaptive management of agricultural practices to environmental conditions, making it more efficient. In **forestry**, atmospheric data are vital for monitoring forest health and to prevent droughts and fires. On the other hand, in **environmental conservation**, atmospheric data offer valuable insights into climate change and its impact on soil health and ecosystem functioning, guiding efforts for habitat preservation and pollution control. Finally, in **urban** environments, monitoring of atmospheric variables supports urban planning efforts to promote energy efficiency and comfortable urban living conditions, flood resilience planning, and especially, understanding urban heat islands, where city areas experience higher temperatures due to human activity, and designing effective mitigation strategies, such as incorporating green infrastructure.
+
+### Quiz: weather station data {.unnumbered}
+
+1.  **The air humidity in an agricultural area drops below 30%. What impact might this have on soil and crops?**
+
+A\) It helps prevent soil erosion and maintains optimal plant growth.
+
+B\) It increases microbial activity, improving soil fertility.
+
+C\) It accelerates soil drying, leading to water stress in plants.
+
+D\) It has no major effect unless combined with strong winds.
+
+***Correct answer: C)***
+
+2.  **A rapid drop in atmospheric pressure is detected. What is the most likely scenario?**
+
+A\) A cold front or storm is approaching.
+
+B\) A heatwave is developing.
+
+C\) Conditions will remain stable with clear skies.
+
+D\) Increased photosynthesis due to better air quality.
+
+***Correct answer: A)***
+
+3.  **A farmer in a dry region wants to protect crops from soil erosion due to wind. What is the best strategy?**
+
+A\) Apply more fertilisers to strengthen plant roots.
+
+B\) Reduce irrigation to minimise soil movement.
+
+C\) Install windbreaks and use cover crops.
+
+D\) Increase soil tilling to prevent wind impact.
+
+***Correct answer: C)***
+
+## Interpretation of drone and satellite data
+
+When using UAVs (drones) or satellites to monitor soil, the primary output consists of geo-referenced images and thematic maps that reveal detailed information about soil and vegetation conditions over large areas. These aerial datasets are powerful tools for tracking both short-term and long-term changes but interpreting them effectively requires an understanding of remote sensing principles and the types of sensors involved. Each sensor captures a specific portion of the electromagnetic spectrum, enabling analysis of key soil and plant characteristics such as vegetation health, moisture levels, compaction, or salinity.
+
+**Drones (UAVs)** are particularly useful for high-resolution, short-term assessments. Planning UAV flights with overlapping images ensures full field coverage, and the imagery can be processed into detailed raster maps with photogrammetric software such as Pix4D, Agisoft Metashape or OpenDroneMap and then analysed in QGIS. These maps allow vegetation indices such as NDVI and thermal maps to be calculated, which help to identify plant stress and other anomalies that may point to soil problems. Drones are also ideal for monitoring changes before and after specific events such as irrigation, providing near-real-time insight into how the soil responds.
+
+**Satellites** complement drones with a broader, long-term perspective. The Copernicus Data Space Ecosystem (https://dataspace.copernicus.eu) provides free access to Sentinel imagery: Sentinel-2 data are especially useful for monitoring vegetation and soil condition, while Sentinel-1 synthetic aperture radar (SAR) is sensitive to soil moisture even under cloudy skies. By comparing images over weeks, months or years, gradual trends in soil health, productivity or degradation can be detected.
+
+Commonly used platforms for processing and interpreting this imagery include Google Earth Engine (https://earthengine.google.com), for large-scale, cloud-based analysis; the Copernicus Browser (https://browser.dataspace.copernicus.eu) and NASA Earthdata (https://www.earthdata.nasa.gov), for accessing and visualising open satellite imagery; and ESA\'s SNAP toolbox (https://step.esa.int) and QGIS (https://qgis.org) for desktop processing.
+
+By using false-colour composites---typically combining near-infrared (NIR), shortwave infrared (SWIR), and red bands---users can more easily detect subtle variations in vegetation and soil. Additionally, time-series analysis of this imagery allows for a deeper understanding of how soil conditions evolve across seasons and years. These analyses can be performed using the Copernicus Sentinel data and commonly available GIS or remote sensing tools, such as SNAP, QGIS, or Google Earth Engine. Step-by-step tutorials for generating false-colour composites and time series are available in the Copernicus Data Space Ecosystem documentation (https://documentation.dataspace.copernicus.eu) and on ESA training portals, helping users apply these techniques effectively.
+
+The integration of UAV precision, satellite scale, and ground sensor detail offers a powerful, multilayered view of the soil environment. This combination enables more accurate and timely decisions in agriculture, forestry, environmental studies, and urban development. It is important to note that the interpretation of remote sensing data varies depending on the specific context and goals of the analysis. The same data may be used differently to inform strategies in crop management, forest conservation, erosion control, or urban planning. To determine which approach or combination of tools is best suited for their needs, users can consult specialised training materials, online tutorials, and guidelines provided by organisations such as Copernicus, ESA, FAO, or local agricultural and environmental agencies.
+
+Satellite image interpretation is a sophisticated process that involves extracting meaningful information (both quantitative and qualitative) from images obtained from space. In short, it involves transforming raw post-processed data into valuable information about objects and phenomena on Earth, which helps decision-making in many fields. To do this, it is essential to select the right satellite for the object to be analysed. The table below summarises the most commonly used sensors for monitoring vegetation, soil and urban elements.
+
++-----------------+-----------------+-----------------+-----------------+
+|                 | **Vegetation**  | **Soil (Bare)** | **Urban**       |
++=================+=================+=================+=================+
+| **Optical**     | X               | X               |                 |
++-----------------+-----------------+-----------------+-----------------+
+| **Radar**       |                 | X               | X               |
++-----------------+-----------------+-----------------+-----------------+
+| **Thermal**     | X               | X               | X               |
++-----------------+-----------------+-----------------+-----------------+
+
+: Satellite sensor types most commonly used for monitoring vegetation, bare soil and urban areas. {#tbl-satellite-sensor-types-most-co}
+
+The interpretation of satellite images involves both spatial analyses, to identify patterns, and temporal analysis, to monitor the evolution of patterns over time. An example of the application of visual pattern interpretation is to identify agricultural and urban expansion. Likewise, understanding and analysing this spatial data for soil monitoring is crucial for decision-making in agriculture, environmental management, and land-use planning.
+
+This section looks in more detail at both the spatial analysis -including visual and numerical interpretation methods- and the temporal analysis.
+
+### Spatial analysis
+
+Spatial analysis allows us to analyse the repeated spatial arrangement of objects, helping us to identify patterns, trends, and anomalies on Earth.
+
+The image interpretation process is based on several key techniques:
+
+-   **Detection and identification** involve recognising specific targets within an image, such as vegetation types, soil composition or water bodies. The level of detail extracted is directly correlated with spatial and spectral resolution, with higher resolutions allowing for more accurate identification.
+
+-   **Delimitation** involves outlining identified targets for cartographic purposes. This interpretation technique is essential for creating accurate maps of land cover, urban areas, or natural resources. Identification and delimitation are the basis for image classification, a process that divides entire images into discrete categories.
+
+-   **Enumeration** focuses on counting specific phenomena within an image. Building on detection and identification, enumeration allows for the quantification of features such as the number of trees, buildings, or vehicles in a given area. This step in satellite image interpretation is particularly valuable for [forestry issues](https://eos.com/es/blog/manejo-forestal/), urban planning, and traffic analysis.
+
+-   **Measurement** involves measuring various aspects of the identified targets. This is perhaps the most comprehensive technique in satellite image interpretation. It can include area calculations, volume estimates or linear measurements. Applications range from crop yield and timber volume assessment to urban expansion and infrastructure development measurement.
+
+Visual or numerical methods, or a combination of both, can be used for spatial analysis. For example, *image classification* is a powerful technique that allow users to automatically classify land cover types using advanced algorithms. This process analyses spectral signatures and spatial patterns to identify distinctive features within an image. Colour composites are created in GIS software by combining bands (see below).
+
+### Visual interpretation
+
+The visual interpretation of satellite images allows for the study of specific characteristics of objects and features in these images, providing an in-depth view of the Earth\'s surface and its changes over time.
+
+Multispectral satellite constellations collect data in a limited part of the electromagnetic spectrum (for example, a multispectral image may include fairly broad shortwave infrared, near-infrared, and RGB bands). This information can be visualised on individual bands, which we will call single-band files, or as a combination of two or more bands, referred to as multi-band files. Layers of information resulting from calculations with several bands, such as NDVI (Normalised Difference Vegetation Index), are also considered single-band. In practice, these bands are often combined into a single multi-band file for user convenience, which allows easier analysis and visualisation. Example images illustrating these combinations are available in official Copernicus and ESA Sentinel-2 tutorials and datasets.
+
+For the visual interpretation of single-band files, an adequate colour legend is essential when interpreting spatial data. Colour legends provide a reference for interpreting maps by associating colours or symbols with specific soil properties, for example to show the spatial variation in soil parameters like moisture levels, organic matter content, or pH.
+
+It can be distinguished between two main types of colour legends:
+
+-   **Continuous**, where colours represent a gradient (e.g. temperature variations, elevation changes).
+
+-   **Discrete**, where colours classify distinct categories (e.g. land use types, vegetation classes).
+
+Understanding when to use each type is crucial for effective object identification, such as vegetation recognisable through NDVI (Normalised Difference Vegetation Index) or specific spectral signatures. By analysing NDVI spatial distributions, we can identify areas of variations in soil fertility due to variations in soil properties or soil degradation. Water bodies are easily identifiable using the Near-Infrared (NIR) and Shortwave Infrared (SWIR) spectral bands.
+
+The analysis of multi-band files is the most common way to display colour images. Keep in mind that all bands must be aligned in the same projection and coordinate system for accurate interpretation. In a multi-band file, individual layers of data representing different parts of the electromagnetic spectrum are combined by assigning them to visible colours (red, green, and blue). This process can generate either a natural colour image---using the red, green, and blue bands that approximate human vision---or a false colour image, where other bands (such as near-infrared) are substituted to highlight specific features like vegetation or soil moisture.
+
+***Natural colour or true colour images*** offer a view of the Earth as we would see it with our own eyes. The interpretation of this data is intuitive: healthy vegetation appears green, while stressed plants appear brown or yellow. Recently cleared fields appear as very light areas, and artificial structures such as roads are easily identifiable in grey.
+
+One of the strengths of true-colour images is their ability to penetrate shallow water, providing information on sediments and bathymetry. They are also easy to interpret for studying natural landscapes and tracking the growth of cities and changes in urbanised regions over time. However, their main limitation is that they rely only on the visible spectrum, which restricts the amount of information they can provide. Unlike multispectral or infrared imagery, true-colour images cannot easily reveal vegetation health, soil moisture, or other conditions that are not visible to the human eye. In addition, their performance is strongly affected by weather conditions, such as cloud cover or haze, which can reduce clarity and accuracy.
+
+The most common ***false-colour images*** are those that incorporate infrared data. These images detect the different levels of infrared radiation reflected by different surfaces, revealing details invisible to our eyes, such as vegetation, which strongly reflects near-infrared light and appears red in this type of image.
+
+The land/water band composite uses specific spectral bands to highlight the contrast between land and water surfaces. In these images, land appears in orange and green tones, ice in intense magenta and water in blue tones. These are visually informative images that allow for accurate monitoring of changes in the coastline, assessment of the aftermath of floods, analysis of riverbank erosion and much more.
+
+![](images/image95.jpg){width="80%"}
+
+### Numerical interpretation
+
+Numerical methods complement visual interpretation by providing quantitative insights into soil characteristics. Some of the key tools include:
+
+-   **Histogram**: a graphical representation of data distribution, helping to identify trends, skewness, and outliers. It helps to understand the variability of the study property in a given surface.
+
+![](images/image96.png){width="90%"}
+
+-   **Statistical measures**:
+
+    -   **Mean**: provides an average value of the study parameter. It is fundamental to summarise spatial variables.
+
+    -   **Extremes**: identify the highest (Max) and lowest (Min) values within a dataset to assess variability.
+
+    -   **Standard Deviation (SD)**: measures data dispersion, indicating how much values deviate from the mean.
+
+-   Geostatistics (kriging): an interpolation method that estimates unknown values from surrounding data points, taking spatial autocorrelation into account. It is also used to fill gaps in spatial coverage, which could otherwise compromise the accuracy of subsequent analyses.
+
+### RGB images
+
+RGB images record the red, green and blue bands of visible light and therefore show the landscape in true colour, as the human eye sees it. They are interpreted visually, allowing structures, vegetation patterns and land use changes to be identified. Individual raw RGB photographs are not geometrically corrected, so distances and areas cannot be measured accurately on them; once processed into orthophotos or orthomosaics (Section 7.3.5), they become an accurate basis for other analyses.
+
+The interpretation of RGB images relies heavily on **colour**, and it provides key insights into different land cover types. Healthy vegetation typically appears green, while stressed plants may show yellow or brown hues. Areas devoid of vegetation, such as bare soil or rock, are usually brown or grey. Water bodies, including lakes, rivers, and ponds, are generally blue or dark in colour. Urban areas, consisting of roads, buildings, and other infrastructure, often appear in neutral tones such as grey or beige, making it easy to distinguish between built environments and natural landscapes. While RGB images effectively highlight vegetation and land cover, they do not provide detailed information on elevation or surface structure, making it more difficult to discern slopes, depressions, and other terrain features compared to specialised imagery.
+
+Beyond colour, **texture** also plays a crucial role in interpreting RGB images. Smooth textures may indicate water bodies or flat agricultural fields, whereas rough or irregular textures often signify forested areas, hilly terrain, or urban environments. Recognising these patterns helps distinguish between natural and man-made features. Additionally, variations in texture can reveal differences in soil types and crop conditions. In agricultural fields, changes in texture may indicate variations in crop health, irrigation effectiveness, or signs of soil erosion, providing valuable information for land and resource management.
+
+In **agriculture**, RGB images help assess crop health, soil erosion, and water stress, allowing for better soil management and irrigation planning. In **forestry**, they provide insights into forest health, deforestation, and biomass density, guiding sustainable forest management and reforestation efforts. In **environmental conservation**, they enable the monitoring of land cover changes, biodiversity, and water bodies, supporting conservation and restoration efforts. Finally, in **blue-green infrastructure**, RGB imagery helps in evaluating green spaces, urban water management, and soil quality, contributing to sustainable urban development.
+
+![](images/image97.jpg){width="100%"}
+
+### Orthophotomaps
+
+Orthophotos are highly accurate, georeferenced images that correct distortions caused by terrain elevation and camera angle. Unlike standard aerial photographs or simple RGB images which offer a natural visual appearance, orthophotos provide geometric precision and spatial consistency across large areas. This makes them powerful tools for mapping, land assessment, and geographic analysis.
+
+Interpretation of orthophotos relies not only on colour but also on spatial relationships, scale, and alignment with real-world coordinates. They allow for precise measurements of distances, areas, and changes over time, making them ideal for land surveying, cadastral mapping, and infrastructure planning.
+
+In **agriculture**, orthophotos support precision farming by clearly delineating field boundaries and detecting subtle variations in crop growth. Different crop types such as corn or wheat can often be distinguished based on surface colour and texture. **Forested areas** typically display more homogeneous colour and texture, while cultivated fields show more linear or geometric patterns, aiding land cover classification. In **urban environments**, orthophotos help identify buildings, roads, and other infrastructure. Urban areas are easy to recognise due to the regular distribution of structures. Large complexes such as factories or residential developments stand out clearly. Transportation networks, including roads, rural paths, railways, and bridges, are also easily visible, making orthophotos valuable for infrastructure planning and expansion. Orthophotos are also helpful for **terrain evaluation**. By analysing shadow patterns and surface features, users can deduce slope, topography, and elevation---useful for agricultural planning in hilly regions or for designing drainage systems in flatter areas. In **environmental conservation**, orthophotos contribute to habitat mapping, erosion monitoring, and flood risk assessment, enabling data-driven decisions. Moreover, they are valuable tools for studying risk areas. After natural events such as wildfires or floods, orthophotos help assess the extent of the damage and inform restoration planning or infrastructure relocation.
+
+Whether in agriculture, forestry, environmental studies, or urban development, orthophotomaps provide detailed, reliable, and actionable insights, supporting sustainable and effective land management across diverse contexts.
+
+### Multispectral images
+
+Multispectral sensors record reflected light in several bands, typically blue, green, red, red-edge and near-infrared. These bands are combined mathematically to produce index maps such as NDVI, which evaluates vegetation health and vigour. It is these index maps that are interpreted: high values (usually shown in green) indicate healthy, dense vegetation, while low values may indicate stress, disease or bare soil. Unlike RGB images, which only show visible colours, index maps quantify properties, such as near-infrared reflectance, that the eye cannot see.
+
+These indices can be calculated both at drone and satellite level. The advantage of satellites is that the data, and often the index products themselves, are already available, so obtaining it for interpretation is easier.
+
+### LiDAR data
+
+The primary output of a LiDAR system (airborne, drone-mounted or, more rarely, satellite-based) is a point cloud---a dense collection of 3D points (x, y, z coordinates) that represent the location where laser pulses reflect off surfaces such as the ground, vegetation, or buildings. The density of the point cloud determines the level of detail in the representation. Denser clouds offer more precise models, which are critical for detailed terrain or vegetation analysis. In addition to coordinates, LiDAR also captures reflection intensity, which helps distinguish between different surface materials---such as differentiating vegetation from buildings or water bodies.
+
+LiDAR data is interpreted in terms of topography and its relationship to water distribution, vegetation growth and land use planning. It depends on the type of application, and it allows for optimised soil and land management in agriculture, forestry, environmental conservation, and urban planning over time. Its integration with other technologies (such as multispectral imagery) improves accuracy in agricultural, environmental and urban applications.
+
+LiDAR data are typically processed into the following elevation models (see also the figure in Section 4.3):
+
+**Digital Terrain Model (DTM, often simply called DEM)**
+
+The DTM represents the bare-earth surface without vegetation or buildings, highlighting natural landforms.
+
+**🔍 Interpretation**
+
+DEM images often use a colour gradient to represent elevation: high elevations (e.g. mountains) appear in lighter shades (brown, white), while lower areas (e.g. valleys) are shown in darker tones (green, blue). Large, flat areas such as plains will be represented in mid-range colours indicating no significant change in elevation. The exact colour scheme can vary depending on the software or visualisation settings. Sometimes, contour lines or shaded relief may be overlaid on a DEM image to emphasise elevation changes, with closely spaced lines indicating steeper slopes.
+
+DEM is essential for studying land topography, calculating slope and aspect, and analysing water drainage, erosion, and flood risks. It supports watershed analysis, identifies water flow paths, and highlights geological features such as faults and river networks.
+
+![](images/image98.png){width="80%"}
+
+**Digital Surface Model (DSM)**
+
+DSM includes both the terrain and the surface features such as buildings, trees and infrastructure, providing a more detailed representation.
+
+**🔍 Interpretation**
+
+Similar to DEM, DSMs use colour gradients to indicate elevation, but they also display man-made and natural structures. Higher surfaces (e.g. tree canopies, buildings) appear in warmer tones (yellow, orange, red) or sharp elevation spikes, while lower areas (e.g. bare ground) remain in cooler shades. Isolated tall objects (trees, pylons, buildings) appear as sharp spikes. Compared with DTMs, DSMs appear "busier" and show more variation in height, especially in urban and forested areas.
+
+DSM helps assess vegetation cover, building heights, and landscape changes over time. It is widely used for detecting new construction, analysing infrastructure impact, and managing tree canopy heights.
+
+![](images/image99.png){width="75%"}
+
+**Normalised Digital Surface Model (nDSM)**
+
+The nDSM is obtained by subtracting the DTM from the DSM (nDSM = DSM − DTM). It removes the effect of the terrain and shows the height of above-ground objects.
+
+**🔍 Interpretation**
+
+In an nDSM the ground has values close to zero and objects stand out according to their height: tree crowns and buildings appear in bright tones, which makes the nDSM ideal for measuring canopy height, building height or hedgerow structure.
+
+nDSMs are used to estimate tree height and biomass, map hedgerows and windbreaks and detect new constructions, while the DTM remains the reference for flood modelling, soil mapping, hydrological analysis and erosion studies.
+
+These LiDAR-derived models collectively provide valuable insights for sustainable land and resource management in **agriculture**, where they support efficient irrigation, erosion control, and vegetation assessment, aiding in crop monitoring and biomass analysis. In **forestry**, they help identify erosion-prone areas, assess tree height and density, and support sustainable forest management. In **environmental conservation** LiDAR models aid in monitoring land use changes, deforestation, and the impact of human activities on ecosystems. Finally, in **urban** planning they are essential for infrastructure development, flood risk assessment, and optimising building placement to ensure energy efficiency and stability.
+
+### Short-wave infrared (SWIR) data
+
+SWIR sensors record reflected sunlight beyond the near infrared (approximately 1,000--2,500 nm). This range is particularly useful for analysing soil composition, vegetation water stress and moisture, because water and many minerals have characteristic absorption features in it.
+
+**1. Soil composition and mineralogy**
+
+Different soil types (e.g. clay, sand, organic matter) exhibit unique SWIR reflectance patterns. High SWIR reflectance often indicates dry, sandy soils, whereas clay-rich soils absorb more radiation. Carbonate and silicate minerals can be identified due to their distinct absorption features.
+
+**2. Soil moisture content**
+
+Water strongly absorbs SWIR radiation, meaning darker areas in the image usually indicate higher moisture content. Dry soils appear brighter due to higher reflectance. Comparing images over time helps track drought conditions or irrigation efficiency.
+
+**3. Vegetation health and stress**
+
+Healthy vegetation absorbs SWIR radiation due to water content in leaves. Stressed or dry vegetation reflects more SWIR radiation, making it appear brighter in SWIR imagery. Differences in SWIR reflectance can indicate plant disease, drought stress, or nutrient deficiencies.
+
+**4. Reflected versus emitted signals**
+
+SWIR records reflected solar radiation, not heat emitted by surfaces, so it cannot measure surface temperature; thermal infrared (TIR) data are needed for that (Section 7.3.9). Combining SWIR and TIR helps to separate moisture effects from temperature effects.
+
+In **agriculture**, SWIR helps in soil classification, determining soil fertility, and identifying moisture levels in soil. This can be used for better irrigation planning and soil amendment recommendations. In **forestry**, MIR sensors can help identify forest soils, monitor tree health, and determine the moisture content in soils within forested areas. In **environmental conservation**, MIR can detect soil degradation, erosion, and help map areas with poor soil conditions, guiding conservation efforts. In **urban development**, MIR can be used to evaluate soil suitability for construction or vegetation and monitor areas prone to soil degradation or contamination.
+
+### Thermal data
+
+A thermal infrared (TIR) sensor captures longwave infrared radiation (8--14 µm) emitted by objects based on their temperature. Thermal images show temperature variations across a surface, helping analyse soil, vegetation, and water dynamics.
+
+**1. Temperature variations and heat signatures**
+
+Warmer areas appear brighter (white/yellow/red in false-colour images), while cooler areas appear darker (blue/purple/black in false-colour images). The temperature contrast helps detect water content, stress levels, and material properties.
+
+**2. Soil moisture and dryness**
+
+Wet soils have a higher thermal inertia and are cooled by evaporation, so they appear cooler than dry soils during the day and relatively warmer at night. Comparing daytime and night-time images therefore helps to differentiate soil moisture conditions and water retention capacity.
+
+**3. Vegetation health and stress**
+
+Healthy plants transpire and cool down, appearing cooler in thermal images. Stressed or diseased vegetation has reduced transpiration instead, and appears warmer due to water loss. Variations in canopy temperature indicate drought stress, nutrient deficiency, or pest infestations.
+
+**4. Water bodies and hydrology**
+
+Water absorbs heat slowly and retains it longer, appearing cooler during the day and warmer at night. Variations in temperature help to detect groundwater seepage and springs, to assess, irrigation efficiency, and wetland health.
+
+**5. Urban heat and surface materials**
+
+Asphalt, concrete, and buildings store heat and appear warmer, contributing to urban heat islands. Vegetated areas remain cooler, highlighting the role of green infrastructure. Monitoring temperature differences helps optimise urban planning and building insulation.
+
+TIR sensors provide a very detailed view of various aspects of the environment. By combining data from different types of sensors, a richer and more accurate understanding of the state of vegetation, soil and ecosystems in general can be obtained. In **agriculture**, thermal sensors are used to monitor crop water stress, optimise irrigation, and determine soil temperature for planting decisions. They are particularly helpful for detecting areas of the field that need additional irrigation or soil treatment. In **forestry**, thermal sensors monitor heat stress in trees and help assess soil moisture in forested areas. This is especially important in regions prone to drought or forest fires. In **environmental conservation**, thermal imagery is helpful for detecting land degradation, such as soil erosion and the effects of climate change on soil and vegetation health. It can also assist in monitoring the temperature of water bodies to assess the impact of urbanisation or deforestation. Finally, in **urban development**, thermal sensors are used in urban areas to monitor temperature differences between urban surfaces (such as roads and buildings) and green spaces. This helps in evaluating the urban heat island effect and planning for green infrastructure solutions to mitigate temperature rise.
+
+### Ready-to-use products
+
+As seen in Chapter 4, ready-to-use products provide key indices derived from satellite data, enabling easy access to accurate, processed information on various Earth phenomena such as vegetation, soil moisture, and atmospheric conditions. These products are designed to support real-time decision-making in areas like agriculture, natural resource management, and environmental monitoring. Their interpretation is streamlined for users, offering valuable insights into land and environmental changes. Access for most of them is available through Copernicus Land Monitoring Services (<https://land.copernicus.eu/en/map-viewer>).
+
+Ready-to-Use Products are represented as colour-coded maps, where different colours or shades have a different meaning. Each index has its specific purpose and is interpreted according to the analysis objective.
+
+These indices provide valuable information on ecosystem health, productivity and dynamics. Each index has its specific purpose and by combining several, a comprehensive picture of vegetation condition, water resource availability, crop productivity and the potential effects of climate change on ecosystems can be obtained. For example, a low NDVI combined with a low VCI may indicate an area of severe drought, while a high VPI could reflect an exceptionally good growing season.
+
+Here is how to interpret some of the most commonly used indices.
+
+**1. Fraction of Absorbed Photosynthetically Active Radiation (FAPAR)**
+
+FAPAR indicates photosynthetic efficiency. It is important for understanding plant productivity, crop health, and how an ecosystem is working.
+
+🔍 **Interpretation**
+
+-   **Low FAPAR** (\< 0.3). Low light absorption, which may indicate stressed or suboptimal plant conditions.
+
+-   **Moderate FAPAR** (0.3 - 0.7). Standard photosynthetic efficiency in most ecosystems.
+
+-   **High FAPAR** (\> 0.7). Plants are absorbing most of the available sunlight, suggesting healthy, dense vegetation.
+
+**2. Normalised Difference Vegetation Index (NDVI)**
+
+This index is crucial for monitoring crop health, urban vegetation, and assessing areas affected by environmental stresses such as drought or water scarcity.
+
+**🔍 Interpretation**
+
+-   Negative NDVI (\< 0): water bodies, snow, clouds or other non-vegetated surfaces.
+
+-   Low NDVI (0--0.2): bare soil, rock, drought-affected areas or very sparse vegetation.
+
+-   Moderate NDVI (0.2--0.5): sparse or moderately dense vegetation, such as early crop stages or shrubland.
+
+-   High NDVI (\> 0.5, up to about 0.9): healthy, dense vegetation, such as thriving crops or forests, typically on well-watered and/or fertile soils.
+
+**3. Leaf Area Index (LAI)**
+
+LAI is an indicator of how much sunlight plants can capture for photosynthesis. It is essential in assessing forest density, agricultural productivity, and evaluating ecosystems' ability to capture carbon dioxide and support photosynthesis.
+
+**🔍 Interpretation**
+
+-   **Low LAI** (\< 1). Sparse vegetation, bare soils or vegetation in poor condition.
+
+-   Moderate LAI (1--3): moderate vegetation cover, e.g. developing crops or open woodland.
+
+-   **High LAI** (3 - 7). Dense vegetation, typical of mature forests or intensive farming.
+
+**4. Fraction of Green Vegetation Cover (FCover)**
+
+FGVC provides information on the extent and density of vegetation. It helps monitor vegetation health in agriculture, natural ecosystems, and urban green spaces, supporting land restoration efforts.
+
+**🔍 Interpretation:**
+
+-   **Low FGVC** (0 -- 0.2). Little or no green vegetation, indicating bare, desert or degradation-affected areas.
+
+-   **Moderate FGVC** (0.2 -- 0.6). Standard vegetation cover, typical for most ecosystems.
+
+-   **High FGVC** (0.6 - 1). High vegetation cover, indicating healthy ecosystems or growing crops.
+
+**5. Soil Water Index (SWI)**
+
+SWI affects plant health and productivity. It is important for managing irrigation in agriculture, understanding drought risks, and assessing water availability for both natural ecosystems and urban green spaces.
+
+**🔍 Interpretation**
+
+Values range from 0 (dry soil) to 1 (saturated).
+
+-   **Low SWI** (\< 0.2). Dry soils, often linked to drought conditions.
+
+-   **Medium SWI** (0.2 -- 0.6). Moderate moisture levels, indicating potential water stress.
+
+-   **High SWI** (\> 0.6). Soil has sufficient moisture, supporting healthy vegetation.
+
+**6. Surface Soil Moisture (SSM)**
+
+SSM measures the water content in the top layers of the soil. Copernicus SSM is expressed as degree of saturation (%). This index is crucial for agricultural irrigation planning, water management, and evaluating the health of green spaces in cities.
+
+**🔍 Interpretation**
+
+-   **Low SSM** (\< 10%). Dry soils, indicating water stress or potential drought conditions.
+
+-   **Moderate SSM** (10% - 40%). Normal moisture levels, which is generally sufficient for most plants.
+
+-   **High SSM** (\> 40%). Well-moisturized soils, ideal for plant growth.
+
+**7. Land Surface Temperature (LST)**
+
+LST provides insights into water stress and energy balance in ecosystems. It is useful for identifying heat stress in crops, monitoring water retention in soils, and assessing urban heat islands in cities.
+
+**🔍 Interpretation**
+
+Typical values depend on the region under consideration, but as a rule it can be considered:
+
+-   **Low LST** (\< 15ºC). Low temperatures, typically in wet or snow-covered areas.
+
+-   **Moderate LST** (15 - 35ºC). Normal temperature range, indicating healthy vegetation or ecosystems.
+
+-   **High LST** (\> 35ºC). High temperatures, often associated with plant water stress, especially if combined with low Surface Soil Moisture values, or urban heat islands.
+
+**8. Evapotranspiration (ET)**
+
+ET is key to understanding how plants use water. It helps to monitor crop water needs, assess ecosystem water use, and plan water resources in both rural and urban landscapes.
+
+**🔍 Interpretation**
+
+-   **Low ET** (\< 2 mm/day). Low water loss, suggesting plant dormancy or stress.
+
+-   **Moderate ET** (2 - 5 mm/day). Normal water usage, reflecting typical climatic conditions.
+
+-   **High ET** (\> 5 mm/day): High transpiration rates, typical of healthy, growing vegetation.
+
+**9. Snow Cover Extent (SCE)**
+
+SCE helps understanding water storage and energy cycles. It is crucial for managing water resources in snow-dependent regions, helping to forecast water availability and assess winter climate trends.
+
+**🔍 Interpretation**
+
+Values range from 0% (no snow) to 100% (totally covered with snow).
+
+-   **Low SCE**: Little or no snow cover, which could indicate warm weather or drought in mountain areas.
+
+-   **Moderate SCE**. Moderate snow coverage, indicating potential water storage.
+
+-   **High SCE**. Significant snow cover, important for future water availability as snow melts.
+
+**10. Snow Water Equivalent (SWE)**
+
+SWE helps in flood forecasting, watershed management, and assessing water storage for ecosystems dependent on snowmelt.
+
+**🔍 Interpretation:**
+
+-   **Low SWE**: Little snow or early melt, which may impact available water resources later.
+
+-   **Moderate SWE**: Moderate amount of water stored in snow, typically in mountain climates.
+
+-   **High SWE**: Large amount of water stored in the form of snow, which could generate higher water flow during snowmelt.
+
+**11. Land Cover (LC)**
+
+LC is key for urban planning, conservation efforts, and tracking land use changes over time.
+
+**🔍 Interpretation**
+
+-   **Forests/Dense vegetation**. Large areas of natural or cultivated vegetation.
+
+-   **Urban areas**. Areas of human development.
+
+-   **Water bodies**: Lakes, rivers, and wetlands that could change due to human or natural interventions.
+
+### Change detection
+
+Change detection techniques analyse the temporal evolution of vegetation indices to evaluate seasonal variations, anomalies, or long-term trends in productivity. These methods are particularly useful for identifying:
+
+-   **Land cover transformations** (e.g. deforestation, desertification, urban expansion).
+
+-   **Agricultural productivity** shifts due to environmental or anthropogenic factors.
+
+-   **Anomalies** in vegetation growth patterns compared to historical records.
+
+Certain vegetation indices explicitly depend on temporal evolution, enabling better detection of environmental changes.
+
+These indices include:
+
+**12. Vegetation Condition Index (VCI)**
+
+VCI shows how current vegetation condition is with respect to its behaviour in previous years. This index is crucial for understanding vegetation health in relation to past trends, helping to monitor the impact of seasonal and long-term climatic changes on agriculture and urban green spaces.
+
+**🔍 Interpretation**
+
+-   Low VCI (\< 35%): vegetation under stress, often associated with drought or adverse weather.
+
+-   Moderate VCI (35--50%): fair conditions, slightly below what is expected from historical records.
+
+-   High VCI (\> 50%): normal to excellent vegetation condition compared with previous years.
+
+**13. Vegetation Productivity Index (VPI)**
+
+VPI evaluates vegetation performance in comparison to its long-term history. It is valuable for assessing annual crop productivity and evaluating the overall health of urban green spaces and ecosystems in response to environmental factors.
+
+**🔍 Interpretation**
+
+-   **Low VPI** (0 - 40%). Low vegetation productivity, indicating possible stress or adverse conditions.
+
+-   **Moderate VPI** (40 - 80%). Vegetation is performing within the normal range, with no significant anomalies.
+
+-   **High VPI** (80 - 100%). Vegetation at its best historical performance.
+
+**14. Plant Phenology Index (PPI)**
+
+PPI is closely linked to photosynthesis and seasonal changes. It is useful for monitoring the timing of seasonal growth cycles, which is important in both agriculture and the management of urban green spaces.
+
+**🔍 Interpretation**
+
+-   **Low PPI** (\< 0.2). Delayed or lack of growth, possible indicator of climatic stress or lack of nutrients.
+
+-   Moderate PPI (0.2--0.6): average plant growth, consistent with the normal seasonal cycle.
+
+-   High PPI (\> 0.6): vigorous canopy growth for the time of year, indicating favourable conditions.
+
+**15. Vegetation Phenology and Productivity parameters (VPP)**
+
+VPPs provide information on the start and end of the growing season, as well as biomass accumulation throughout the year. They are particularly relevant for understanding seasonal dynamics in agricultural and forest ecosystems, helping to plan for crop yields, forest management, and green space planning.
+
+🔍 **Interpretation**
+
+The interpretation relies on maps or seasonal productivity charts, where colour-coded representations illustrate changes in vegetation activity across different regions and time periods. These visual tools help identify the start and end of the growing season, as well as the timing and amplitude of the seasonal peak and the total productivity of the season.
+
+**16. Dry Matter Productivity (DMP)**
+
+DMP indicates productivity and growth rate. This index is useful for estimating crop yields and monitoring the biomass and productivity of forests and green urban spaces.
+
+🔍 **Interpretation**
+
+-   **Low DMP**. Stressed vegetation, possibly due to drought, nutrient deficiencies, or pests.
+
+-   **Moderate DMP**. Normal vegetation growth, no major fluctuations, typical of most agricultural and forest environments.
+
+-   **High DMP**. Healthy, fast-growing vegetation, likely in well-irrigated or fertilised areas.
+
+**17. Burnt Area (BA)**
+
+BA is essential for assessing post-fire recovery in both agricultural and natural environments, aiding in land restoration and fire management planning.
+
+🔍 **Interpretation**
+
+BA does not have a specific numerical value but is represented through maps that highlight areas affected by recent fires. In these maps, burnt areas are usually highlighted in a contrasting colour (often red) over the unburnt background, depending on the legend used, allowing for a clear visual distinction between affected and unaffected zones.
+
+**18. Gross Primary Production (GPP)**
+
+GPP provides information on ecosystem productivity. It is important for assessing ecosystem health, carbon sequestration, and understanding environmental conditions affecting plant growth.
+
+🔍 **Interpretation**
+
+-   **Low GPP** (\< 3 gC/m²/day). Low productivity, often due to environmental stress or nutrient limitations. (e.g. arid areas).
+
+-   **Moderate GPP** (3 - 6 gC/m²/day). Typical photosynthetic productivity in balanced environments.
+
+-   **High GPP** (\> 6 gC/m²/day). High photosynthetic activity, indicating healthy, productive ecosystems.
+
+**19. Net Primary Production (NPP)**
+
+NPP is used for assessing crop yields, forest health, and overall ecosystem productivity, with applications in agriculture and land use management.
+
+🔍 **Interpretation**
+
+-   **Low NPP**: Low biomass production, which may suggest stressed ecosystems or resource limitations.
+
+-   **Moderate NPP**. Average biomass production, typical of balanced ecosystems.
+
+**High NPP**: High biomass production, indicating a healthy and highly productive ecosystem.
+
+### Quiz: drone and satellite data {.unnumbered}
+
+1.  **You analyse an NDVI map of a crop field and notice some areas have values between 0 and 0.2. What does this indicate?**
+
+A\) Healthy, dense vegetation.
+
+B\) Areas with bare soil or drought stress.
+
+C\) Over-irrigated zones with excess moisture.
+
+D\) High photosynthesis rates and optimal plant growth.
+
+***Correct answer: B)***
+
+2.  **A city planner is using LiDAR data to identify areas at risk of flooding. Which dataset should they prioritise?**
+
+A\) Digital Surface Model (DSM) to detect tree heights.
+
+B\) Normalised Difference Vegetation Index (NDVI) to check plant health.
+
+C\) Orthophotomaps to visually inspect urban areas.
+
+D\) Digital Elevation Model (DEM) to analyse land topography and drainage.
+
+***Correct answer: D)***
+
+3.  **A forestry team uses thermal imagery to assess tree health. What observation might indicate plant stress?**
+
+A\) Trees appearing warmer due to reduced transpiration.
+
+B\) Canopy appearing cooler than surrounding bare soil.
+
+C\) Uniform temperature distribution across the forest.
+
+D\) High NDVI values combined with cooler temperatures.
+
+***Correct answer: A)***
+
+4.  **A farmer is comparing RGB images and NDVI maps of their field. What advantage does NDVI provide over RGB images?**
+
+A\) NDVI detects vegetation health based on light reflectance, while RGB only shows visible colours.
+
+B\) NDVI provides a clearer topographic representation of the land.
+
+C\) NDVI highlights urban structures better than RGB images.
+
+D\) RGB images offer better vegetation analysis than NDVI.
+
+***Correct answer: A)***
+
+5.  **You analyse a Soil Water Index (SWI) map and notice several areas with values below 0.2. What does this indicate?**
+
+A\) The soil is waterlogged and needs drainage improvement.
+
+B\) The soil is very dry and may require irrigation.
+
+C\) The soil has optimal moisture conditions for crops.
+
+D\) The soil is rich in organic matter and retains water well.
+
+***Correct answer: B)***
+
+6.  **Below is a legend representing soil moisture levels in a region. If a region appears mostly green and yellow on the map, what does it indicate about soil moisture?**
+
++-----------------------------------+-----------------------------------+
+| **Colour**                        | **Moisture level (%)**            |
++===================================+===================================+
+| Blue                              | \> 40% (high)                     |
++-----------------------------------+-----------------------------------+
+| Green                             | 20-40% (moderate)                 |
++-----------------------------------+-----------------------------------+
+| Yellow                            | 10-20% (low)                      |
++-----------------------------------+-----------------------------------+
+| Red                               | \< 10% (very low)                 |
++-----------------------------------+-----------------------------------+
+
+A\) The soil is very dry across all areas.
+
+B\) Most areas have moderate to low moisture.
+
+C\) The soil is waterlogged.
+
+D\) The soil has extreme variations in moisture.
+
+***Correct answer: B)***
+
+7.  **Which technique allows estimation of data in areas with missing pixels due to clouds or interference?**
+
+A\) Spectral correction.
+
+B\) Spatial interpolation.
+
+C\) NDVI indexing.
+
+D\) Infrared radiometry.
+
+***Correct answer: B)***
+
+## Guided exercises {.unnumbered}
+
+**Guided exercise 1 -- Choosing a satellite for crop monitoring**
+
+A farmer wants to use satellite imagery to monitor the growth of his crops. He has data from the Sentinel-2 and Landsat-8 satellites. He is presented with the following technical characteristics:
+
++--------------------+------------------------+--------------------------+
+| **Satellite**      | **Spatial resolution** | **Temporal resolution**  |
++====================+========================+==========================+
+| Sentinel-2         | 10 metres              | 5 days                   |
++--------------------+------------------------+--------------------------+
+| Landsat-8          | 30 metres              | 16 days                  |
++--------------------+------------------------+--------------------------+
+
+The farmer cultivates plots of 0.75 ha and wants to: detect intra-plot variations and monitor them frequently (at least weekly).
+
+1.  **Which satellite would be most suitable for crop monitoring under the given conditions?**
+
+A\) Landsat-8, because of its larger historical coverage.
+
+B\) Sentinel-2, due to its higher spatial and temporal resolution.
+
+C\) Both, as they have similar spectral resolution.
+
+D\) Neither, a drone is needed.
+
+::: {.callout-tip collapse="true"}
+## Show answer
+
+Correct answer: B)
+
+:::
+
+2.  **If a Sentinel-2 image has a resolution of 10 m/pixel, how many pixels cover a 0.75 ha plot?**
+
+Help: 1 ha = 10,000 m²
+
+::: {.callout-tip collapse="true"}
+## Show answer
+
+Expected answer: 75 pixels (0.75 ha = 7,500 m²; each 10 m × 10 m pixel covers 100 m²; 7,500 / 100 = 75).
+
+:::
+
+3.  *True or False:* **With images every 5 days, Sentinel-2 allows to analyse the state of a crop at least 6 different times in a month.**
+
+True -- in theory 30 / 5 = 6 acquisitions per month, although cloud cover usually reduces the number of usable images.
+
+**Guided exercise 2 -- Designing a satellite mission**
+
+You are part of a technical planning team for a national satellite mission. Your objective is to design a satellite that will:
+
+-   Monitor mountainous areas to detect possible landslides.
+
+-   Obtain 3D models of the terrain.
+
+-   Capture frequent images and avoid problems due to cloud cover.
+
+You have two types of sensors available:
+
++--------------+---------------+------------------+---------------------------+
+| **Sensor**   | **Type**      | **Resolution**   | **Cloud observation**     |
++==============+===============+==================+===========================+
+| Sensor A     | Optical       | 10 m             | Affected by clouds        |
++--------------+---------------+------------------+---------------------------+
+| Sensor B     | SAR Radar     | 20 m             | Cloud and fog penetrating |
++--------------+---------------+------------------+---------------------------+
+
+And three types of orbits possible:
+
++-----------------+---------------+--------------------------+-------------------+
+| **Orbit**       | **Height**    | **Frequency of revisit** | **Coverage**      |
++=================+===============+==========================+===================+
+| GEO             | 36,000 km     | Constant (same area)     | Low resolution    |
++-----------------+---------------+--------------------------+-------------------+
+| LEO (Polar SSO) | 800 km        | Every 5 days             | High resolution   |
++-----------------+---------------+--------------------------+-------------------+
+| MEO             | 20,000 km     | Every 2 weeks            | Medium resolution |
++-----------------+---------------+--------------------------+-------------------+
+
+1.  **What type of sensor would you choose to ensure data in areas with frequent cloud cover?**
+
+A\) Sensor A.
+
+B\) Sensor B.
+
+C\) Both.
+
+D\) Neither, airborne LiDAR required.
+
+***Correct answer: B)***
+
+2.  **Which orbit is best suited to ensure frequent imaging and constant illumination conditions?**
+
+A\) GEO.
+
+B\) LEO Heliosynchronous Polar Orbit (SSO).
+
+C\) MEO.
+
+D\) Eccentric elliptical orbit.
+
+***Correct answer: B)***
+
+3.  **If a radar image has a resolution of 20 m/pixel, how many pixels will cover an area of 4 hectares?**
+
+Help: 1 ha = 10,000 m²
+
+::: {.callout-tip collapse="true"}
+## Show answer
+
+Expected answer: 100 pixels.
+
+:::
+
+Calculation: 4 ha = 40,000 m²; each 20 m × 20 m pixel covers 400 m²; 40,000 / 400 = 100 pixels.
+
+4.  *True or false:* **A geostationary orbit would be suitable to obtain accurate 3D models of the terrain.**
+
+False.
+
+5.  **Select the characteristics that make a heliosynchronous orbit suitable for detailed Earth observation:**
+
+A\) It always passes at the same local time.
+
+B\) High spatial resolution due to low altitude.
+
+C\) High instantaneous coverage.
+
+D\) Allows comparison of illumination conditions.
+
+***Correct answer: A), D)***
+
+**Guided exercise 3 -- Detecting forest change with Sentinel-2**
+
+A German forestry agency has asked you for support in assessing possible changes in vegetation cover in areas near the Harz National Park between **2019** and **2023**, especially after the impact of drought, pests and storms on Central European forests.
+
+To do this, you must use Copernicus Browser and search for Sentinel-2 L2A (false colour NIR-R-G composition) images from Nationalpark Harz, Oderbrück, Salzgitter, Germany, on the following dates:
+
+-   **29/06/2019**
+
+-   **03/06/2023**
+
+Feedback: Sentinel-2 false-colour (NIR-R-G) images of the area on the two dates:
+
+![](images/image100.jpg){width="75%"}
+
+![](images/image101.jpg){width="75%"}
+
+**Visual aid**:
+
+In this composition (NIR-R-G):
+
+-   Dark/intense red = dense and healthy vegetation.
+
+-   Light pink or beige = sparse vegetation or deforested areas.
+
+-   Grey/white = built-up areas, roads or constructions.
+
+-   Dark blue = water bodies.
+
+1.  **What pattern is observed when comparing the vegetation between 2019 and 2023 in the images of the selected areas?**
+
+A\) Red areas intensify in 2023.
+
+B\) Intense red colour decreases, and light areas appear where previously there was dense vegetation.
+
+C\) Water bodies increase in size.
+
+D\) Clouds appear where there were none before
+
+***Correct answer: B)***
+
+2.  **What possible causes could be behind the observed changes in forest cover?**
+
+A\) Climate or water stress.
+
+B\) Pest or storm damage.
+
+C\) Felling or planned logging.
+
+D\) Expansion of agricultural areas in the centre of the park.
+
+***Correct answer: A), B) and C)***
+
+3.  **If you estimate that the area with healthy (deep red) vegetation was 70% in 2019, and in 2023 it represents only 45% of the visible territory, what is the approximate percentage loss?**
+
+::: {.callout-tip collapse="true"}
+## Show answer
+
+Expected answer: 35.7 (%) (±2)
+
+:::
+
+Calculation: (70 - 45) / 70 × 100 = 35.71 %
+
+4.  **What are the benefits of multi-temporal analysis of satellite imagery such as Sentinel-2?**
+
+A\) Detecting vegetation loss or regrowth.
+
+B\) Assessing long-term climatic and environmental impacts.
+
+C\) Automatically remove cloud cover.
+
+D\) Supporting conservation and ecological restoration plans.
+
+***Correct answer: A), B) and D)***
+
+**Guided exercise 4 -- Building and interpreting a histogram**
+
+Imagine you are part of a research team studying local climate conditions. You\'ve collected temperature data throughout the day using an environmental sensor. Your mission is to analyse this data, represent it visually using a histogram, and interpret the results to understand patterns in the environment.
+
+1.  Consider the following dataset, which contains temperature values recorded at regular intervals:
+
+Temperature readings (°C):
+
+21, 22, 23, 21, 24, 25, 21, 26, 22, 23, 25, 27, 28, 29, 30, 24, 23, 21, 22, 21
+
+2.  Group the values in intervals of 2°C (e.g. 20--21°C, 22--23°C, etc.).
+
+3.  Create a histogram showing the frequency of temperature readings in each range. You may use paper, Excel, Google Sheets, or any other tool you\'re familiar with.
+
+4.  Once your histogram is complete, answer the multiple-choice questions below to interpret the data.
+
+```{=html}
+<!-- -->
+```
+1.  **After plotting your histogram, which temperature range appears most dominant?**
+
+A\) 22-23ºC.
+
+B\) 20-21ºC.
+
+C\) 28-29ºC.
+
+D\) 24-25ºC.
+
+::: {.callout-tip collapse="true"}
+## Show answer
+
+Correct answer: A) -- the 22--23 °C class contains 6 readings and the 20--21 °C class 5 readings.
+
+:::
+
+2.  **What does the shape of the histogram suggest about the temperature distribution?**
+
+A\) All temperatures are evenly spread out across ranges.
+
+B\) Temperatures gradually increased over time.
+
+C\) There is a concentration of temperatures within a narrow range.
+
+D\) The sensor recorded at random times.
+
+***Correct answer: C)***
+
+3.  **If you were to collect more data over several days, how could the histogram change?**
+
+A\) The distribution would become flat.
+
+B\) It might reveal patterns like cycles or trends.
+
+C\) The data range would automatically narrow.
+
+D\) The histogram would no longer be useful.
+
+***Correct answer: B)***
+
+## Essential digital tools for soil data interpretation
+
+To analyse and interpret soil data, tools such as the Copernicus Data Space Ecosystem and Google Earth Pro are commonly used (QGIS is covered in Level 3).
+
+### Copernicus Data Space Ecosystem
+
+Copernicus Data Space Ecosystem is the official European Union platform for accessing free satellite imagery from Sentinel missions: Sentinel-1 (SAR), Sentinel-2 (optical), and Sentinel-3 (land surface temperature and colour), among others. It offers valuable information for monitoring the environment, including soil health.
+
+![](images/image102.jpg){width="100%"}
+
+📌 **Key Applications**:
+
+-   Evaluate soil degradation due to deforestation and urbanisation.
+
+-   Use Sentinel-1 SAR (radar) for detecting soil moisture under varying conditions.
+
+-   Support environmental monitoring and restoration efforts.
+
+-   Performing historical analysis of soil changes.
+
+**🔗 Getting started:**
+
+**Access Copernicus Data**: <https://dataspace.copernicus.eu/>
+
+**Searching for Soil Monitoring Data:** Use the "Data Access" section to explore datasets related to soil health, land cover, vegetation, and more. For soil monitoring, Sentinel-1 (radar) and Sentinel-2 (optical) data are often useful. Use the search bar to select the area, time range, and data types (e.g. soil moisture, land use).
+
+**Downloading Data:** Once you've identified the relevant data, click on the dataset to see the details. Download the data in formats like GeoTIFF for use in GIS software.
+
+**Visualising and Analysing Soil Data:** Use GIS software like QGIS to import and analyse data you've downloaded. For example, Sentinel-1 data can be used to monitor soil moisture, while Sentinel-2 data is useful for tracking vegetation health, which indirectly informs soil conditions.
+
+Copernicus Browser: if you prefer an online interface, the Copernicus Browser (https://browser.dataspace.copernicus.eu), built on Sentinel Hub technology, lets you visualise images, compute indices, compare dates and extract simple statistics without downloading data.
+
+### Google Earth Pro
+
+Google Earth Pro is a free desktop geospatial tool that allows users to explore the Earth's surface using satellite imagery. It's particularly useful for viewing land use changes and soil conditions over time and can undertake 3D terrain analysis.
+
+![](images/image103.jpg){width="100%"}
+
+📌 **Key Applications**:
+
+-   Compare historical satellite images to track soil degradation and recovery.
+
+-   Measure field boundaries and green spaces in urban areas and for precision agriculture.
+
+-   Mark and export GPS locations of soil assessment sites.
+
+**🔗 Getting started:**
+
+**Download Google Earth Pro**: <https://www.google.com/earth/versions/.>
+
+**Navigating the Earth:** Open Google Earth Pro and use the search bar to find specific locations or coordinates. Zoom in and out using the mouse scroll wheel or the \"+\" and \"-\" buttons on the screen.
+
+**Importing Data**: Use "File" → "Open" to load satellite data in formats like KML/KMZ or GeoTIFF. Data from platforms like the Copernicus Data Space Ecosystem can be imported to analyse vegetation (e.g. NDVI) or soil moisture (e.g. SAR data).
+
+**Visualising Soil Monitoring Data**: KML/KMZ files of soil properties can be overlaid to visualise characteristics like moisture or texture.
+
+**Layering and Comparing**: Overlay multiple datasets and adjust their opacity to better analyse changes in environmental conditions.
+
+🧰 **Tools and features:**
+
+**Time Slider**: click the clock icon to open the time slider and view satellite images from different dates. This is key for analysing short-term and long-term environmental changes.
+
+**Historical Imagery Tool**: use the timeline that appears with the clock icon to access archived imagery, ideal for detecting gradual landscape transformations over months or years.
+
+Manual data extraction: Google Earth Pro displays images but does not calculate indices or give pixel values. To obtain index values (e.g. NDVI) for your polygons, use the statistical analysis tool of the Copernicus Browser or QGIS, and use Google Earth Pro for visual comparison.
+
+**Draw and Analyse Polygons**: outline specific land use types or areas (e.g. cropland vs. forest) to compare how each respond to environmental changes.
+
+**Overlay Boundaries**: import or draw custom region boundaries to consistently monitor the same areas over time.
+
+Since neither tool generates long time-series graphs automatically, record the index values (e.g. mean NDVI from the Copernicus Browser) for each area and date in a spreadsheet (Excel or Google Sheets). Once enough data have been collected, plot them and look for gradual declines or increases, which may indicate changes in vegetation health, soil moisture or other environmental factors.
+
+💾 **Exporting and Sharing Your Work:**
+
+**Save High-Resolution Images**: use the "Save Image" button to export visuals for presentations or documentation.
+
+**Export Polygons and Markers**: export drawn areas as KML/KMZ files for further analysis in tools like QGIS or for collaboration with others.
+
+## Temporal analysis
+
+Understanding temporal changes in soil and vegetation conditions is essential for sustainable land and environmental management. This section focuses on the interpretation of time-series data, including crop growth curves, vegetation indices, and advanced remote sensing techniques.
+
+### Time-series data and interpretation
+
+Time-series analysis involves monitoring changes in vegetation and soil conditions over time using data from satellites, UAVs, weather stations, and ground sensors. This approach enables tracking environmental trends, detecting anomalies, and evaluating both short- and long-term impacts of natural and human-induced activities on ecosystems.
+
+Key components of time-series analysis include:
+
+-   **Trends**: general direction of change over time, such as a steady increase in soil temperature or a gradual decline in soil moisture.
+
+-   **Seasonality**: recurring patterns that repeat at regular intervals, such as increased vegetation growth in spring or reduced soil moisture in summer.
+
+-   **Cycles**: long-term variations influenced by external factors, such as climate cycles like El Niño, which affect precipitation and temperature patterns.
+
+-   **Anomalies or Peaks**: sudden deviations from expected patterns, often indicating significant events like extreme weather, pest outbreaks, or abrupt soil degradation.
+
+Data visualisation tools---such as graphs, heatmaps, and GIS software---are crucial for interpreting these patterns and informing decision-making in agriculture, conservation, and urban planning.
+
+**Crop growth curves and vegetation indices**
+
+Crop growth curves represent phenological stages and can be derived from remote sensing platforms to:
+
+-   Identify growth cycles of various crops.
+
+-   Assess the impact of climate variability.
+
+-   Detect stress conditions such as droughts or disease outbreaks.
+
+Vegetation indices (VIs) offer quantitative measures of plant health and ground cover. These can be generated from both drone and satellite data. Satellite imagery, in particular, offers the advantage of readily available datasets that streamline analysis.
+
+**Forest and land cover monitoring**
+
+Forest-change products derived from multi-temporal satellite data, such as tree-cover loss maps (e.g. Global Forest Watch), the Copernicus High Resolution Layers on tree cover density or burn severity indices (e.g. the Normalised Burn Ratio, NBR), detect shifts in forest cover and distinguish deforestation, reforestation and stable areas. They allow early detection of illegal logging and encroachment, supporting rapid intervention and environmental protection.
+
+**Tools for temporal analysis**
+
+Several tools facilitate temporal data interpretation:
+
+-   QGIS: offers plugins like GEE TimeSeries Explorer, integrating Google Earth Engine data for dynamic visualisation.
+
+-   Copernicus: the Copernicus Data Space Ecosystem and its Copernicus Browser give access to Sentinel-1 and Sentinel-2 time series.
+
+-   Google Earth Pro: features a Historical Imagery tool that allows visual comparison of satellite images over time.
+
+Together, these platforms support a comprehensive understanding of environmental dynamics and help guide strategic decisions in land use and resource management.
+
+### Short-term time-series interpretation
+
+Short-term time-series analysis focuses on monitoring soil and environmental conditions over **hours, days, or weeks**, making it useful for **real-time** decision-making in agriculture, forestry, and urban planning. This type of analysis helps track rapid fluctuations in soil moisture, temperature, or vegetation indices, allowing for immediate responses to environmental changes.
+
+For example, monitoring NDVI or LAI indices enables early detection of plant stress caused by water shortages or nutrient deficiencies. Similarly, real-time soil moisture tracking helps optimise irrigation by preventing overwatering or drought stress. Short-term time-series data can also be used to assess the impact of rainfall on soil recovery, evaluate seasonal variations in urban green spaces, and detect early warning signs of deforestation. Other practical applications include predicting adverse weather conditions such as droughts or frosts based on temperature and precipitation trends, as well as using atmospheric pressure and humidity data to model the spread of pests and plant diseases.
+
+By integrating these short-term insights, farmers and land managers can optimise resource use, improve yield predictions, and prevent potential losses by addressing soil or environmental issues before they escalate.
+
+**📝 Guided exercise: short-term time-series interpretation**
+
+You are analysing short-term environmental sensor data collected daily over 10 consecutive days (Day 1 to Day 10) in a cornfield. The variables include NDVI (Normalised Difference Vegetation Index), soil moisture (%), average daily temperature (°C), and rainfall (mm). This activity will guide you through interpreting the time series and drawing conclusions relevant to precision agriculture.
+
++---------+-------------------+-----------------------+----------------------+----------+
+| **Day** | **Rainfall (mm)** | **Soil Moisture (%)** | **Temperature (°C)** | **NDVI** |
++=========+===================+=======================+======================+==========+
+| 1       | 0                 | 22                    | 22                   | 0.72     |
++---------+-------------------+-----------------------+----------------------+----------+
+| 2       | 5                 | 25                    | 23                   | 0.74     |
++---------+-------------------+-----------------------+----------------------+----------+
+| 3       | 20                | 40                    | 24                   | 0.77     |
++---------+-------------------+-----------------------+----------------------+----------+
+| 4       | 0                 | 38                    | 25                   | 0.75     |
++---------+-------------------+-----------------------+----------------------+----------+
+| 5       | 0                 | 35                    | 26                   | 0.72     |
++---------+-------------------+-----------------------+----------------------+----------+
+| 6       | 0                 | 30                    | 27                   | 0.69     |
++---------+-------------------+-----------------------+----------------------+----------+
+| 7       | 0                 | 26                    | 28                   | 0.65     |
++---------+-------------------+-----------------------+----------------------+----------+
+| 8       | 0                 | 23                    | 29                   | 0.61     |
++---------+-------------------+-----------------------+----------------------+----------+
+| 9       | 0                 | 20                    | 30                   | 0.58     |
++---------+-------------------+-----------------------+----------------------+----------+
+| 10      | 0                 | 18                    | 31                   | 0.55     |
++---------+-------------------+-----------------------+----------------------+----------+
+
+1.  **What trend can be observed in the NDVI values from Day 1 to Day 10?**
+
+A\) NDVI values increase over time, suggesting improving vegetation health.
+
+B\) NDVI values remain stable, indicating no significant change.
+
+C\) NDVI values decrease over time, suggesting plant stress.
+
+D\) NDVI values fluctuates randomly.
+
+***Correct answer: C)***
+
+2.  **How many days did it take for soil moisture to return to pre-rainfall levels after the peak rainfall event on Day 3?**
+
+A\) 2 Day.
+
+A\) 2 days.
+
+C\) 6 Days.
+
+D\) Soil moisture did not return to initial levels.
+
+***Correct answer: C)***
+
+3.  **Which environmental factor is most likely contributing to the observed decline in NDVI?**
+
+A\) Increased rainfall and cooler temperatures.
+
+B\) Decreased temperature and high soil moisture.
+
+C\) Rising temperatures and declining soil moisture.
+
+D\) High rainfall and stable moisture.
+
+***Correct answer: C)***
+
+4.  **Match each data interpretation with the correct indicator from the time series.**
+
++---------------------------------+------------------------------------+
+| **Data interpretation**         | **Indicator**                      |
++=================================+====================================+
+| Vegetation stress               | NDVI increase                      |
++---------------------------------+------------------------------------+
+| Soil drying                     | Moisture drops                     |
++---------------------------------+------------------------------------+
+| Heat stress                     | Temperature increase               |
++---------------------------------+------------------------------------+
+
+::: {.callout-tip collapse="true"}
+## Show answer
+
+Correct answer: vegetation stress -- NDVI decrease; soil drying -- moisture drop; heat stress -- temperature increase.
+
+:::
+
+5.  **Name one practical agricultural decision that could be informed by this type of short-term data.**
+
+***Correct answers accepted:** Irrigation scheduling, Adjusting irrigation, Fertiliser planning, Early stress detection, Drought response.*
+
+### Long-term time-series interpretation
+
+Long-term time-series analysis focuses on evaluating changes in soil and environmental conditions over **months, years, or decades**. This approach is essential for understanding large-scale and global phenomena such as climate change, deforestation, land degradation, and shifts in atmospheric composition. By comparing **historical and recent trends**, scientists and policymakers can assess the impact of afforestation, urban expansion, and agricultural practices on soil quality.
+
+For example, analysing decades of soil temperature and precipitation data helps determine climate change effects on regional ecosystems. Similarly, long-term greenhouse gas measurements (CO₂, methane, nitrous oxide) provide insights into the effectiveness of emission reduction policies and their contribution to global sustainability goals. Other key applications include monitoring reforestation efforts using NDVI and biomass indices, assessing the success of ecological restoration projects, and tracking pollutant concentrations in air and water over time to evaluate environmental policy effectiveness. Long-term soil degradation studies are also critical for identifying vulnerable regions and implementing preventive measures against desertification.
+
+By incorporating long-term time-series analysis into environmental and agricultural management strategies, stakeholders can better anticipate climate-related risks, develop more effective sustainability policies, and ensure resilient land-use planning. This type of data-driven decision-making is essential for mitigating the long-term consequences of human activities on soil health and ecosystems.
+
+**📝 Guided exercise: long-term time-series interpretation in environmental monitoring**
+
+This exercise guides you through the interpretation of long-term time-series data with a focus on soil health and vegetation monitoring using indicators like Soil Organic Carbon (SOC), Soil Temperature, Precipitation, and NDVI (Normalised Difference Vegetation Index).
+
+A 20-year dataset from a dryland farming area is presented below. It includes soil temperature (°C, 10 cm depth), Soil Organic Carbon (SOC, %, top 30 cm), annual precipitation (mm), and average Growing Season NDVI (unitless, 0--1).
+
++----------+--------------------+-------------+------------------------+----------+
+| **Year** | **Soil Temp (°C)** | **SOC (%)** | **Precipitation (mm)** | **NDVI** |
++==========+====================+=============+========================+==========+
+| 2003     | 17.5               | 1.65        | 520                    | 0.62     |
++----------+--------------------+-------------+------------------------+----------+
+| 2005     | 17.9               | 1.60        | 510                    | 0.60     |
++----------+--------------------+-------------+------------------------+----------+
+| 2007     | 18.3               | 1.57        | 500                    | 0.58     |
++----------+--------------------+-------------+------------------------+----------+
+| 2009     | 18.7               | 1.54        | 490                    | 0.56     |
++----------+--------------------+-------------+------------------------+----------+
+| 2011     | 19.1               | 1.50        | 475                    | 0.55     |
++----------+--------------------+-------------+------------------------+----------+
+| 2013     | 19.4               | 1.45        | 460                    | 0.52     |
++----------+--------------------+-------------+------------------------+----------+
+| 2015     | 19.8               | 1.41        | 450                    | 0.50     |
++----------+--------------------+-------------+------------------------+----------+
+| 2017     | 20.2               | 1.38        | 445                    | 0.48     |
++----------+--------------------+-------------+------------------------+----------+
+| 2019     | 20.6               | 1.35        | 440                    | 0.46     |
++----------+--------------------+-------------+------------------------+----------+
+| 2021     | 21.0               | 1.32        | 435                    | 0.45     |
++----------+--------------------+-------------+------------------------+----------+
+| 2023     | 21.3               | 1.28        | 430                    | 0.43     |
++----------+--------------------+-------------+------------------------+----------+
+
+1.  **Which of the following trends is shown by NDVI over the 20-year period?**
+
+A\) NDVI is increasing, suggesting improved vegetation cover.
+
+B\) NDVI remains stable despite environmental changes.
+
+C\) NDVI is decreasing, indicating long-term vegetation stress.
+
+D\) NDVI fluctuates significantly due to random weather patterns.
+
+***Correct answer: C)***
+
+2.  **The trends in SOC and NDVI suggest that the condition of both soil and vegetation has declined.**
+
+A\) True.
+
+B\) False.
+
+***Correct answer: A)***
+
+3.  **Which combination of factors best explains the simultaneous decline in SOC and NDVI?**
+
+A\) Increased fertilisation and rainfall.
+
+B\) Climate warming, lower rainfall, and reduced organic matter input.
+
+C\) Constant climate and improved soil management.
+
+D\) Random variations in sensor data.
+
+***Correct answer: B)***
+
+4.  **Match the indicator with its most likely implication:**
+
++---------------------------+------------------------------------------+
+| **Indicator**             | **Implication**                          |
++===========================+==========================================+
+| Rising soil temperature   | Accelerated organic matter decomposition |
++---------------------------+------------------------------------------+
+| Declining SOC             | Soil fertility loss                      |
++---------------------------+------------------------------------------+
+| Reduced NDVI              | Lower plant productivity                 |
++---------------------------+------------------------------------------+
+| Decreasing precipitation  | Water stress                             |
++---------------------------+------------------------------------------+
+
+*\
+**Correct answer:** Rising soil temperature -- Accelerated organic matter decomposition, Declining SOC -- soil fertility loss, Reduced NDVI -- lower plant productivity, Decreasing precipitation -- water stress.*
+
+5.  **Name one land management practice that could improve both soil organic carbon and NDVI over time.**
+
+***Correct answers accepted**: agroforestry, cover cropping, reduced tillage, organic amendments, reforestation, compost application, crop rotation, mulching.*
+
+Time series interpretation is a crucial tool for both short- and long-term soil monitoring and management. In the short term, it allows the optimisation of activities such as agriculture, while in the long term it is key to understanding the impact of global phenomena such as climate change.
+
+### Quiz: temporal analysis {.unnumbered}
+
+1.  **Over the past decade, a researcher notices a gradual increase in land surface temperature (LST) in a forested area. What could be a possible explanation?**
+
+A\) Increased vegetation density leading to higher temperatures.
+
+B\) Reduced deforestation improving soil moisture retention.
+
+C\) Loss of vegetation cover and increased urbanisation.
+
+D\) Seasonal variation, which has no long-term impact.
+
+***Correct answer: C)***
+
+2.  **A city monitors urban heat island effects using time-series data. What combination of observations would confirm worsening conditions?**
+
+A\) Rising LST values and decreasing vegetation indices.
+
+B\) Stable LST and fluctuating NDVI values.
+
+C\) Decreasing LST values and increasing urbanisation.
+
+D\) No changes in surface temperature despite reduced vegetation.
+
+***Correct answer: A)***
+
+3.  **What main pattern might you observe in the soil moisture data over a week?**
+
+A\) Daily variations due to irrigation or rainfall.
+
+B\) Completely constant moisture.
+
+C\) Progressive increases without interruption.
+
+D\) Uniform decreases without variation.
+
+***Correct answer: A)***

@@ -1,0 +1,123 @@
+# References {.unnumbered}
+
+Adams III, W., Demmig-Adams, B., Logan, B., Barker, D. and Osmond, C., 1999. Rapid changes in xanthophyll cycle-dependent energy dissipation and photosystem II efficiency in two vines, Stephania japonica and Smilax australis, growing in the understory of an open Eucalyptus forest. Plant, Cell and Environment, 22(2), pp.125-136. (doi: 10.1046/j.1365-3040.1999.00369.x)
+
+Anders, N. S., Seijmonsbergen, A. C., and Bouten, W., (2009). Multi-scale and object-oriented image analysis of high-resolution LiDAR data for geomorphological mapping in Alpine mountains, Geomorphometry.
+
+Angelopoulou, T.; Tziolas, N.; Balafoutis, A.; Zalidis, G.; Bochtis, D. (2019). Preliminary Results of Multispectral Camera Mounted on Unmanned Aerial Vehicle for Soil Properties Estimation and Mapping. 12th EFITA International Conference, Rhodes Island, Greece.
+
+Araya, S. N.; Fryjoff-Hung, A.; Anderson, A.; Viers, J. H.; Ghezzehei, T. A. (2020). Advances in Soil Moisture Retrieval from Multispectral Remote Sensing Using Unmanned Aircraft Systems and Machine Learning Techniques.
+
+Barton, C. and North, P., 2001. Remote sensing of canopy light use efficiency using the photochemical reflectance index. Remote Sensing of Environment, 78(3), pp.264-273. (doi: 10.1016/S0034-4257(01)00224-3)
+
+CARTER, G., 1994. Ratios of leaf reflectances in narrow wavebands as indicators of plant stress. International Journal of Remote Sensing, 15(3), pp.697-703. (doi: 10.1080/01431169408954109).
+
+Crucil G, Castaldi F, Aldana-Jague E, van Wesemael B, Macdonald A, Van Oost K. Assessing the Performance of UAS-Compatible Multispectral and Hyperspectral Sensors for Soil Organic Carbon Prediction. Sustainability. 2019; 11(7):1889. <https://doi.org/10.3390/su11071889>
+
+Datt, B., 1999. A New Reflectance Index for Remote Sensing of Chlorophyll Content in Higher Plants: Tests using Eucalyptus Leaves. Journal of Plant Physiology, 154(1), pp.30-36. (doi: 10.1016/S0176-1617(99)80314-9)
+
+De Jong, Steven & Meer, Freek & Clevers, J.G.P.W.. (2007). Basics of Remote Sensing. 10.1007/978-1-4020-2560-0_1.
+
+Dharaiya, Aditya. (2022). DHARAIYA A Remote sensing Remote sensing: An overview with fundamentals and applications.
+
+Dong P., (2017). LiDAR Remote Sensing and Applications.
+
+Filin S., Avni Y., Marco S. and Baruch A., (2006). Land degradation monitoring using airborne laser scanning, Remote Sensing Applications for a Sustainable Future vol. XXXVI, Part 8
+
+Garstka, M., 2007. Strukturalne podstawy reakcji świetlnych fotosyntezy. Postępy Biologii Komórki, tom 34 2007 NR 3 (445476) <https://pbkom.eu/sites/default/files/artykulydo2012/34_3_445.pdf>
+
+Gilliot, J. M.; Vaudour, E.; Joël, M. (2016). Mapping within-field variations of soil organic carbon content using UAV multispectral visible near-infrared images. EGU General Assembly Conference Abstracts; Thiverval-Grignon, France
+
+Gitelson, A. and Merzlyak, M., 1997. Remote estimation of chlorophyll content in higher plant leaves. International Journal of Remote Sensing, 18(12), pp.2691-2697. (doi: 10.1080/014311697217558)
+
+Goffart, D.; Dvorakova, K.; Crucil, G.; Curnel, Y.; Limbourg, Q.; Van Oost, K.; Castaldi, F.; Planchon, V.; Goffart, J.-P.; van Wesemael, B. (2022). UAV Remote Sensing for Detecting within-Field Spatial Variation of Winter Wheat Growth and Links to Soil Properties and Historical Management Practices. A Case Study on Belgian Loamy Soil. Remote Sensing, 14, 2806. <https://doi.org/10.3390/rs14122806>
+
+Huang, W., Zhou, X., Kong, W. and Ye, H., 2018. Monitoring Crop Carotenoids Concentration by Remote Sensing. Progress in Carotenoid Research,. (doi: 10.5772/intechopen.78239)
+
+Huete A., Justice C., 1999. MODIS Vegetation Index (MOD 13) Algorithm Theoretical Basis Document, Greenbelt: NASA Goddard Space Flight Center, https://www.researchgate.net/publication/ 268745810_MODIS_vegetation_index_MOD13
+
+Honkavaara E. et al., \"Remote Sensing of 3-D Geometry and Surface Moisture of a Peat Production Area Using Hyperspectral Frame Cameras in Visible to Short-Wave Infrared Spectral Ranges Onboard a Small Unmanned Airborne Vehicle (UAV),\" in IEEE Transactions on Geoscience and Remote Sensing, vol. 54, no. 9, pp. 5440-5454, Sept. 2016, doi: 10.1109/TGRS.2016.2565471.
+
+Jenal A, Hüging H, Ahrends HE, Bolten A, Bongartz J, Bareth G. Investigating the Potential of a Newly Developed UAV-Mounted VNIR/SWIR Imaging System for Monitoring Crop Traits---A Case Study for Winter Wheat. Remote Sensing. 2021; 13(9):1697. <https://doi.org/10.3390/rs13091697>
+
+Kokhan, S. and Vostokov, A., 2020. Using Vegetative Indices to Quantify Agricultural Crop Characteristics. Journal of Ecological Engineering, 21(4), pp.120-127. (doi: 10.12911/22998993/119808)
+
+Lichtenthaler, H. and Wellburn, A., 1983. Determinations of total carotenoids and chlorophylls a and b of leaf extracts in different solvents. Biochemical Society Transactions, 11(5), pp.591-592. (doi: 10.1042/bst0110591).
+
+Lu, F.; Sun, Y.; Hou, F. (2020). Using UAV Visible Images to Estimate the Soil Moisture of Steppe. Water, 12, 2334. <https://doi.org/10.3390/w12092334>
+
+Mithun, S., Srinivasa, R. K. and Adinarayana, R. (2023). An Efficient Regression Method To Predict Soil pH Using RGB Values. International Research Journal on Advanced Science Hub, 5(5), pp. 35-42.
+
+Nachtergaele F. O., Berding F. R. and Deckers J., (2002). Pondering Hierarchical Soil Classification Systems, European Soil Bureau - Research Report No. 7
+
+Orych A., Walczykowski P., Zakład Teledetekcji i Fotogrametrii, Wojskowa Akademia Techniczna, Archiwum Fotogrametrii, Kartografii i Teledetekcji, Vol. 21, 2010, Determining The Ground Resolved Distance For Digital Sensors Using Calibration Targets Wyznaczanie Terenowej Zdolności Rozdzielczej Sensorów Cyfrowych W Oparciu O Cele Kalibracyjne s. 291--300, ISBN 978-83-61576-13-6
+
+Pakuła Kwiecińska K., Wardziak A., Przywara J., Królikowski J., Czekaj D., Grzechnik B., Rosołek A., (2022). Skanowanie Laserowe, Miesięcznik geoinformacyjny GEODETA.
+
+Raihan, A. (2018). Surface Soil Moisture Estimation Using Unmanned Aerial System and Satellite Images. Master\'s thesis, Texas Tech University.
+
+Ruban, A., Horton, P. and Young, A., 1993. Aggregation of higher plant xanthophylls: Differences in absorption spectra and in the dependency on solvent polarity. Journal of Photochemistry and Photobiology B: Biology, 21(2-3), pp.229-234. (doi: 10.1016/1011-1344(93)80188-F)
+
+Shandilya, Kaushik & Shukla, SP & Pathak, V. (2013). Applications of Remote Sensing.
+
+Shaw, D., Malthus, T. and Kupiec, J., 1998. High-spectral resolution data for monitoring Scots pine (Pinus sylvestris L.) regeneration. International Journal of Remote Sensing, 19(13), pp.2601-2608. (doi: 10.1080/014311698214668)
+
+Shirazy, Adel & Shirazi, Aref & Nazerian, Hamed. (2021). Application of Remote Sensing in Earth Sciences -- A Review. International journal of Science and Engineering Applications. 10. 10.7753/IJSEA1005.1001.
+
+Skoneczny H, Kubiak K, Spiralski M, Kotlarz J, Mikiciński A, Puławska J., (2020). Fire Blight Disease Detection for Apple Trees: Hyperspectral Analysis of Healthy, Infected and Dry Leaves. Remote Sensing. 12(13):2101. <https://doi.org/10.3390/rs12132101>
+
+Sun-Ok C., Ki-Hyun, C., Jae-Woong, K., Kenneth A., S. and Ki-Youl, J. (2010). Soil Texture Classification Algorithm Using RGB Characteristics of Soil Images. IFAC Proceedings Volumes, 43, pp. 34--38.
+
+Tofani V., Segoni S., Agostini A., Catani F. and Casagli N., (2013). Technical Note: Use of remote sensing for landslide studies in Europe, Natural Hazards and Earth System Sciences.
+
+Van der Sande B. C. M., Van Gaans P. F. M., Van der Meij M. D. J., (2003). Monitoring Land-Cover Changes: A Comparison of Change Detection Techniques, International Journal of Remote Sensing.
+
+Vinci A., Brigante R., Todisco F., Mannocchi F., Radicioni F., (2015). Measuring rill erosion by laser scanning, CATENA, Volume 124: 97-108.
+
+Vosselman, G. and Maas, H.-G. (eds.) (2010). Airborne and Terrestrial Laser Scanning. Whittles Publishing.
+
+Wei, G.; Li, Y.; Zhang, Z.; Chen, Y.; Chen, J.; Yao, Z.; Lao, C.; Chen, H. (2020). Estimation of soil salt content by combining UAV-borne multispectral sensor and machine learning algorithms. PeerJ, 8, e9087. https://doi.org/10.7717/peerj.9087.
+
+Wójtowicz M., Wójtowicz A., Piekarczyk J., 2016. Application of remote Sensing methods in agriculture. Communications in Biometry and Crop Science 11, 31--50.
+
+Yu, X.; Chang, C.; Song, J.; Zhuge, Y.; Wang, A. (2022). Precise Monitoring of Soil Salinity in China's Yellow River Delta Using UAV-Borne Multispectral Imagery and a Soil Salinity Retrieval Index. Sensors, 22(2), 546. <https://doi.org/10.3390/s22020546>
+
+Zhao, W.; Zhou, C.; Zhou, C.; Ma, H.; Wang, Z. (2022). Soil Salinity Inversion Model of Oasis in Arid Area Based on UAV Multispectral Remote Sensing. Remote Sensing, 14(10), 1804.
+
+Zhu, S.; Cui, N.; Zhou, J.; Xue, J.; Wang, Z.; Wu, Z.; Wang, M.; Deng, Q. (2023). Digital Mapping of Root-Zone Soil Moisture Using UAV-Based Multispectral Data in a Kiwifruit Orchard of Northwest China. Remote Sensing, 15, 646. <https://doi.org/10.3390/rs15030646>
+
+<https://agronomist.pl/artykuly/wykorzystanie-lidar-w-rolnictwie> accessed: 02/2024
+
+<https://www.deltaquad.com/vtol-drones-for/agriculture/> accessed: 02/2024
+
+<https://www.earthdata.nasa.gov/learn/backgrounders/remote-sensing> accessed: 12/2023
+
+<https://www.easa.europa.eu/en/document-library/general-publications/infographics-drones> accessed: 02/2024
+
+<https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32019R0947> accessed: 02/2024
+
+Exosens, Bobcat 320-series, <https://www.exosens.com/products/bobcat-320-series>, accessed: 02/2024
+
+<https://www.geoportal.gov.pl/> accessed: 02/2024
+
+<https://www.hammermissions.com/post/ground-sampling-distance-gsd> accessed: 02/2024
+
+<https://www.landpoint.net/services/aerial-data-collection-uav-uas-drones/> accessed: 02/2024
+
+<https://www.lenalighting.pl> accessed: 12/2023
+
+Raptor Photonics, Owl 640-m, <https://www.raptorphotonics.com/products/owl-640-m/> , accessed: 02/2024
+
+<https://sentinels.copernicus.eu/web/sentinel/user-guides/sentinel-2-msi/resolutions/spectral> accessed: 12/2023
+
+<http://www.riegl.com/products/unmanned-scanning/riegl-vux-1uav22/> accessed: 02/2024
+
+<https://www.rvslandsurveyors.com/lidar-or-photogrammetry> accessed: 02/2024
+
+<https://seos-project.eu/remotesensing/remotesensing-c03-p05.pl.html> accessed: 12/2023
+
+Specim, Spectral Imaging, AFX17 <https://www.specim.com/products/specim-afx17/>, accessed: 02/2024
+
+<https://www.usgs.gov/faqs/what-radiometric-resolution> accessed: 12/2023
+
+Kerr A., Rafuse H., Sparkles G., Hinchey J., Sandeman H., "Visible/infrared spectroscopy (VIRS) as a research tool in economic geology; background and pilot studies from New Foundland and Labrador". Newfoundland Department of Natural Resources, Geological Survey, Report 2011-1, 145-167.

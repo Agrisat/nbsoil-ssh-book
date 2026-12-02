@@ -1,0 +1,149 @@
+# Case studies for soil data interpretation
+
+## Case study 1: Precision agriculture -- optimising irrigation with UAV and soil sensors
+
+**Background**
+
+A vineyard in Spain was experiencing uneven grape yields across different areas of the field. Farmers suspected that differences in soil moisture might be affecting plant growth but lacked data to confirm this. To explore the issue, multispectral images were captured every two weeks using a UAV to monitor changes in the Normalised Difference Vegetation Index (NDVI), which reflects vegetation health. Soil moisture sensors were installed at various depths (10cm, 30cm, and 50cm) to measure moisture retention levels in the soil. Temperature data was also collected from a local weather station to provide environmental context.
+
+The data analysis involved processing the UAV images in GIS software to identify zones of low vegetation vigour. Soil moisture data was examined over two months to detect drying patterns. By overlaying NDVI and soil moisture maps, researchers identified spatial correlations. It was found that areas with low NDVI corresponded to zones with lower soil moisture. After irrigation events, NDVI values improved within about ten days, indicating a response to moisture availability.
+
+![](images/image104.jpeg){width="75%"}
+
+**📝 Exercise**
+
+1.  **Based on the NDVI and soil moisture correlation, what is the most appropriate action to improve yield in low-vigour zones?**
+
+A\) Apply fertiliser uniformly across the field.
+
+B\) Reduce irrigation in high-NDVI areas.
+
+C\) Implement variable-rate irrigation focusing on low-moisture zones.
+
+D\) Install additional weather stations.
+
+***Correct: C)***
+
+2.  **If NDVI improves shortly after irrigation, what does this indicate?**
+
+A\) The issue was likely due to pest infestation.
+
+B\) Vegetation stress was caused by moisture deficiency.
+
+C\) The improvement was unrelated to irrigation.
+
+D\) The temperature increases triggered NDVI rise.
+
+***Correct: B)***
+
+3.  **NDVI data alone is sufficient to determine an irrigation plan.**
+
+A\) True
+
+B\) False
+
+***Correct: B)***
+
+## Case study 2: Monitoring land degradation in a deforested area (Sentinel-2 and Google Earth Pro)
+
+**Background**
+
+A region in Brazil experienced extensive deforestation due to logging and agricultural practices. Conservationists aimed to track the impact of this deforestation on vegetation cover and soil moisture over a five-year span. Sentinel-2 satellite imagery was used to gather NDVI data from 2019 to 2024, providing insight into vegetation health and land cover changes. Sentinel-1 SAR data helped monitor soil moisture trends, enabling comparisons between deforested and forested areas. Additionally, Google Earth Pro's historical imagery tool was employed for visual verification of land cover changes.
+
+![](images/image105.jpeg){width="75%"}
+
+Analysis showed that NDVI values dropped by approximately 40% in deforested zones, reflecting significant vegetation loss. Soil moisture retention declined by about 30% in these areas, raising concerns about increased erosion and land degradation risks.
+
+**📝 Exercise**
+
+1.  **What strategy would best address the observed decline in vegetation and moisture retention?**
+
+A\) Install wind turbines.
+
+B\) Increase cattle grazing.
+
+C\) Reforest key zones and introduce cover crops.
+
+D\) Add more roads through the area.
+
+***Correct: C)***
+
+2.  **Why is it important to compare forested and deforested zones over time?**
+
+A\) To estimate potential timber yield.
+
+B\) To plan urban development.
+
+C\) To evaluate land degradation and plan targeted restoration.
+
+D\) To detect new mining sites.
+
+***Correct: C)***
+
+3.  **A 40% drop in NDVI suggests significant vegetation loss.**
+
+A\) True
+
+B\) False
+
+***Correct: A)***
+
+4.  **Soil moisture improvement is unrelated to vegetation cover.**
+
+A\) True
+
+B\) False
+
+***Correct: B)***
+
+## Case study 3: Post-mining land restoration -- tracking soil recovery with UAV and Sentinel-1
+
+**Background**
+
+A former coal mining site in Poland is undergoing a restoration project aimed at soil and vegetation recovery. UAV RGB and multispectral images were collected before and after the re-vegetation efforts to assess changes in vegetation. Sentinel-1 SAR data tracked soil moisture levels from 2018 to 2024, while soil sensors measured pH and organic matter content to evaluate chemical and biological soil recovery.
+
+![](images/image106.jpeg){width="75%"}
+
+The analysis revealed a 50% increase in NDVI post-restoration, signalling vegetation regrowth. Soil moisture levels improved, which can help reduce erosion on the site's slopes. Soil pH shifted from acidic towards neutral, consistent with the effect of amendments and organic matter accumulation, and indicating improving soil conditions.
+
+**📝 Exercise**
+
+1.  **Given that NDVI and soil pH improved post-restoration, what does this suggest?**
+
+A\) Mining activities had no long-term impact.
+
+B\) Restoration efforts are helping recover soil health.
+
+C\) The site should be used again for coal mining
+
+D\) Only water management is needed now.
+
+***Correct: B)***
+
+2.  **What would be a suitable next step to support long-term recovery of this site?**
+
+A\) Stop monitoring and declare restoration complete.
+
+B\) Add more fertiliser immediately.
+
+C\) Continue organic matter enrichment and monitor biodiversity.
+
+D\) Replace vegetation with concrete structures.
+
+***Correct: C)***
+
+3.  **Increased NDVI and neutral pH suggest a healthy soil environment is forming.**
+
+A\) True
+
+B\) False
+
+***Correct: A)***
+
+4.  **Soil moisture data is irrelevant once vegetation is visible.**
+
+A\) True
+
+B\) False
+
+***Correct: B)***

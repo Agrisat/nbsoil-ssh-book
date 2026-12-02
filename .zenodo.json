@@ -1,0 +1,87 @@
+{
+  "title": "[Soil Sensing Handbook] (SSH): Sensing and digital tools for soil health monitoring",
+  "upload_type": "publication",
+  "publication_type": "book",
+  "description": "<p>Open handbook of Advanced Module 3 of the Soil Academy. It covers the principles of sensing, ground sensors, drones (UAVs) and satellites for soil health monitoring, and the acquisition, processing, interpretation, integration and modelling of sensor data, in three levels.</p><p>Online version: <a href=\"https://tu-usuario.github.io/ssh-book/\">https://tu-usuario.github.io/ssh-book/</a></p>",
+  "creators": [
+    {
+      "name": "Pareja-Serrano, Elena",
+      "affiliation": "AgriSat Iberia, SL",
+      "orcid": "0000-0002-0218-454X"
+    },
+    {
+      "name": "Spiralski, Marcin",
+      "affiliation": "Lukasiewicz Research Network - Institute for Aviation",
+      "orcid": "0000-0003-2147-2026"
+    },
+    {
+      "name": "Kubiak, Katarzyna",
+      "affiliation": "Lukasiewicz Research Network - Institute for Aviation",
+      "orcid": "0000-0002-4156-3139"
+    },
+    {
+      "name": "De Petris, Samuele",
+      "affiliation": "UNITO",
+      "orcid": "0000-0001-8184-9871"
+    },
+    {
+      "name": "Corrado Borgogno, Enrico",
+      "affiliation": "UNITO",
+      "orcid": "0000-0000-0000-0000"
+    },
+    {
+      "name": "Wawer, Rafal",
+      "affiliation": "IUNG",
+      "orcid": "0000-0001-9266-9577"
+    },
+    {
+      "name": "Olivas del Rey, Almudena",
+      "affiliation": "ITAP",
+      "orcid": "0000-0002-2982-0227"
+    },
+    {
+      "name": "Latorre Pastor, Guayente",
+      "affiliation": "ITAP",
+      "orcid": "0000-0001-6053-8740"
+    },
+    {
+      "name": "Coblinski, Joao",
+      "affiliation": "IUNG",
+      "orcid": "0000-0002-8184-5632"
+    },
+    {
+      "name": "NBSOIL consortium"
+    }
+  ],
+  "version": "1.0.0",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "soil health",
+    "remote sensing",
+    "proximal sensing",
+    "UAV",
+    "Sentinel-2",
+    "GIS",
+    "nature-based solutions",
+    "soil advisors"
+  ],
+  "grants": [
+    {
+      "id": "10.13039/501100000780::101091246"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://Agrisat.github.io/nbsoil-ssh-book/",
+      "relation": "isAlternateIdentifier",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/Agrisat/nbsoil-ssh-book",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ]
+}

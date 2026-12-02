@@ -1,0 +1,94 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "Soil Sensing Handbook (SSH)"
+  subtitle: "Advanced Module 3 – Sensing and digital tools for soil health monitoring"
+  author: "Pareja-Serrano, Elena; Spiralski, Marcin; Kubiak, Katarzyna; De Petris, Samuele; Corrado Borgogno, Enrico; Wawer, Rafal; Olivas del Rey, Almudena; Latorre Pastor, Guayente; Coblinski, Joao / NBSOIL consortium"
+  date: today
+  date-format: "30 11 2026"
+  cover-image: cover.png
+  cover-image-alt: "Cover of the Soil Sensing Handbook"
+  # --- Public URLs (replace tu-usuario with your GitHub user or organisation) ---
+  site-url: "https://Agrisat.github.io/nbsoil-ssh-book/"
+  repo-url: "https://github.com/Agrisat/nbsoil-ssh-book"
+  repo-actions: [edit, issue]
+  downloads: [epub, pdf]
+  page-footer:
+    left: "© 2026 Pareja-Serrano, Elena; Spiralski, Marcin; Kubiak, Katarzyna; De Petris, Samuele; Corrado Borgogno, Enrico; Wawer, Rafal; Olivas del Rey, Almudena; Latorre Pastor, Guayente; Coblinski, Joao / NBSOIL consortium · Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+    right: "Funded by the European Union (Horizon Europe)"
+  chapters:
+    - index.qmd
+    - about-handbook.qmd
+    - part: level1.qmd
+      chapters:
+        - ch01-principles-of-sensing.qmd
+        - ch02-sources-of-data-platforms-an.qmd
+        - ch03-sensor-characteristics.qmd
+        - ch04-extractable-information-biop.qmd
+    - part: level2.qmd
+      chapters:
+        - ch05-data-acquisition.qmd
+        - ch06-data-processing.qmd
+        - ch07-data-interpretation.qmd
+        - ch08-case-studies-for-soil-data-i.qmd
+    - part: level3.qmd
+      chapters:
+        - ch09-data-integration.qmd
+        - ch10-spatial-and-temporal-analysi.qmd
+        - ch11-modelling-and-digital-tools.qmd
+        - ch12-case-study-monitoring-land-d.qmd
+    - glossary.qmd
+    - references.qmd
+  appendices:
+    - annex-a-commercially-available-s.qmd
+    - annex-b-lidar-sensors-currently.qmd
+    - annex-c-main-satellite-based-rea.qmd
+    - annex-d-leading-drone-mounted-mu.qmd
+    - annex-e-drones-available-on-the.qmd
+    - annex-f-commercial-examples-of-s.qmd
+    - annex-g-commercial-examples-of-t.qmd
+
+lang: en-GB
+
+# --- Licence and citation (shown at the end of every HTML page) ---
+license: "CC BY"
+citation:
+  type: book
+  title: "Soil Sensing Handbook (SSH): Sensing and digital tools for soil health monitoring"
+  publisher: "Zenodo"
+  url: "https://Agrisat.github.io/nbsoil-ssh-book/"
+  doi: "10.5281/zenodo.24681281"   # uncomment once you have reserved the DOI on Zenodo
+number-sections: true
+number-depth: 3
+toc-depth: 3
+fig-cap-location: bottom
+tbl-cap-location: top
+
+crossref:
+  appendix-title: "Annex"
+  appendix-delim: "."
+
+execute:
+  echo: false
+  warning: false
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: true
+    fig-align: center
+  epub:
+    cover-image: cover.png
+    toc: true
+    css: epub.css
+  pdf:
+    documentclass: scrbook
+    classoption: [oneside, a4paper]
+    papersize: a4
+    geometry: [margin=2.5cm]
+    toc: true
+    lof: false
+    mainfont: "Liberation Sans"
+    fig-pos: "H"

@@ -1,0 +1,73 @@
+# Case study: monitoring land degradation in a deforested area (Sentinel-2, QGIS and Google Earth Pro)
+
+This case study revisits Case Study 2 of Chapter 8 and carries out the full analysis in QGIS.
+
+**Background**
+
+A region in Brazil has experienced extensive deforestation due to logging and farming. Conservationists want to track the impact of this deforestation on soil health and vegetation cover over a period of 5 years. The goal is to assess the changes in land cover and moisture retention to plan for potential conservation actions.
+
+**Data used**
+
+-   **Sentinel-2 NDVI images from 2019 to 2024 and Sentinel-1 SAR data for soil moisture comparison** (available through Copernicus Data Space Ecosystem).
+
+-   **Historical imagery from Google Earth Pro** for visual assessment of land cover changes over time.
+
+**Analysis process**
+
+-   Step 1: download Sentinel-2 NDVI images from the Copernicus Data Space Ecosystem.
+
+    -   Visit the **Copernicus Data Space Ecosystem** to download the Sentinel-2 imagery for the region of interest, specifically the NDVI data from 2019 to 2024. NDVI values can be calculated from the Sentinel-2 reflectance bands or already available through various repositories.
+
+-   **Step 2: extract Monthly NDVI Values in QGIS.**
+
+    -   Once you've downloaded the Sentinel-2 NDVI images, import them into **QGIS**.
+
+    -   Use the **Raster Calculator** or **Zonal Statistics** tool to extract **monthly NDVI values** for specific regions (e.g. deforested and forested areas).
+
+    -   **Tip:** You can use polygons to define areas of interest (deforested vs. forested regions) and calculate average NDVI values for those areas over time.
+
+-   **Step 3: compare Soil Moisture Trends Using Sentinel-1 SAR Data.**
+
+    -   Similarly, download **Sentinel-1 SAR data** for soil moisture information. These images can provide insights into the moisture content in the soil, particularly useful in monitoring degradation and erosion risk.
+
+    -   Import the **Sentinel-1** data into QGIS and perform analysis like **time-series comparison** to track moisture trends in the deforested versus forested areas.
+
+-   **Step 4: use Google Earth Pro for Visual Assessment of Land Changes.**
+
+    -   Open **Google Earth Pro** and load historical imagery for the deforested area.
+
+    -   Compare images over different years to visually assess the extent of deforestation and land cover changes.
+
+    -   **Tip:** Use the **time slider** to move between different years and observe land changes, especially in areas that coincide with your NDVI and soil moisture analysis.
+
+**Findings**
+
+-   **NDVI dropped by 40%** in deforested zones over the 5-year period, indicating a significant decline in vegetation cover and land productivity.
+
+-   **Soil moisture retention decreased by 30%**, which suggests increased erosion risk due to reduced ground cover and vegetation.
+
+-   **Solution:** It is recommended to focus on **reforestation efforts** in key areas, alongside introducing **cover crops** to help reduce moisture loss and stabilise soil.
+
+**📝 Exercise**
+
+-   **Download Sentinel-2 NDVI Data:**
+
+    -   Go to the **Copernicus Data Space Ecosystem** or another data provider to download Sentinel-2 NDVI imagery for a selected deforested area (for example, a region in Brazil).
+
+-   **Import Data into QGIS:**
+
+    -   Import the downloaded Sentinel-2 NDVI data into **QGIS**.
+
+    -   Use the **Zonal Statistics** tool to extract the average NDVI values for the deforested area over a period of time (e.g. monthly or yearly).
+
+-   **Plot a Time-Series Graph:**
+
+    -   Organise the extracted NDVI data (e.g. average monthly NDVI values) in a spreadsheet (Excel or Google Sheets).
+
+    -   Create a **time-series graph** to visualise the NDVI changes over the 5-year period. This graph will help you identify when the deforestation occurred based on a significant **drop in NDVI** values.
+
+-   **Use Google Earth Pro for Visual Inspection:**
+
+    -   Open **Google Earth Pro** and review historical imagery of the deforested area.
+
+    -   Use the **historical imagery** tool to see when significant changes (such as deforestation) took place in the area and compare it with your NDVI data.

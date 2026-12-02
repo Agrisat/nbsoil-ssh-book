@@ -1,0 +1,619 @@
+# Extractable information: biophysical variables and products
+
+::: {.callout-note icon=false}
+## Learning outcomes
+
+By the end of this chapter, you will be able to:
+
+- recognise the key biophysical parameters measurable with sensors, such as soil moisture, temperature, salinity, electrical conductivity, organic matter and nutrient content;
+- understand how atmospheric and ground sensors contribute to soil and environmental assessments;
+- know the main products derived from LiDAR and imaging sensors and the processing levels of satellite data;
+- interpret vegetation indices (e.g. NDVI, LAI, VCI) and their relevance for assessing soil and crop health;
+- describe how RGB, multispectral, SWIR and thermal cameras on drones are used for soil monitoring.
+:::
+
+The bio-physical characteristics of soil play a key role in assessing its health and ability to support crops and natural ecosystems. Properties such as moisture, temperature, salinity, electrical conductivity, and organic matter are essential indicators that can be measured using commercially available instruments and sensors.
+
+Monitoring these characteristics is crucial for making informed decisions. By detecting potential issues, soil advisors in **agriculture** can plan sustainable management strategies to optimise crop yields and improve soil quality. For example, monitoring can inform decisions on irrigation, planting schedules, fertiliser application, salinity correction, and soil preparation, ensuring efficient and long-term soil use. Understanding soil bio-physical characteristics is also valuable in **forestry**, where it helps manage tree growth, prevent deforestation impacts, and enhance carbon sequestration. In **mining**, soil monitoring aids in land reclamation, contamination assessment, and erosion control. In **urban planning**, knowledge of soil properties supports sustainable land use, green infrastructure development, stormwater management, and pollution control, ensuring resilient and environmentally friendly cities. Additionally, in **environmental conservation**, soil analysis supports habitat restoration, wetland preservation, and climate change adaptation strategies.
+
+Depending on the information we want to obtain, we can choose between different types of sensors, so knowing what information each one provides is essential in soil monitoring. In this section we will explore the different biophysical characteristics of the soil that can be measured, as well as the information we can extract from each of them.
+
+## Atmospheric variables measured by weather stations
+
+Monitoring atmospheric variables near the Earth\'s surface (in the troposphere) is a crucial part of soil monitoring as they significantly influence life on Earth, including plant water needs, soil organism activity, and processes like soil evaporation and crop transpiration.
+
+The number and type of sensors installed in an agroclimatic station depend on the specific objectives users need to attain. For instance, in areas with irrigated crops the station may focus on measuring reference evapotranspiration (ET) or identifying extreme weather events like frosts or hailstorms, which are important for agricultural insurance and decision-making.
+
+The main atmospheric variables measured by these stations are:
+
+-   **Air temperature (°C or K)**: influences evaporation, photosynthesis and crop growth.
+
+-   **Relative humidity (%)**: indicates the amount of water vapour in the air: it affects plant transpiration.
+
+-   **Atmospheric pressure (hPa or atm)**: affects weather patterns and air movements.
+
+-   **Wind speed and direction (m/s, °)**: impacts pollutant dispersion, pollination and soil erosion. It also helps assess evaporation rates and potential impacts on crops.
+
+-   **Precipitation (mm or in)**: amount of precipitation that has fallen on a specific area over time. It can be rain, snow or hail. It is essential for water management and the hydrological cycle.
+
+-   **Solar radiation (W/m²)**: it is key to photosynthesis and soil temperature.
+
+-   **Gas concentration (ppm or ppb)**: CO₂, O₃, CH₄, NO₂, etc. are measured to assess air quality.
+
+![Agroclimatic stations allow to measure, record, and store data on key atmospheric conditions.](images/image36.png){width="65%" #fig-agroclimatic-stations-allow-to}
+
+By integrating the information provided by the sensors on these variables, valuable information can be obtained to enable informed decision making and adaptive management.
+
+-   **Local climatic conditions** (temperature, humidity and pressure).
+
+-   **Air quality indices** (for pollutant gases).
+
+-   **Evapotranspiration potential** (related to humidity and solar radiation).
+
+-   **Estimation of pollutant and particle dispersion**.
+
+-   **Precipitation rate and impact on soil water balance**.
+
+-   **Risk of flooding or drought** depending on rainfall accumulation.
+
+## Soil variables measured by ground sensors
+
+Ground sensors are essential tools for measuring key biophysical variables of soil, providing precise data. These sensors work directly in the field, offering real-time measurements without the need for complex imaging systems. By offering practical and cost-effective solutions, ground sensors enable farmers and soil advisors to make informed decisions, ensuring sustainable soil management and optimised agricultural practices.
+
+Here are the main variables measured by ground sensors:
+
+-   **Soil moisture (%)**: determines the amount of water available to plants.
+
+-   **Soil temperature (°C)**: affects germination and microbial activity.
+
+-   **Electrical conductivity (dS/m)**: indicates salinity and ionic content of the soil.
+
+-   **Soil pH**: affects nutrient availability and biological activity.
+
+-   **Nutrient content (N, P, K, etc.)**: influences soil fertility and the need for fertilisation.
+
+-   **Soil density (g/cm³)**: related to compaction and root penetration.
+
+-   **Porosity and water retention capacity**: indicate the capacity of the soil to store water after precipitation.
+
+-   **Infiltration and runoff**: determine how rainwater penetrates the soil or flows over the surface.
+
+-   **Soil Organic Carbon (SOC) (% or g/kg)**: key indicator of soil quality, carbon storage and fertility.
+
+-   **Soil Organic Matter (SOM) (%)**: essential soil component that affects water retention, fertility and microbial activity.
+
+By integrating the information provided by these sensors, the following information can be obtained:
+
+-   **Soil water status** (water availability for crops).
+
+-   **Conditions for plant growth** (temperature, nutrients and pH).
+
+-   **Risk of erosion and soil compaction** due to heavy rains or improper handling.
+
+-   **Need for optimised irrigation and fertilisation**.
+
+-   **Impact of climate on soil structure and composition**.
+
+-   **Water balance and water holding capacity** according to the amount of precipitation received.
+
+## LiDAR-derived products
+
+LiDAR is a cutting-edge technology that uses active, non-imaging laser sensors to create high-resolution 3D models of ground elevation with a typical vertical accuracy of 5--15 cm. By emitting laser pulses and measuring their return times, LiDAR generates millions of data points, known as a "point cloud," which captures the 3D structure of the surface, including buildings, vegetation, and the bare ground.
+
+LiDAR data is typically processed into three key models:
+
+-   Digital Terrain Model (DTM): represents the bare ground surface, after removing vegetation, buildings and other above-ground features.
+
+-   Digital Surface Model (DSM): represents the top of everything on the surface, including vegetation, buildings and other natural or built structures.
+
+-   Digital Elevation Model (DEM): a generic term for any gridded elevation model. In practice it is often used as a synonym of DTM (bare-earth elevation). The difference between the DSM and the DTM (the normalised DSM) gives the height of trees and buildings (see figure below).
+
+![DSM (left) and DTM (right) of the same area. Source: https://www.jouav.com/blog/elevation-models-dem-dsm-dtm.html.](images/image37.jpg){width="100%" #fig-dsm-left-and-dtm-right-of-the}
+
+![Schematic cross-section showing the difference between a digital surface model (DSM) and a digital terrain model (DTM). The normalised DSM (nDSM = DSM − DTM) gives the height of objects.](images/image183.png){width="95%" #fig-schematic-cross-section-showin}
+
+This technology has a wide range of **applications**, including:
+
+**1. Erosion monitoring**: erosion is a process involving the destruction of the top layer of soil by mechanical factors such as wind and water. It may take the form of sheet, rill or gully erosion by water, or deflation by wind. LiDAR point clouds enable precise detection of terrain changes caused by erosion, such as grooves indicating water runoff, areas of sediment accumulation, and shifts in land height. This data helps identify vulnerable areas and supports planning to mitigate soil loss (Vinci et al., 2015).
+
+2\. Landslide analysis: landslides are the sudden detachment or gravitational movement of masses of rock, soil or debris along a slope. Accurate DTMs acquired at different dates reveal changes in elevation over time and help to identify landslide-prone areas and to monitor ongoing movements. Regular data collection (e.g. through aerial surveys) is critical for producing hazard maps and predicting future risks (Anders et al., 2009).
+
+![LiDAR-based terrain analysis. Source: public domain.](images/image38.jpg){width="75%" #fig-lidar-based-terrain-analysis-s}
+
+**3. Soil structure assessment**: LiDAR data provides insights into terrain texture, such as surface roughness, compaction, and porosity. It can also detect microtopographic features like ditches or depressions that affect soil properties and water movement (Filin et al., 2006).
+
+**4. Tracking topography and land cover changes**: by comparing high-quality LiDAR-derived models with historical data, even subtle changes in elevation and land cover can be detected over time. This is particularly useful in monitoring deforestation, shifts in vegetation, or changes in crop types (van der Sande et al., 2003).
+
+Some examples of LiDAR sensors commercially available on the market are shown in Annex B.
+
+## Biophysical variables from imaging sensors: vegetation indices and products
+
+Image sensor technology has revolutionised the analysis of soil and vegetation biophysical variables, allowing accurate and detailed information to be obtained. One of the main contributions of imaging sensors is the ability to calculate **vegetation indices.**
+
+Vegetation indices can be calculated from both satellite and drone images. Each source has its advantages, depending on spatial resolution, observation frequency and the needs of the analysis (see the comparison table in Chapter 2).
+
+Some examples of leading drone-mounted sensors and drone available in the market for soil monitoring are shown in Annexes D and E, respectively.
+
+Vegetation indices are key tools to indirectly assess soil biophysical characteristics by analysing vegetation health and density. One of the best known is NDVI, which is like a \"health snapshot\" of plants. High values (shown in green on most maps) indicate dense, vigorous vegetation; low values (yellow to brown) indicate sparse or stressed vegetation or bare soil.
+
+These indices can be used in agriculture, to know if a crop needs water or nutrients, in environmental restoration, to detect areas with degraded vegetation, in forest management, to assess the density of a forest, or in drought monitoring to identify areas affected by lack of water.
+
+### A. Normalised Difference Vegetation Index (NDVI)
+
+NDVI is the most widely used index for monitoring vegetation in space and time. It is calculated as NDVI = (NIR − Red) / (NIR + Red): healthy vegetation absorbs most of the red light for photosynthesis and strongly reflects near-infrared light, so it gives high values (up to about 0.9), whereas bare soil gives values of about 0.1--0.2 and water gives negative values. It is useful for tracking crop health and identifying drought-affected areas or stressed vegetation.
+
+![](images/image39.png){width="90%"}
+
+![NDVI map. Source: https://ecoscript.org/interpretacionndvi/.](images/image40.jpg){width="70%" #fig-ndvi-map-source-https-ecoscrip}
+
+### B. Leaf Area Index (LAI)
+
+LAI measures how much leaf area exists per unit of horizontal ground area. It is a great way to estimate how much sunlight plants are using for photosynthesis. In practice, LAI quantifies the density (number of leaf layers) of the vegetation cover. The satellite derived value corresponds to the total LAI of all the layers, including the understory, which may represent a very significant contribution, particularly for forests. It is useful for estimating crop productivity and monitoring forest density.
+
+![LAI, source: Retrieval of Leaf Area Index Using Sentinel-2 Imagery in A Mixed Mediterranean Forest Area.](images/image41.png){width="75%" #fig-lai-source-retrieval-of-leaf-a}
+
+### C. Vegetation Condition Index (VCI)
+
+VCI compares the current NDVI with the range of values (minimum to maximum) observed for the same period in previous years, indicating how \'good\' or \'bad\' the current vegetation condition is. It is expressed as a percentage: low values indicate poor condition and high values good condition. It is useful for identifying drought conditions and monitoring vegetation stress over time.
+
+![VCI, source: Drought identification in the Eastern Baltic region using NDVI.](images/image42.png){width="70%" #fig-vci-source-drought-identificat}
+
+### D. Vegetation Productivity Index (VPI)
+
+VPI ranks current NDVI compared to its long-term history, indicating how vegetation is performing (e.g. 0% = worst ever, 100% = best ever). It is useful to assess vegetation health trends over time or during specific growing seasons.
+
+### E. Plant Phenology Index (PPI)
+
+PPI tracks plant growth cycles (like spring blooming). It is closely tied to photosynthesis and is less affected by snow than NDVI. It is useful to monitor seasonal vegetation cycles or analyse how plants respond to climate changes.
+
+### F. Vegetation Phenology and Productivity parameters (VPP)
+
+VPPs are derived from yearly metrics (e.g. start and end of the growing season) based on PPI data. VPP metrics are provided for up to two growing seasons, and include key indicators like start of the season, end of season, seasonal productivity. It is useful for the detailed study of plant growth patterns across different years.
+
+![](images/image43.png){width="65%"}
+
+![](images/image44.jpg){width="65%"}
+
+![VPP value at day of start, maximum and end, respectively of season 1, 2019, Candasnos Spain. source: https://collections.sentinel-hub.com/vegetation-phenology-and-productivity-parameters-season-1/readme.html](images/image45.png){width="65%" #fig-vpp-value-at-day-of-start-maxi}
+
+### G. Dry Matter Productivity (DMP)
+
+DMP tracks the growth rate of vegetation in terms of dry biomass (kgDM/ha/day). It is useful to estimate crop yields, assess vegetation health, or evaluate biomass production.
+
+### H. Burnt Area (BA)
+
+BA identifies fire-affected areas and tracks when and where fires occur. It is useful for forest fire analysis, land restoration planning, or fire prevention strategies.
+
+### I. Soil Water Index (SWI)
+
+SWI quantifies how much water is stored in soil layers, influenced by rainfall and soil properties. It is useful to analyse water availability, predict drought, or study soil moisture variability.
+
+### J. Surface Soil Moisture (SSM)
+
+SSM indicates the water content in the top few centimetres of soil, expressed in percent saturation. It is useful for agriculture, water management, and weather impact assessments.
+
+### K. Land Surface Temperature (LST)
+
+LST measures the temperature of the Earth\'s surface. It is crucial for understanding water stress and energy balance in ecosystems. It is useful for detecting water stress in plants and analysing soil and vegetation heat patterns.
+
+![](images/image46.png){width="1.625in" height="1.6770833333333333in"}![](images/image47.png){width="1.625in" height="1.5104166666666667in"}![](images/image48.png){width="1.625in" height="1.5208333333333333in"}![](images/image49.png){width="1.625in" height="1.4791666666666667in"}![](images/image50.png){width="1.6750174978127734in" height="0.47244094488188976in"}
+
+**Figure 30.** LST index. source: Evaluation of Urban Heat Island (UHI) Using Satellite Images in Densely Populated Cities of South Asia.
+
+### L. Evapotranspiration (ET)
+
+ET tracks water loss from evaporation and plant transpiration, key for understanding water use by vegetation. It is useful to study water consumption in agriculture, water cycles, or plant growth under changing climates.
+
+### M. Snow Cover Extent (SCE)
+
+SCE tracks snow coverage, essential for studying water storage and energy cycles. It is useful for water resource management, climate research, or weather forecasts.
+
+### N. Snow Water Equivalent (SWE)
+
+SWE calculates how much water is stored in snow. It is useful for flood forecasting, reservoir management, or studying winter water supplies.
+
+### O. Gross Primary Production (GPP)
+
+GPP estimates the total carbon fixed by plants through photosynthesis, providing insight into ecosystem productivity. It is useful to study carbon cycles, plant growth, or ecosystem responses to environmental changes.
+
+### P. Net Primary Production (NPP)
+
+NPP measures plant growth after accounting for respiration, showing overall biomass increase. It is useful to evaluate biomass potential or understand vegetation productivity over time.
+
+### Q. Land Cover (LC)
+
+LC maps classify the Earth\'s surface into categories such as forests, cropland, water bodies or urban areas, and can be used to track changes over time. Land use maps, in contrast, describe the activities people carry out on a given land cover type to produce, change or maintain it. Land cover maps are useful for studying land use change, urbanisation or environmental conservation.
+
+![LC index. source: Towards functional biodiversity predictions: a hierarchical modelling framework from primary productivity to biomass of upper trophic levels.](images/image51.png){width="65%" #fig-lc-index-source-towards-functi}
+
+### R. Fraction of Absorbed Photosynthetically Active Radiation (FAPAR)
+
+FAPAR measures how much sunlight plants use for photosynthesis. It is an indicator of vegetation productivity and health. It is useful for understanding plant growth cycles and estimating primary production in ecosystems.
+
+### S. Fraction of Green Vegetation Cover (FCover)
+
+FGVC tracks how much ground is covered by green vegetation, indicating spatial vegetation extent. It is useful for mapping vegetation extent, urban planning, or ecosystem analysis.
+
+You can have a look at the main satellite-based products in Annex C.
+
+## Imaging sensors on drones for soil monitoring
+
+### RGB sensors
+
+The easiest and most popular way to record images is by capturing photos in the visible light spectrum using RGB sensors. RGB stands for Red, Green, and Blue, which are the primary colours in the visible spectrum. This type of data matches what the human eye sees, making it simple to understand and analyse, even for beginners. RGB sensors are often mounted on drones to perform a variety of tasks, not only in agriculture but also in forestry, mining, environmental monitoring and urban planning. Their popularity has led to a wide range of options:
+
+-   **Affordable cameras**: Small, lower-resolution cameras with built-in lenses, costing less than €500.
+
+-   **Advanced cameras**: High-resolution cameras with interchangeable lenses, designed for professional use and costing much more.
+
+This section presents examples of drones equipped with RGB sensors and explains how they can be used for soil monitoring.
+
+Visible light is a type of electromagnetic radiation that can be seen by the human eye. It falls within a wavelength range of about 400 nm (violet--blue) to 700 nm (red). To capture images in this range, drones use photosensitive matrices made with either Complementary Metal-Oxide-Semiconductor (CMOS) or Charge-Coupled Device (CCD) technology.
+
+-   **CMOS matrices**: common in affordable cameras and drones; they work faster, consume less energy, and generate less heat.
+
+-   CCD matrices: traditionally used in high-end cameras for their sensitivity and low noise, although modern CMOS sensors now offer comparable quality and dominate the market.
+
+The photosensitive matrix consists of a system of tiny elements (pixels) that detect light and convert it into electrical signals. The more light that hits a pixel, the stronger the signal.
+
+RGB sensors provide valuable data for agriculture, forestry, mining, environmental monitoring and urban planning, both as raw images and after being processed into photogrammetric and remote sensing products. Drones equipped with RGB sensors can be used to: capture visible-light photos for monitoring soil conditions, identify differences in soil texture, moisture, or colour, and create detailed maps for analysing field conditions and improving farming practices.
+
+**Soil type and texture**
+
+By analysing RGB values (the specific red, green, and blue components of light reflected from soil), algorithms can identify soil texture (granulometry). For example, some studies have shown that RGB characteristics can classify whether soil is sandy, clay-like, or loamy (Sun-Ok et al., 2010). This helps to optimise land management strategies in farming, reforestation, and land reclamation projects.
+
+On the other hand, the colour of soil in RGB images can also predict soil pH levels through regression models. This means scientists can estimate how acidic or alkaline the soil is based on its colour (Mithun et al., 2023). This is useful not only for agriculture but also for mining, where pH levels affect soil rehabilitation efforts.
+
+![](images/image52.png){width="75%"}
+
+**Photogrammetric products: DTMs and orthophotomaps**
+
+RGB images can be processed to create photogrammetric products like Digital Terrain Models (DTM) and orthophotomaps that reveal the land's shape and characteristics:
+
+-   **Digital Terrain Models (DTM)**: these 3D models reveal slopes, elevation, and terrain features, which are crucial for understanding how land characteristics affect soil health, erosion risks, and infrastructure planning.
+
+-   **Orthophotomaps**: corrected aerial images that are accurate like maps but visually detailed like photos. These are used to monitor terrain changes such as land degradation, plan urban green spaces and irrigation systems, and guide farming decisions and mining rehabilitation efforts.
+
+These tools enable the identification of slopes and terrain features, linking changes in soil type or class with the field\'s topography, and precision planning of farm operations, such as irrigation layouts, erosion control, and planting strategies.
+
+![](images/image53.png){width="2.957982283464567in" height="2.3622047244094486in"} ![](images/image54.png){width="2.957982283464567in" height="2.3622047244094486in"}
+
+**Figure 32.** Comparison of soil colour changes with field topography. source: https://www.geoportal.gov.pl/
+
+Whether you are using a basic, low-cost camera or an advanced high-resolution system, RGB sensors make it easy for anyone to start using drones for soil monitoring and other agricultural tasks. To choose the type of camera needed in a drone, we must look at its characteristics:
+
+-   **Camera quality**: megapixels (MP) indicate the level of detail the camera can capture. More MP generally means sharper images.
+
+-   **Resolution**: refers to the size of photos or videos in pixels. Higher resolution = better image quality.
+
+-   **Field of view**: determines how much area the camera can capture. Larger values mean a wider view.
+
+-   **Aperture**: shows how much light the camera can capture. Smaller numbers (e.g. f/1.7) are better in low-light conditions.
+
+-   **Price**: prices are approximate and may vary depending on the retailer.
+
+Despite their usefulness, RGB soil photos have two main challenges:
+
+-   **Impact of Time of Day**: shadows caused by sunlight---especially in the morning or afternoon---can affect photo quality and interpretation.
+
+-   **Weather Dependence**: the quality of aerial photographs relies heavily on weather conditions.
+
+The ideal weather conditions for aerial photography are:
+
+-   High, even cloud cover: provides good lighting without shadows.
+
+-   Clear and sunny: causes shadows but can still produce usable images.
+
+-   Partial cloud cover: creates inconsistent lighting, making image comparison difficult.
+
+-   Rain: makes flights difficult or impossible.
+
+To ensure accurate comparisons between images, it is important to perform flights under similar weather conditions, and take note of soil moisture in images, as it can reveal valuable insights like:
+
+-   **Fast-drying areas**: these may indicate regions prone to drought.
+
+-   **Moisture-retaining areas**: these could signal areas at risk for crop rot.
+
+By addressing these challenges and following best practices, RGB data can become a powerful tool for precision agriculture.
+
+### Multispectral sensors
+
+Multispectral sensors are advanced tools used on drones (UAVs) to analyse soil properties. These sensors capture images in multiple light bands, beyond what is visible to the human eye, making it possible to detect subtle differences in soil conditions, such as salinity, moisture, and organic matter, that are invisible to the naked eye. In addition, UAV-mounted sensors allow quick data collection across large areas, and the insights gained help in agriculture, forestry, mining, environmental monitoring and urban planning by improving irrigation and fertilisation strategies, land restoration efforts, and infrastructure development.
+
+Below are examples of how multispectral sensors are being used in soil monitoring across different fields:
+
+**Monitoring soil salinity**
+
+Soil salinity refers to the measure of minerals and salts that can be dissolved in water present in the soil. It can have significant impacts on soil structure, water movement, and microbial and plant diversity, affecting not only agriculture but also land reclamation efforts in mining sites and reforestation projects in degraded areas.
+
+-   **Wei et al. (2020)**: A UAV with a 6-band multispectral sensor was used to estimate soil salt content (SSC). Results showed that saline soils reflect more light and have unique absorption peaks at specific wavelengths (671 nm and 882--997 nm). Using machine learning (Random Forest), they accurately mapped soil salinity in bare land.
+
+-   **Yu et al. (2022)**: The Parrot Sequoia multispectral camera captured high-resolution images (5 cm) to map soil salinity. They created a new Soil Salinity Retrieval Index (SSRI), which was highly accurate. Key bands for identifying salinity were Green (G), Red (R), and Near-Infrared (NIR).
+
+-   **Zhao et al. (2022)**: A multispectral camera with six bands was used to track soil salinisation and monitor changes in bare and cultivated land. Models based on spectral indices (e.g. red edge bands) were effective, especially in vegetated saline areas.
+
+![Source: https://doraagri.com/whats-soil-salinization/](images/image55.jpg){width="55%" #fig-source-https-doraagri-com-what}
+
+These studies highlight the value of multispectral sensors for monitoring soil degradation and planning soil recovery in **agriculture**, **mining**, and **urban green spaces**.
+
+**Estimating soil organic carbon (SOC) and soil organic matter (SOM)**
+
+Soil Organic Carbon (SOC) represents the amount of carbon retained in the soil after the decomposition of the organic content, so that SOC refers to the carbon content present within Soil Organic Matter (SOM), with SOM conventionally assumed to contain about 58% carbon (van Bemmelen factor of 1.724), although recent studies suggest values closer to 50%. Since SOC and SOM are vital indicators of soil health, their monitoring is crucial in agriculture, forestry, and environmental conservation projects.
+
+![Source: https://www.agric.wa.gov.au/measuring-and-assessing-soils/what-soil-organic-carbon](images/image56.png){width="50%" #fig-source-https-www-agric-wa-gov}
+
+-   **Gilliot et al. (2016)**: Using multispectral drone images, researchers predicted the content of Soil Organic Carbon (SOC) in cultivated soils. By combining data on soil moisture, roughness, and recycled organic waste, the prediction accuracy improved by 18%.
+
+-   **Angelopoulou et al. (2019)**: In Greece, researchers used a Parrot Sequoia camera to estimate Soil Organic Matter (SOM). They compared drone data with lab measurements and found similar trends, highlighting the importance of proper calibration and data correction.
+
+SOC monitoring is not only beneficial for **precision agriculture** but also for carbon sequestration studies and **forest management**, where tracking organic carbon is essential for evaluating ecosystem health.
+
+**Mapping soil moisture**
+
+Soil moisture is the amount of water in the [active layer](https://www.sciencedirect.com/topics/engineering/active-layer) of the soil, typically the top 1--2 m. It is extremely important because it is the main source of water for agriculture and natural vegetation, so it plays a crucial role in agriculture, forestry, and urban infrastructure planning, as it determines plant health, erosion risks, and groundwater recharge potential.
+
+![Source: https://connectedcrops.ca/the-ultimate-guide-to-soil-moisture/](images/image57.jpg){width="80%" #fig-source-https-connectedcrops-ca}
+
+-   **Zhu et al. (2023)**: Red-Edge MX Dual camera was used to monitor soil moisture in kiwi tree root zones. Machine learning methods identified the most important vegetation indices for predicting soil moisture, allowing precise irrigation management.
+
+-   **Araya et al. (2020)**: A Parrot Sequoia sensor on a fixed-wing drone estimated surface soil moisture (0--4 cm) using terrain and climate data. Accurate predictions were made by analysing variables like rainfall, evapotranspiration, and topography.
+
+-   **Raihan (2018)**: UAV multispectral images combined with satellite and thermal data provided highly accurate estimates of soil moisture. Key indices like the Soil Moisture Index (SMI) and Temperature Vegetation Dryness Index (TVDI) were used, showing strong correlations at a 1-metre scale.
+
+These techniques not only enhance **crop management** but also support **forest conservation**, **post-mining** **land restoration**, and **urban water management** by preventing soil erosion, optimising irrigation, and identifying flood-prone areas.
+
+**Understanding soil variability for crop management**
+
+Multispectral sensors also assist in analysing soil variability, which is critical for optimising land use in agriculture, forestry, mining, and urban planning.
+
+-   **Goffart et al. (2022)**: Multispectral sensors helped analyse the variability of soil properties (e.g. SOC, nitrogen, phosphorus, pH, and soil texture) and their effects on crop growth. Using advanced machine learning techniques, they mapped soil diversity and optimised crop management strategies.
+
+![](images/image58.png){width="3.614889545056868in" height="3.1496062992125986in"}![](images/image59.png){width="3.5362346894138232in" height="1.968503937007874in"}
+
+Understanding soil variability is beneficial not only for **precision farming** but also for **mining rehabilitation**, sustainable **forest management**, and **infrastructure planning in urban areas**, ensuring optimal land use and resource allocation.
+
+Multispectral sensors on UAVs are revolutionising soil monitoring. By capturing detailed data across multiple light bands, these tools provide insights that help improve farming practices and crop health, assist in forest conservation and sustainable land management, support environmental rehabilitation in mining areas and enhance urban planning by optimising green infrastructure and water management.
+
+With proper calibration and advanced data analysis, multispectral imaging is a powerful resource for modern agriculture, environmental management, and infrastructure planning.
+
+### Short-wave infrared (SWIR) sensors
+
+Short-wave infrared (SWIR, approximately 1,000--2,500 nm) light provides information that is not visible to the human eye. It penetrates haze and smoke better than visible light and is strongly absorbed by water, which makes it sensitive to the moisture content of soils and plants. SWIR imaging is used in remote sensing, mineral exploration and industrial inspection.
+
+In remote sensing, SWIR sensors can detect the moisture content in both soil and plants, which is critical for agriculture, forestry and environmental monitoring. Additionally, they are highly effective in mining, as they can distinguish between different minerals and rock types, aiding in resource exploration and land management. These sensors also support urban planning by assessing vegetation health in green spaces, monitoring land use changes, and detecting environmental hazards.
+
+When mounted on UAVs, SWIR sensors become even more effective in agriculture and environmental monitoring, providing high-accuracy readings of soil moisture content for irrigation and drought monitoring, tracking crop health and growth, and supporting environmental conservation efforts, such as pollution detection or monitoring natural habitats.
+
+![](images/image60.jpg){width="2.2616852580927382in" height="2.3622047244094486in"} ![](images/image61.png){width="2.136036745406824in" height="2.3622047244094486in"} ![](images/image62.jpg){width="2.148601268591426in" height="2.3622047244094486in"}
+
+**Figure 36.** Comparison of three orthophotomaps of Radonice (Poland): a) RGB, b) SWIR and c) normalised difference water index, NDWI = (Green − SWIR) / (Green + SWIR). Source: Łukasiewicz -- Institute of Aviation.
+
+Some areas of application for SWIR imaging in agriculture and environmental monitoring are:
+
+**Disease and pest detection**
+
+Certain plant diseases and infestations alter the plant\'s reflectance in the SWIR range. Most current research focuses on spectrometry applications including SWIR band. For instance, early detection of Apple Fire Blight is possible with the use of SWIR band (Skoneczny et al. 2020). Early detection of these changes allows for timely intervention, reducing the spread of disease and minimising losses in both agriculture and forestry.
+
+![](images/image63.jpg){width="90%"}
+
+**Crop type and maturity classification**
+
+SWIR imagery is useful for identifying different crop types and determining their maturity stage based on their unique spectral signatures. This is important for planning harvests and ensuring crops are collected at the optimal time. For example, Jenal et al. (2021) studied the potential of a new UAV-mounted VNIR/SWIR imaging system to monitor winter wheat crop traits. In forestry, SWIR sensors help classify tree species and assess forest health, while in mining, they can differentiate between vegetation cover and exposed mineral-rich surfaces.
+
+**Vegetation health**
+
+Plants under stress due to factors like nutrient deficiency, water stress, or disease show changes in their SWIR spectral reflectance. Early detection allows faster response strategies, improving overall plant and forest productivity. Jenal et al. (2021) demonstrated that SWIR imaging accurately assesses plant biomass, moisture, and nitrogen concentration, making it useful in precision agriculture and forestry management.
+
+**Soil organic carbon prediction**
+
+SWIR and VNIR sensors are effective for predicting Soil Organic Carbon (SOC) content. Crucil et al. (2019) demonstrated that multispectral cameras, with their narrow bands, can perform as well as hyperspectral sensors in estimating soil carbon levels over large areas. These predictions are critical not only in agriculture but also in mining reclamation projects and environmental restoration efforts.
+
+**Moisture measurement**
+
+SWIR cameras can measure moisture content in soil, plants and geological surfaces by detecting water absorption bands in the SWIR spectrum. This is vital for irrigation planning, drought assessment, and land management. In forestry, moisture mapping helps monitor wildfire risks, while in mining, it aids in assessing soil stability and water infiltration in excavation sites. Honkavaara et al. (2016) used VNIR and SWIR hyperspectral cameras to estimate soil moisture and create 3D surface models for peat production areas.
+
+These studies highlight the vast potential of SWIR cameras mounted on UAVs for agriculture, forestry, mining, urban planning, and environmental monitoring. Their ability to estimate soil moisture, assess crop and vegetation health, and predict soil organic carbon levels makes them valuable tools for precision agriculture, sustainable forestry management, and environmental conservation.
+
+However, despite their benefits, SWIR sensors still face challenges, including:
+
+-   **High cost**, which can limit widespread use, particularly for smaller-scale projects or low-budget operations.
+
+-   **Complex operation and analysis**, requiring specialised knowledge for calibration, image processing, and interpretation.
+
+💡 **Practical Tip**: For those interested in adopting this technology, it may be more practical to first seek specialised service providers who offer SWIR imaging solutions. Examples of commercial SWIR cameras are given in Annex F.
+
+### Thermal infrared (TIR) cameras
+
+Thermal Infrared (TIR) cameras are crucial tools for various agricultural and environmental applications, especially when monitoring soil and plant conditions. These sensors detect radiation emitted by the soil, in the thermal infrared range (typically 8--14 µm), from which surface temperature can be derived if surface emissivity is known. Although the spatial resolution of thermal cameras is lower compared to RGB or near-infrared (NIR) cameras, they are lightweight and can weigh less than 20 g when mounted on UAV platforms, making them an excellent complement to optical systems such as RGB cameras.
+
+In addition to agriculture, TIR cameras are becoming integral in forestry, mining, urban planning, and environmental conservation. By capturing temperature variations, these cameras help provide insights into soil and plant health, as well as broader environmental conditions.
+
+Some key areas of application include:
+
+**Soil classification**
+
+TIR cameras, such as the FLIR E8, are used for soil classification by monitoring soil\'s skin temperature response to moisture changes. These cameras help to indirectly classify soils based on their hydraulic properties (e.g. moisture retention, conductivity). For effective soil classification, the physical properties of the soil must be known beforehand. Thermal analysis can also reveal variations in the soil\'s surface temperature, providing further insights into its physical structure and type. In forestry, TIR imaging can identify variations in soil properties within forested areas, helping to monitor soil conditions in relation to forest health and growth. For mining, this technology can help assess the land around mining sites for signs of disturbance or natural mineral deposit formation. In urban planning, the data can assist in understanding soil conditions in new development areas, guiding proper landscaping and infrastructure placement.
+
+**Soil temperature measurement**
+
+Although thermal cameras directly record thermal radiation, accurate estimation of soil temperature requires calibration using mathematical models. Random Forest models are often employed to interpret the data for soil temperature estimation. Basurto-Lazada et al. (2020) reported an error of 1.77 °C for temperature estimation using this model, capturing images from a 30 m altitude. In environmental monitoring, soil temperature data can indicate thermal pollution, helping monitor changes in ecosystems affected by urban heat islands or nearby industrial activities. Additionally, forestry can use soil temperature readings to assess forest regeneration or susceptibility to wildfires.
+
+**Soil moisture estimation**
+
+TIR cameras are effective for estimating soil moisture. Studies, such as those by Bertalan et al. (2022), demonstrated that machine learning algorithms like Random Forest can optimise post-processing of thermal data. Hsu et al. (2019) used thermal images taken at morning and afternoon times to estimate soil moisture. The thermal imagery showed a negative correlation with soil moisture, proving the effectiveness of TIR cameras in moisture estimation. In mining, this application is crucial for assessing the moisture content of reclaimed soil or around mining pits to prevent erosion. In urban planning, TIR imagery helps monitor moisture retention in green spaces or urban parks, contributing to sustainable city designs.
+
+**Microbial activity detection**
+
+Soil microbial activity, a key indicator of soil quality, reflects the microbiological processes of soil microorganisms, which are essential for plants as they rely on soil microbes to mineralise organic nutrients for growth. By using TIR cameras to monitor temperature fluctuations in the soil, we can detect regions with high microbial activity, which could indicate healthy, nutrient-rich soil. In environmental monitoring, this data can be used to track the impact of environmental pollutants on microbial health, as well as evaluate the effects of climate change on soil ecosystems. Forestry also benefits from microbial activity monitoring to assess soil health in forest management.
+
+![Source: https://wvutoday.wvu.edu/files/d/f5efa7ac-faf3-46d8-83cc-dbd32976b0b6/soil-microbes-feature.jpg](images/image64.jpg){width="80%" #fig-source-https-wvutoday-wvu-edu}
+
+**Passive infrared thermography (IRT)** can detect and visualise thermal hotspots associated with soil microbial activity. This technology allows for the observation of temperature variations in response to biological processes, making it a powerful tool for studying soil health in various contexts. For example, Schwarz et al. (2019) used IRT to monitor soil incubation conditions and correlate surface temperature with microbial respiration. They found a strong relationship between the thermal response and microbial activity, indicating that thermal imaging can reliably track soil respiration and microbial dynamics. This application is crucial not only for agriculture but also for environmental monitoring, where it can be used to assess ecosystem health and soil quality in response to environmental stresses like pollution, drought, or contamination.
+
+In forestry, IRT can help detect areas where soil microbial activity is disturbed due to forest management practices or climate change. It can also be used in mining operations to assess the impact of mining activities on soil health, as changes in microbial activity can indicate soil degradation or contamination. Similarly, in urban planning, passive infrared thermography can be used to evaluate the soil conditions of urban green spaces, helping to guide sustainable development and land use practices by ensuring healthy soil ecosystems in city environments.
+
+Thermal infrared imaging systems offer distinct advantages in environmental applications. Whether assessing soil moisture in agricultural fields, tracking microbial activity, or monitoring temperature for mining and urban development, TIR sensors remain essential tools for precision agriculture, offering significant potential for enhancing crop monitoring, irrigation management, and soil health diagnostics. The integration of TIR cameras with UAVs is helping farmers, researchers, and environmentalists gain more accurate, efficient, and comprehensive insights into soil and plant conditions.
+
+However, their use is subject to several **technical limitations**:
+
+-   **Limited Spatial Resolution**: to achieve better spatial resolution, UAVs need to fly at lower altitudes, which may not always be feasible or safe.
+
+-   **Time Sensitivity**: soil conditions change quickly due to variations in sunlight and surface temperature, making it crucial to capture data quickly, especially for applications like soil moisture estimation.
+
+-   **Algorithm Dependency**: thermal cameras typically measure only temperature, and their effectiveness in other applications (such as moisture estimation) depends on algorithmic data processing. The accuracy of these processes is influenced by the algorithms used for data interpretation.
+
+-   **Environmental Factors**: some applications, like soil classification or moisture estimation, require data capture at specific times of the day or after certain external factors have been considered (e.g. soil temperature fluctuations).
+
+-   **Need for Multiple Data Points**: certain models (such as those for microbial activity or soil moisture) may require multiple time points or observations to accurately assess physical, chemical, or biological processes in the soil.
+
+To find some examples of commercially available TIR sensor models, go to Annex G.
+
+## Self-assessment quiz
+
+✍️ **Quiz questions (one or more correct answers)**
+
+1.  **What does a soil moisture sensor measure?**
+
+```{=html}
+<!-- -->
+```
+A)  The amount of organic matter in the soil.
+
+B)  The amount of water available to plants.
+
+C)  Soil temperature.
+
+D)  The amount of air in the soil.
+
+::: {.callout-tip collapse="true"}
+## Show answer
+
+Correct: B)
+
+:::
+
+2.  **Which sensor is best for assessing terrain roughness and elevation changes?**
+
+```{=html}
+<!-- -->
+```
+A)  Thermal.
+
+B)  LiDAR.
+
+C)  RGB.
+
+D)  Multispectral
+
+::: {.callout-tip collapse="true"}
+## Show answer
+
+Correct: B)
+
+:::
+
+3.  Which of the following products is derived from sunlight reflected by vegetation and recorded by passive optical sensors?
+
+```{=html}
+<!-- -->
+```
+A)  NDVI.
+
+B)  Radar backscatter (SAR).
+
+C)  LiDAR point cloud.
+
+D)  Soil organic carbon measured in the laboratory.
+
+::: {.callout-tip collapse="true"}
+## Show answer
+
+Correct: A)
+
+:::
+
+4.  **What does the Soil Organic Carbon (SOC) indicator represent?**
+
+```{=html}
+<!-- -->
+```
+A)  The amount of living roots in the soil.
+
+B)  The pH value of soil.
+
+C)  The level of compaction in soil.
+
+D)  The carbon stored in soil organic matter.
+
+::: {.callout-tip collapse="true"}
+## Show answer
+
+Correct: D)
+
+:::
+
+5.  **What role does solar radiation play in agriculture?**
+
+```{=html}
+<!-- -->
+```
+A)  It helps detect underground water sources.
+
+B)  It is essential for photosynthesis and soil temperature regulation.
+
+C)  It measures air pollution levels.
+
+D)  It is mainly used to assess soil compaction.
+
+::: {.callout-tip collapse="true"}
+## Show answer
+
+Correct: B)
+
+:::
+
+6.  **Which type of sensor is used to measure surface temperature?**
+
+```{=html}
+<!-- -->
+```
+A)  RGB.
+
+B)  Multispectral.
+
+C)  Thermal.
+
+D)  LiDAR.
+
+::: {.callout-tip collapse="true"}
+## Show answer
+
+Correct: C)
+
+:::
+
+7.  **What does a digital terrain model (DTM) represent?**
+
+```{=html}
+<!-- -->
+```
+A)  The bare ground surface excluding vegetation and buildings.
+
+B)  A temperature distribution map.
+
+C)  An index of vegetation health.
+
+D)  A measurement of soil pH levels.
+
+::: {.callout-tip collapse="true"}
+## Show answer
+
+Correct: A)
+
+:::
+
+## Level 1 summary {.unnumbered}
+
+Level 1 has introduced the principles of sensing for soil health monitoring: the difference between proxy data and ground truth; the classification of sensors by position (ground-based, proximal and remote), output (imaging and non-imaging) and energy source (active and passive); the platforms that carry them; the resolutions that determine what each sensor can detect; and the biophysical variables and ready-to-use products that can be extracted. It has also highlighted the importance of georeferencing and calibration for obtaining accurate, usable data.
+
+In Level 2 you will learn how to acquire, process and interpret sensor data, including time series, through practical exercises. Level 3 will then address data integration and modelling.

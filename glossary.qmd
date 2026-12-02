@@ -1,0 +1,163 @@
+# Glossary {.unnumbered}
+
+# A {.unnumbered}
+
+**Altitude**. The height above sea level or the Earth\'s surface, affecting the orbit and coverage area of satellites and sensors.
+
+**Angle of view (field of view)**. The angular extent of the scene captured by a camera or sensor; together with the altitude, it determines the area covered by each image.
+
+**App**. Short for \"application,\" a software program designed to perform a specific function or set of functions on a computer or mobile device.
+
+# B {.unnumbered}
+
+**Bandwidth**. It is associated with the spectral bands or channels used by sensors to capture electromagnetic radiation. Remote sensing instruments, such as satellite sensors or airborne sensors, are equipped with detectors that measure electromagnetic radiation across different wavelengths or spectral bands. Each band has a specific bandwidth, which determines the range of wavelengths it can capture. For example, a sensor may have bands for visible light, near-infrared, and thermal infrared, each with its own bandwidth.
+
+**Baseline**. In photogrammetry, the distance between the camera positions (exposure stations) of two consecutive overlapping images.
+
+**Bits**. Binary digits representing the smallest unit of data in a computer, commonly used to quantify the resolution of digital images.
+
+# C {.unnumbered}
+
+**Calibration**. The adjustment of sensors or data to ensure measurements are accurate, for example, resetting a scale before carrying out a weighing process.
+
+**Calibrated Data**: Data that has undergone a process to adjust or standardise its values, ensuring consistency and accuracy in measurements.
+
+**Colour Depth**: The number of bits used to represent the colour of each pixel in a digital image, determining the range of colours or shades of grey that can be displayed.
+
+**Coordinate Reference System (CRS)**. A system that defines how coordinates relate to locations on the Earth (e.g. WGS84 geographic coordinates, EPSG:4326, or UTM projections).
+
+# D {.unnumbered}
+
+**Digital Elevation Model (DEM)**. Generic term for a gridded model of elevation; often used as a synonym of DTM.
+
+**Digital Surface Model (DSM)**. Elevation model of the top surface, including vegetation and buildings.
+
+**Digital Terrain Model (DTM)**. Elevation model of the bare-earth surface, without vegetation or buildings.
+
+# E {.unnumbered}
+
+**Electromagnetic Radiation.** Energy emitted and absorbed by charged particles, propagating through space in the form of waves, including visible light, infrared radiation, and microwaves.
+
+**Emissivity.** The ability of a surface to emit thermal radiation relative to that of a perfect black body at the same temperature.
+
+# F {.unnumbered}
+
+**False-colour image.** A visual composite that uses infrared or other non-visible bands to reveal features not seen in natural colour.
+
+**Forward Overlap.** The percentage of overlap between successive images along the flight direction.
+
+# G {.unnumbered}
+
+**GIS (Geographic Information System).** A system designed to collect, store, analyse, manage, and present spatial or geographic data.
+
+**Geocentric orbit.** Any orbit centred on the Earth.
+
+**Geology.** Geological applications of remote sensing cover a wide range of activities such as: mapping bedrock, lithology, and structures, as well as exploring and exploiting sand, gravel, minerals, and hydrocarbons.
+
+**Geomatics.** The science and technology of gathering, analysing, interpreting, distributing, and using geographic information.
+
+**Georeferencing.** The process of associating geographic coordinates with spatial data, enabling the data to be positioned accurately in space.
+
+**Grey levels.** The different levels of brightness or intensity in an image, typically represented as varying shades of grey in black-and-white imagery.
+
+**Ground Sample Distance (GSD)**. The ground distance covered by one pixel of an image.
+
+# I {.unnumbered}
+
+**ICT (Information and Communication Technologies).** Technologies that facilitate the transmission, processing, and storage of information.
+
+**Interpolation.** A method used to estimate missing data points by using the values of nearby known points. Can be thought of as guessing a value between two measurements based on their surroundings.
+
+# K {.unnumbered}
+
+**Kriging**. A geostatistical method to estimate unknown spatial data based on nearby observations. Often used to fill data gaps.
+
+# L {.unnumbered}
+
+**LiDAR (Light Detection and Ranging)**. Active remote sensing technique that measures distances with laser pulses to produce 3D point clouds.
+
+**LANDSAT.** A series of Earth-observing satellites operated by NASA and the US Geological Survey, providing multispectral imagery for various applications, including land cover mapping and environmental monitoring.
+
+**Leaf-area-index (LAI).** A measure of the amount of leaf area per unit ground area.
+
+**Lateral (side) overlap**. The percentage of overlap between adjacent flight lines, perpendicular to the flight direction.
+
+# M {.unnumbered}
+
+**Meteorological Satellites.** Satellites equipped with instruments for observing weather patterns and atmospheric conditions, providing data for weather forecasting and climate monitoring.
+
+**Microwaves.** Electromagnetic waves with wavelengths ranging from one metre to one millimetre, suitable for remote sensing applications such as weather forecasting and soil moisture detection.
+
+**Min-Max Scaling.** A data normalisation technique that resizes values into a standard range (usually 0 to 1) for comparison.
+
+**Multispectral.** Referring to sensors or satellites that capture electromagnetic radiation across multiple spectral bands, allowing for the analysis of surface properties and environmental conditions.
+
+**Multi-Temporal Analysis.** An analysis technique that involves comparing and analysing images acquired at different times to detect changes and trends in the Earth\'s surface over time, useful for monitoring urban development, land use changes, and natural disasters.
+
+# N {.unnumbered}
+
+**Near Infrared (NIR).** Electromagnetic radiation with wavelengths longer than visible light but shorter than mid-infrared radiation, often used in remote sensing for vegetation analysis.
+
+**NDVI (Normalised Difference Vegetation Index).** A numerical index used to assess vegetation health and density based on the difference in reflectance between near-infrared and visible light bands.
+
+# O {.unnumbered}
+
+**Orbit.** An orbit is the trajectory traversed by an object in space due to the gravitational action exerted by another object. In other words, it is the curve described by a body moving around another due to gravitational action.
+
+**Orthomosaic**. An aerial photograph or satellite image that has been geometrically corrected so that the scale is uniform and can be used for measurements.
+
+**Orthophoto**. A geometrically corrected aerial photograph that has been adjusted to remove distortions caused by camera tilt and terrain relief.
+
+**Overlap (in UAV flights).** The intentional repetition of imagery in drone missions to ensure no part of the landscape is missed and to enable 3D reconstruction.
+
+# P {.unnumbered}
+
+**Passive sensor**. A sensor that records natural radiation (reflected sunlight or emitted heat), as opposed to active sensors, which emit their own signal (e.g. radar, LiDAR).
+
+**Period of sidereal rotation.** The period of rotation of a celestial object located in a fixed reference system relative to the stars, around an axis passing through its centre of mass. The time it takes for a star to pass twice consecutively through the meridian of the location (or other specific position), is called the sidereal day, and coincides with the period of rotation of the Earth (23h 56m 04s); the time it takes for the Sun to pass twice consecutively through the meridian of the location (or other specific position), is called solar day, and has a duration of 24 hours, almost 4 minutes longer than the sidereal day.
+
+**Photogrammetry.** The science of making measurements from photographs, especially for recovering the exact positions of surface points.
+
+**Pixel.** The smallest element of an image that can be individually processed in a digital display.
+
+# R {.unnumbered}
+
+**Radiometric Resolution.** The ability of a sensor to detect and differentiate variations in electromagnetic radiation intensity.
+
+**Raster Data.** A type of map made up of a grid of cells (pixels), in which each cell contains a value such as elevation or temperature. Similar to a digital photograph but with geospatial information.
+
+**Remote Sensing.** The process of collecting data about an object or area from a distance, typically via satellites or aircraft, using sensors to gather information about the object\'s properties without direct physical contact.
+
+**Revisit Time.** The elapsed time between successive observations of the same area or point on the Earth\'s surface by a satellite or sensor.
+
+# S {.unnumbered}
+
+**SAR (Synthetic Aperture Radar)**. Active microwave imaging radar that acquires images day and night and through clouds.
+
+**Satellite Images.** Images recorded by satellites orbiting the Earth, typically used for remote sensing applications to observe and analyse various features and phenomena on the Earth\'s surface.
+
+**Shutter Speed.** The length of time that the camera\'s shutter is open to expose the camera sensor to light.
+
+**Spectral Bands.** Ranges of wavelengths within the electromagnetic spectrum captured by a sensor, used to analyse the spectral reflectance of surfaces and distinguish between different materials or features. They are characterised by a bandwidth.
+
+**Spectral Resolution.** The ability of a sensor to distinguish between different wavelengths or colours in the electromagnetic spectrum.
+
+**Soil Moisture.** The amount of water present in the soil, usually expressed as a percentage of the soil volume.
+
+# T {.unnumbered}
+
+**Temporal Resolution.** The frequency at which data is collected over time.
+
+**Thermal Infrared.** Electromagnetic radiation emitted by objects due to their temperature, commonly used for detecting heat variations and thermal flux.
+
+# U {.unnumbered}
+
+**UAV (Unmanned Aerial Vehicle)**. An aircraft without a pilot on board, commonly called a drone.
+
+# V {.unnumbered}
+
+**Vector Data.** Geospatial data represented as points, lines, or polygons, such as field boundaries or river paths. These are often used in combination with raster maps.
+
+# W {.unnumbered}
+
+**Web-GIS.** A type of GIS that uses web technologies to provide access to geospatial data and tools over the internet.
