@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>1&nbsp; Principles of sensing – Soil Sensing Handbook (SSH)</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./ch02-sources-of-data-platforms-an.html" rel="next">
+<link href="./level1.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-1eeddd6943a27f2b5ce09a73e3daf8dc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./level1.html">Fundamentals of sensing for soil health</a></li><li class="breadcrumb-item"><a href="./ch01-principles-of-sensing.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Principles of sensing</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Soil Sensing Handbook (SSH)</a> 
+        <div class="sidebar-tools-main">
+    <a href="https://github.com/Agrisat/nbsoil-ssh-book" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Download" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Download"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="./Soil-Sensing-Handbook--SSH-.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Download ePub
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="./Soil-Sensing-Handbook--SSH-.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Download PDF
+            </a>
+          </li>
+      </ul>
+    </div>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Introduction to the course</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./about-handbook.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">About this handbook</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./level1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Fundamentals of sensing for soil health</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch01-principles-of-sensing.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Principles of sensing</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch02-sources-of-data-platforms-an.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Sources of data: platforms and devices</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch03-sensor-characteristics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Sensor characteristics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch04-extractable-information-biop.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Extractable information: biophysical variables and products</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./level2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Acquiring, processing and interpreting sensor data</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch05-data-acquisition.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Data acquisition</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch06-data-processing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Data processing</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch07-data-interpretation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Data interpretation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch08-case-studies-for-soil-data-i.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Case studies for soil data interpretation</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./level3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Integrating, analysing and modelling soil data</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch09-data-integration.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Data integration</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch10-spatial-and-temporal-analysi.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Spatial and temporal analysis</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch11-modelling-and-digital-tools.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Modelling and digital tools</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch12-case-study-monitoring-land-d.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Case study: monitoring land degradation in a deforested area (Sentinel-2, QGIS and Google Earth Pro)</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Glossary</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-a-commercially-available-s.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Commercially available sensors for measuring the main soil properties</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-b-lidar-sensors-currently.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">LiDAR sensors currently available on the market</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-c-main-satellite-based-rea.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Main satellite-based ready-to-use products</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-d-leading-drone-mounted-mu.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">Leading drone-mounted multispectral sensors for soil monitoring</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-e-drones-available-on-the.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">E</span>&nbsp; <span class="chapter-title">Drones available on the market (RGB cameras)</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-f-commercial-examples-of-s.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">Commercial examples of SWIR cameras for UAVs</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-g-commercial-examples-of-t.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">G</span>&nbsp; <span class="chapter-title">Commercial examples of thermal infrared (TIR) sensors</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#what-is-sensing" id="toc-what-is-sensing" class="nav-link active" data-scroll-target="#what-is-sensing"><span class="header-section-number">1.1</span> What is sensing?</a></li>
+  <li><a href="#choosing-a-sensor-for-the-purpose" id="toc-choosing-a-sensor-for-the-purpose" class="nav-link" data-scroll-target="#choosing-a-sensor-for-the-purpose"><span class="header-section-number">1.2</span> Choosing a sensor for the purpose</a></li>
+  <li><a href="#classification-of-sensors" id="toc-classification-of-sensors" class="nav-link" data-scroll-target="#classification-of-sensors"><span class="header-section-number">1.3</span> Classification of sensors</a></li>
+  <li><a href="#electromagnetic-radiation-passive-and-active-sensors" id="toc-electromagnetic-radiation-passive-and-active-sensors" class="nav-link" data-scroll-target="#electromagnetic-radiation-passive-and-active-sensors"><span class="header-section-number">1.4</span> Electromagnetic radiation: passive and active sensors</a></li>
+  <li><a href="#position-resolution-and-the-role-of-gis" id="toc-position-resolution-and-the-role-of-gis" class="nav-link" data-scroll-target="#position-resolution-and-the-role-of-gis"><span class="header-section-number">1.5</span> Position, resolution and the role of GIS</a></li>
+  <li><a href="#self-assessment-quiz" id="toc-self-assessment-quiz" class="nav-link" data-scroll-target="#self-assessment-quiz"><span class="header-section-number">1.6</span> Self-assessment quiz</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/Agrisat/nbsoil-ssh-book/edit/main/ch01-principles-of-sensing.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/Agrisat/nbsoil-ssh-book/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./level1.html">Fundamentals of sensing for soil health</a></li><li class="breadcrumb-item"><a href="./ch01-principles-of-sensing.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Principles of sensing</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Principles of sensing</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Learning outcomes
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>By the end of this chapter, you will be able to:</p>
+<ul>
+<li>understand the concept of sensing, including the difference between proxy data and ground truth;</li>
+<li>recognise the role of soil monitoring in assessing environmental and land-use changes over time;</li>
+<li>understand how Geographic Information Systems (GIS) support soil health monitoring and decision-making;</li>
+<li>identify the main types of sensors used for soil monitoring and their role in the transition from subjective to evidence-based management.</li>
+</ul>
+</div>
+</div>
+<section id="what-is-sensing" class="level2" data-number="1.1">
+<h2 data-number="1.1" class="anchored" data-anchor-id="what-is-sensing"><span class="header-section-number">1.1</span> What is sensing?</h2>
+<p>Sensing, in its broadest sense, refers to the technologies and methods used to measure and observe physical, chemical and biological parameters of the environment. In soil monitoring, the observed 'environment' is not only the soil itself but also every object on the Earth's surface that occupies an observable portion of space and has measurable features associated with it, such as crops, natural vegetation, water bodies or green and blue infrastructure.</p>
+<p>Sensors can measure object features directly (for example, the weight of a soil sample or rainfall intensity) or indirectly, through a related property such as the electromagnetic radiation (EM) reflected or emitted by a surface. In both cases they provide quantitative data that support decision-making and help to shift from subjective to evidence-based management. Indirect measurements based on EM radiation are widely used because they are non-invasive and can cover large areas.</p>
+<p>Data obtained by indirect sensing are approximations (proxies) of the real attributes of the soil. Although not always perfectly accurate, they provide valuable information that approximates the truth on the ground (ground truth), which is obtained by direct measurement or laboratory analysis and is needed to calibrate and validate the proxy. Soil moisture is a good example. The direct (gravimetric) method consists of taking a soil sample at a given depth, weighing it, drying it in an oven at 105 °C and weighing it again; the gravimetric water content can then be converted into volumetric water content using the soil bulk density. Soil moisture probes, by contrast, do not measure the water content itself but a property related to it, such as the dielectric permittivity of the soil. Other soil properties, such as pH or electrical conductivity, can be monitored in the same way with sensors installed in the soil. Soil health is not always observed through the soil alone: in many situations the crop growing on a soil is used as an indicator of its fertility, and in urban areas the surface covered by green and blue infrastructure is a useful proxy. Our own senses work in a similar way: our hands perceive the temperature of an object indirectly, whereas a thermometer measures it; our eyes build an image by interpreting the sunlight reflected in the visible part of the spectrum, and photographic cameras reproduce this process.</p>
+</section>
+<section id="choosing-a-sensor-for-the-purpose" class="level2" data-number="1.2">
+<h2 data-number="1.2" class="anchored" data-anchor-id="choosing-a-sensor-for-the-purpose"><span class="header-section-number">1.2</span> Choosing a sensor for the purpose</h2>
+<p>The sensor must be chosen according to the intended application. For example, to monitor soil water status, a soil moisture probe or a tensiometer (which measures soil water tension rather than water content) can be installed at a representative point. If a morphometric description of the surface or a true-colour orthophoto is needed, an RGB camera is sufficient. To discriminate between different types of surfaces, multispectral or hyperspectral sensors are required to detect spectral differences. To identify thermal anomalies or to estimate energy and evapotranspiration balances, thermal (thermographic) sensors are needed.</p>
+<p>The information that can be extracted depends on the type of sensor used, so understanding the basic concepts of each sensing technique is essential.</p>
+</section>
+<section id="classification-of-sensors" class="level2" data-number="1.3">
+<h2 data-number="1.3" class="anchored" data-anchor-id="classification-of-sensors"><span class="header-section-number">1.3</span> Classification of sensors</h2>
+<p>Sensors are commonly classified as imaging or non-imaging. Imaging sensors record features in a two- or three-dimensional context (think of a photograph or a 3D model), so they capture data that are spatially distributed over the land. They record data in pixels, each representing a surface area. Non-imaging sensors measure object features at points, either individually or as a cloud of points; the data available are therefore limited by the number and location of the sensors and by their cost. Sensors can also be classified according to where they observe the target from (ground-based, proximal and remote sensors) and according to the origin of the energy they record (passive and active sensors, Section 1.4), as summarised in the figure below.</p>
+<div id="fig-classification-of-sensors-used" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-classification-of-sensors-used-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/image182.png" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-classification-of-sensors-used-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1.1: Classification of sensors used for soil health monitoring by position, type of output and energy source.
+</figcaption>
+</figure>
+</div>
+<ul>
+<li><p><strong>Ground-based (in-situ) sensors</strong> are in contact with the observed object. They are usually stationary and installed in the field to monitor parameters such as soil moisture, pH, soil temperature, nutrient content, electrical conductivity or climatic variables continuously, either as stand-alone sensors or combined in soil probes and weather stations. They support decisions such as the right sowing or planting time in cold areas, or irrigation and fertilisation scheduling.</p></li>
+<li><p><strong>Proximal sensors</strong> take measurements close to the observed object. They can be stationary (for example, phenotyping cameras installed in a field) or portable, such as handheld devices, in which case data acquisition is manual.</p></li>
+<li><p><strong>Remote sensors</strong> collect data at a distance from the observed object. They are typically mounted on aerial or space platforms such as drones, aircraft or satellites.</p></li>
+</ul>
+<div id="fig-examples-of-different-types-of" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-examples-of-different-types-of-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/image1.jpg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-examples-of-different-types-of-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1.2: Examples of different types of sensors: (1) soil moisture probe, (2) handheld device, (3) phenotyping camera, (4) weather station, (5) drone and (6) satellite.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="electromagnetic-radiation-passive-and-active-sensors" class="level2" data-number="1.4">
+<h2 data-number="1.4" class="anchored" data-anchor-id="electromagnetic-radiation-passive-and-active-sensors"><span class="header-section-number">1.4</span> Electromagnetic radiation: passive and active sensors</h2>
+<p>Sensors can be used to analyse the <strong>geometric</strong> (size, shape), <strong>radiometric</strong> and <strong>chemical/physical</strong> (e.g.&nbsp;weight, moisture content) properties of an object. Radiometric properties refer to electromagnetic radiation (EM), the energy emitted or reflected by objects, which is referred to as <strong>light</strong> from now on.</p>
+<p>Most of the sensors mounted on aerial and space platforms are optical. They monitor the Earth by recording the electromagnetic energy reflected or emitted by surface objects in specific wavelength ranges, or bands: the visible range (approximately 400–700 nm), perceived by the human eye and recorded by RGB cameras; the near infrared (NIR, approximately 700–1,300 nm), used to monitor the growth and nutritional status of vegetation; the short-wave infrared (SWIR, approximately 1,300–2,500 nm), sensitive to the water content of soil and vegetation; and the thermal infrared (TIR, approximately 8–14 µm), used to estimate surface temperature and, indirectly, soil moisture. Radar sensors work in the microwave region, with wavelengths of a few centimetres.</p>
+<div id="fig-electromagnetic-spectrum-em-so" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-electromagnetic-spectrum-em-so-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/image7.png" class="img-fluid figure-img" style="width:80.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-electromagnetic-spectrum-em-so-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1.3: Electromagnetic spectrum (EM). Source: Kerr et al.&nbsp;(2011).
+</figcaption>
+</figure>
+</div>
+<p>Sensors are also classified as <strong>active</strong> or <strong>passive</strong> depending on the origin of the energy they record. <strong>Active</strong> sensors emit their own signal (for example, a laser pulse or a microwave beam) through a transmitter or antenna close to the sensor and record the portion returned by the target; the controlled, coherent nature of the signal makes it possible to retrieve geometric features such as distance or orientation. LiDAR and radar (including synthetic aperture radar, SAR) are typical active sensors. <strong>Passive</strong> sensors record natural energy: either sunlight reflected by the Earth's surface (optical sensors) or the thermal radiation emitted by the surface itself (thermal sensors).</p>
+<div id="fig-remote-passive-and-active-inst" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-remote-passive-and-active-inst-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/image3.png" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-remote-passive-and-active-inst-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1.4: Remote passive and active instruments. Source: https://www.earthdata.nasa.gov/learn/earth-observation-data-basics/remote-sensing.
+</figcaption>
+</figure>
+</div>
+<p>Optical sensors are installed in cameras (on drones and aircraft) or in multispectral instruments with several spectral bands (on satellites), and record energy passively, using sunlight. Active sensors such as radar and LiDAR emit their own signal and therefore also work at night; radar, in addition, penetrates clouds. LiDAR does not produce photographs: it produces dense 3D point clouds from which accurate elevation models are derived, which are very useful for analysing relief, erosion, drainage and vegetation structure. Radar backscatter is sensitive to surface moisture and roughness, which makes it useful for monitoring soil moisture and detecting changes in the soil surface. This information is valuable for soil advisors evaluating NBS in different environments.</p>
+</section>
+<section id="position-resolution-and-the-role-of-gis" class="level2" data-number="1.5">
+<h2 data-number="1.5" class="anchored" data-anchor-id="position-resolution-and-the-role-of-gis"><span class="header-section-number">1.5</span> Position, resolution and the role of GIS</h2>
+<p>Whatever type of sensor is used, information about the sensing position (usually the location of the sensor) is required to manage and analyse the data properly: the time and position of the recorded features are essential for analysing environmental and socio-economic phenomena. This integration is usually carried out in GIS-based digital tools, which are a valuable means of monitoring soil health, especially with remote sensing and photogrammetric sensors. Photogrammetric sensors are cameras or other imaging systems that record overlapping images from platforms such as satellites, aircraft or drones, from which accurate maps and 3D models can be derived. GIS tools make it possible to handle and analyse data from several sources (spaceborne and airborne sensors, ground sensors or existing digital cartography), even when they have different resolutions.</p>
+<div id="fig-photogrammetry-source-https-ww" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-photogrammetry-source-https-ww-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/image2.jpg" class="img-fluid figure-img" style="width:85.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-photogrammetry-source-https-ww-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1.5: Photogrammetry. Source: https://www.yellowscan.com/knowledge/lidar-vs-photogrammetry-key-differences-and-applications/
+</figcaption>
+</figure>
+</div>
+<p>The resolution of a sensor refers to its ability to capture details in the data it records. This ability can be evaluated in different dimensions: spatial, spectral, radiometric, and temporal. Resolution is crucial in choosing the right sensor because it determines the quality and applicability of the data obtained for a specific purpose. What all these information layers have in common is that they must be georeferenced and kept geometrically and radiometrically consistent through geometric and radiometric calibration (see Chapter 3).</p>
+</section>
+<section id="self-assessment-quiz" class="level2" data-number="1.6">
+<h2 data-number="1.6" class="anchored" data-anchor-id="self-assessment-quiz"><span class="header-section-number">1.6</span> Self-assessment quiz</h2>
+<p>✍️ Quiz questions (one or more correct answers)</p>
+<ol type="1">
+<li><strong>Choose the correct answer:</strong></li>
+</ol>
+<!-- -->
+<ol type="A">
+<li><p>The evaluation of soil health involves the observation and diagnosis of soil conditions in both time and space.</p></li>
+<li><p>The evaluation of soil health involves the observation of soil conditions in time and space.</p></li>
+<li><p>The evaluation of soil health involves the observation of the dynamics of change in the time of these conditions.</p></li>
+<li><p>None of them are correct.</p></li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Show answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Correct: A)</p>
+</div>
+</div>
+</div>
+<ol start="2" type="1">
+<li><strong>Choose the correct answer:</strong></li>
+</ol>
+<!-- -->
+<ol type="A">
+<li><p>Geographic Information Systems (GIS) play a fundamental role in mapping and configuring the cognitive landscape for decision-making.</p></li>
+<li><p>GIS does not play a fundamental role in mapping and configuring the cognitive landscape for decision-making.</p></li>
+<li><p>GIS plays a fundamental role in mapping and configuring the cognitive landscape for decision-making in politics.</p></li>
+<li><p>None of them are correct.</p></li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Show answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Correct: A)</p>
+</div>
+</div>
+</div>
+<ol start="3" type="1">
+<li><strong>Choose the correct answer:</strong></li>
+</ol>
+<!-- -->
+<ol type="A">
+<li><p>Data obtained using sensing techniques cannot be georeferenced, so they are not useful for mapping the landscape.</p></li>
+<li><p>Data obtained using sensing techniques provide direct data on the real attributes of the observed objects.</p></li>
+<li><p>Data obtained using sensing techniques provides approximations to the real attributes of the observed objects.</p></li>
+<li><p>None of them are correct.</p></li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Show answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Correct: C)</p>
+</div>
+</div>
+</div>
+<ol start="4" type="1">
+<li><strong>Choose the correct answer:</strong></li>
+</ol>
+<!-- -->
+<ol type="A">
+<li><p>Depending on the distance of the sensor from the observed object, sensing techniques are classified as proximal sensing and remote sensing.</p></li>
+<li><p>Depending on the distance of the sensor from the observed object, sensing techniques are classified as ground-based, proximal and remote sensing.</p></li>
+<li><p>Sensing techniques only refer to remote sensing.</p></li>
+<li><p>None of them are correct.</p></li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Show answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Correct: B)</p>
+</div>
+</div>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/Agrisat\.github\.io\/nbsoil-ssh-book\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./level1.html" class="pagination-link" aria-label="Fundamentals of sensing for soil health">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Fundamentals of sensing for soil health</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./ch02-sources-of-data-platforms-an.html" class="pagination-link" aria-label="Sources of data: platforms and devices">
+        <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Sources of data: platforms and devices</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Pareja-Serrano, Elena; Spiralski, Marcin; Kubiak, Katarzyna; De Petris, Samuele; Corrado Borgogno, Enrico; Wawer, Rafal; Olivas del Rey, Almudena; Latorre Pastor, Guayente; Coblinski, Joao / NBSOIL consortium · Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/Agrisat/nbsoil-ssh-book/edit/main/ch01-principles-of-sensing.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/Agrisat/nbsoil-ssh-book/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p>Funded by the European Union (Horizon Europe)</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

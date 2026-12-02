@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>3&nbsp; Sensor characteristics – Soil Sensing Handbook (SSH)</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./ch04-extractable-information-biop.html" rel="next">
+<link href="./ch02-sources-of-data-platforms-an.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-1eeddd6943a27f2b5ce09a73e3daf8dc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./level1.html">Fundamentals of sensing for soil health</a></li><li class="breadcrumb-item"><a href="./ch03-sensor-characteristics.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Sensor characteristics</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Soil Sensing Handbook (SSH)</a> 
+        <div class="sidebar-tools-main">
+    <a href="https://github.com/Agrisat/nbsoil-ssh-book" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Download" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Download"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="./Soil-Sensing-Handbook--SSH-.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Download ePub
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="./Soil-Sensing-Handbook--SSH-.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Download PDF
+            </a>
+          </li>
+      </ul>
+    </div>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Introduction to the course</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./about-handbook.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">About this handbook</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./level1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Fundamentals of sensing for soil health</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch01-principles-of-sensing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Principles of sensing</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch02-sources-of-data-platforms-an.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Sources of data: platforms and devices</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch03-sensor-characteristics.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Sensor characteristics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch04-extractable-information-biop.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Extractable information: biophysical variables and products</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./level2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Acquiring, processing and interpreting sensor data</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch05-data-acquisition.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Data acquisition</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch06-data-processing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Data processing</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch07-data-interpretation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Data interpretation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch08-case-studies-for-soil-data-i.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Case studies for soil data interpretation</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./level3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Integrating, analysing and modelling soil data</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch09-data-integration.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Data integration</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch10-spatial-and-temporal-analysi.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Spatial and temporal analysis</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch11-modelling-and-digital-tools.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Modelling and digital tools</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch12-case-study-monitoring-land-d.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Case study: monitoring land degradation in a deforested area (Sentinel-2, QGIS and Google Earth Pro)</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Glossary</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-a-commercially-available-s.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Commercially available sensors for measuring the main soil properties</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-b-lidar-sensors-currently.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">LiDAR sensors currently available on the market</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-c-main-satellite-based-rea.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Main satellite-based ready-to-use products</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-d-leading-drone-mounted-mu.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">Leading drone-mounted multispectral sensors for soil monitoring</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-e-drones-available-on-the.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">E</span>&nbsp; <span class="chapter-title">Drones available on the market (RGB cameras)</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-f-commercial-examples-of-s.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">Commercial examples of SWIR cameras for UAVs</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-g-commercial-examples-of-t.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">G</span>&nbsp; <span class="chapter-title">Commercial examples of thermal infrared (TIR) sensors</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#georeferencing-of-sensor-data" id="toc-georeferencing-of-sensor-data" class="nav-link active" data-scroll-target="#georeferencing-of-sensor-data"><span class="header-section-number">3.1</span> Georeferencing of sensor data</a></li>
+  <li><a href="#non-imaging-sensors" id="toc-non-imaging-sensors" class="nav-link" data-scroll-target="#non-imaging-sensors"><span class="header-section-number">3.2</span> Non-imaging sensors</a>
+  <ul class="collapse">
+  <li><a href="#light-detection-and-ranging-lidar" id="toc-light-detection-and-ranging-lidar" class="nav-link" data-scroll-target="#light-detection-and-ranging-lidar"><span class="header-section-number">3.2.1</span> Light Detection and Ranging (LiDAR)</a></li>
+  </ul></li>
+  <li><a href="#imaging-sensors" id="toc-imaging-sensors" class="nav-link" data-scroll-target="#imaging-sensors"><span class="header-section-number">3.3</span> Imaging sensors</a></li>
+  <li><a href="#resolution-of-imaging-sensors" id="toc-resolution-of-imaging-sensors" class="nav-link" data-scroll-target="#resolution-of-imaging-sensors"><span class="header-section-number">3.4</span> Resolution of imaging sensors</a></li>
+  <li><a href="#resolution-concepts-applied-to-non-imaging-sensors" id="toc-resolution-concepts-applied-to-non-imaging-sensors" class="nav-link" data-scroll-target="#resolution-concepts-applied-to-non-imaging-sensors"><span class="header-section-number">3.5</span> Resolution concepts applied to non-imaging sensors</a></li>
+  <li><a href="#self-assessment-quiz" id="toc-self-assessment-quiz" class="nav-link" data-scroll-target="#self-assessment-quiz"><span class="header-section-number">3.6</span> Self-assessment quiz</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/Agrisat/nbsoil-ssh-book/edit/main/ch03-sensor-characteristics.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/Agrisat/nbsoil-ssh-book/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./level1.html">Fundamentals of sensing for soil health</a></li><li class="breadcrumb-item"><a href="./ch03-sensor-characteristics.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Sensor characteristics</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Sensor characteristics</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Learning outcomes
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>By the end of this chapter, you will be able to:</p>
+<ul>
+<li>understand why georeferencing is essential for sensor data;</li>
+<li>understand the different types of resolution (spatial, temporal, spectral and radiometric) and their importance in selecting monitoring equipment;</li>
+<li>compare imaging and non-imaging sensors, including their advantages and limitations;</li>
+<li>select the most appropriate sensor for a specific soil monitoring objective.</li>
+</ul>
+</div>
+</div>
+<section id="georeferencing-of-sensor-data" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="georeferencing-of-sensor-data"><span class="header-section-number">3.1</span> Georeferencing of sensor data</h2>
+<p>To effectively manage and analyse data collected by any type of sensor, knowing the sensing position—often tied to the sensor's location—is essential. This information provides a critical spatial context for the data. In fact, the time and location of recorded features serve as fundamental components in understanding and interpreting environmental and socio-economic phenomena. Georeferenced data is especially crucial for spatial analysis, as it allows patterns, relationships, and trends to be identified across geographic scales, providing a richer understanding of the phenomena under investigation. Without this context, analyses may lack the depth needed for accurate insights. Moreover, having measurements georeferenced ensures that the data can be integrated into spatial models, mapped for visualisation, and compared across different locations and times, making it indispensable for precise and actionable decision-making.</p>
+<p><img src="images/image9.png" class="img-fluid" style="width:25.0%"></p>
+<p>Recording the position of sensor data depends on the type of data being collected. For example, for meteorological station data, the location is typically fixed and determined using precise latitude and longitude coordinates, often measured with GNSS (Global Navigation Satellite Systems) devices. This ensures that the station’s measurements can be tied to a specific, unchanging location on the Earth's surface. The distinction between non-imaging and imaging sensors is particularly important in this context. For imaging data, such as aerial or spaceborne images, georeferencing is achieved through the use of onboard positioning systems like GPS and inertial measurement units (IMUs), which record the sensor's position and orientation at the time of capture. Additionally, ground control points (GCPs) with known coordinates are often used during post-processing to further enhance positional accuracy. These techniques ensure that all types of geodata are accurately tied to their spatial locations, making them suitable for integration into larger analyses and spatial modelling efforts. Non-imaging sensors, like those in weather stations, capture point-based data tied to a single location, while imaging sensors, such as those on satellites or drones, capture spatially continuous data over larger areas. Understanding this difference is critical for ensuring that the data is processed and analysed in ways that align with its spatial nature and intended application.</p>
+<p>Adding spatial information to non-imaging sensors involves directly linking the recorded data to the sensor’s fixed location, ensuring that each measurement is associated with a precise geographic coordinate. In contrast, for imaging sensors, spatial information is incorporated through more complex processes, including the use of georeferencing/orthorectification, where distortions caused by terrain or sensor angle are corrected, and the image is tied to a geographic coordinate system. The distinction between non-imaging and imaging sensors is particularly important, as the former provides discrete, point-based data tied to a single location, while the latter captures spatially continuous data over large areas.</p>
+</section>
+<section id="non-imaging-sensors" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="non-imaging-sensors"><span class="header-section-number">3.2</span> Non-imaging sensors</h2>
+<p>Non-imaging sensors measure specific parameters at discrete points or along profiles rather than producing continuous images, and provide detailed quantitative information. The ground-based sensors described in Chapter 2 (soil probes and weather stations) are non-imaging sensors. This section focuses on LiDAR, the main airborne non-imaging sensor used for soil and terrain analysis.</p>
+<p>Ground-based sensors</p>
+<section id="light-detection-and-ranging-lidar" class="level3" data-number="3.2.1">
+<h3 data-number="3.2.1" class="anchored" data-anchor-id="light-detection-and-ranging-lidar"><span class="header-section-number">3.2.1</span> Light Detection and Ranging (LiDAR)</h3>
+<p>Light Detection and Ranging (LiDAR) is an active remote sensing technique that uses laser pulses to measure distances to the ground or to objects and to generate highly accurate 3D representations of the Earth's surface. LiDAR sensors can be mounted on various platforms: aerial (aircraft, helicopters, UAVs), suitable for large-scale surveys of terrain, forests and urban environments; terrestrial (tripods, vehicles, handheld devices), ideal for detailed ground-level surveys of construction sites or small areas; and spaceborne (satellites), used for global topographic and vegetation-structure mapping (e.g.&nbsp;NASA's ICESat-2 and GEDI).</p>
+<p>LiDAR technology is widely used due to its ability to provide precise, fast, and detailed spatial data for various industries. Its ability to see through gaps in vegetation and gather both surface and structural information makes it an incredibly versatile tool for numerous applications such as topographic mapping, forestry, environmental monitoring, and urban planning. Moreover, the versatility in sensor dimensions allows for their deployment on both manned and unmanned aircraft, making the technology versatile for various applications (Dong, 2017). It is widely used in soil and terrain analysis to map phenomena like soil erosion caused by water, landslides, flood-prone areas, and topographic features including soil structure and agricultural land distribution.</p>
+<p>LiDAR systems emit rapid <strong>laser pulses</strong> from a sensor typically in the near-infrared spectrum, though they can vary based on the application. The laser light is directed towards the Earth’s surface or objects. The emitted laser pulses travel at the speed of light, and when they hit a surface (e.g.&nbsp;the ground, a tree, a building), they either reflect off that surface or get absorbed. The laser pulse can be reflected by multiple surfaces, especially if there are several layers, such as a tree canopy, followed by the ground below it, capturing multiple returns from a single pulse. One of the key strengths of LiDAR is its ability to penetrate through vegetation. The laser pulses can reach the ground even under dense tree canopies by reflecting off the ground beneath. By capturing multiple returns from different layers (e.g.&nbsp;top of a tree, middle canopy, ground), LiDAR can create a clear separation between vegetation, the surface, and any other objects, allowing for detailed analysis of both ground and canopy structure.</p>
+<p>The <strong>sensor records</strong> the time it takes for each laser pulse to travel from the sensor to the surface and back. Since the speed of light is constant, the time delay between emission and return can be converted into distance. Using this time measurement, the LiDAR system calculates the exact distance between the sensor and the point on the Earth's surface that the pulse interacted with. As the LiDAR system emits thousands to millions of laser pulses per second, it generates a dense collection of points in 3D space. Each point corresponds to a specific location on the Earth's surface or an object, with precise distance measurements derived from the time-of-flight. These points are known as a point cloud, which is a 3D representation of the landscape. The most common LiDAR data storage formats are LAS (the ASPRS LASer file format), LAZ (compressed LAS), ASCII (American Standard Code for Information Interchange), PLY (Polygon File Format), XYZ (Cartesian Coordinates) (Vosselman et al., 2010).</p>
+<div id="fig-operation-scheme-of-airborne-l" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-operation-scheme-of-airborne-l-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/image30.png" class="img-fluid figure-img" style="width:65.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-operation-scheme-of-airborne-l-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3.1: Operation scheme of Airborne Laser Scanning, source: https://agronomist.pl/artykuly/wykorzystanie-lidar-w-rolnictwie.
+</figcaption>
+</figure>
+</div>
+<p>The raw LiDAR data (point cloud) is processed using specialised software to filter, classify, and refine the measurements. The software can filter out noise or irrelevant data (e.g.&nbsp;from clouds or birds), and classify points into different categories (ground, vegetation, buildings, etc.) (see Level 2). The classified data can then be used to generate detailed digital terrain models (DTMs, bare ground), digital surface models (DSMs, including vegetation and buildings), 3D models of objects (like buildings), or contour maps, showing the surface of the Earth in great detail, capturing the ground elevation as well as structures above it (e.g.&nbsp;trees, buildings, power lines).</p>
+<p>The use of LiDAR for comprehensive soil monitoring has numerous <strong>advantages</strong>, among which are:</p>
+<ul>
+<li><p><strong>High spatial resolution</strong>: highly accurate due to its use of light, and the measurements typically have an accuracy of a few centimetres. Provides detailed topographic data.</p></li>
+<li><p><strong>Rapid data acquisition</strong>: allows quick coverage of large areas. LiDAR can be used to quickly survey large and hard-to-reach areas, such as mountain ranges, dense forests, or areas affected by natural disasters. This allows for rapid assessments and decision-making.</p></li>
+<li><p><strong>High accuracy</strong>: precisely identifies elevation and terrain features.</p></li>
+<li><p><strong>Vegetation penetration</strong>: captures terrain data even in densely vegetated areas.</p></li>
+<li><p><strong>Independence from lighting conditions</strong>: operates effectively at night or in low-light conditions.</p></li>
+<li><p><strong>Versatile terrain applicability</strong>: works well in diverse and challenging terrains.</p></li>
+</ul>
+<p>As a result of its versatility LiDAR can be used in:</p>
+<ul>
+<li><p><strong>Agriculture</strong>: mapping field topography and vegetation structure, assessing crop health.</p></li>
+<li><p><strong>Forestry</strong>: creating detailed forest inventories, assessing biomass, canopy height, and vegetation density.</p></li>
+<li><p><strong>Urban Planning</strong>: mapping building heights, roads, utilities, and infrastructure for city planning.</p></li>
+<li><p><strong>Mining</strong>: creating topographic maps and monitoring changes in mine sites and surrounding areas.</p></li>
+<li><p><strong>Environmental Monitoring</strong>: studying ecosystems, erosion, and flood risk.</p></li>
+</ul>
+<p>Moreover, LiDAR data can be integrated with other sensor data (such as <strong>multispectral imagery</strong> or <strong>photogrammetry</strong>) to improve the quality and interpretability of the final datasets. For example, combining LiDAR with <strong>RGB imagery</strong> or <strong>thermal infrared</strong> can provide more complete datasets for urban planning, forest management, and other fields.</p>
+<p>However, its use also comes with certain <strong>challenges</strong> that need to be considered when deciding to use this data acquisition technique:</p>
+<ul>
+<li><p>High cost: equipment and data processing can be expensive.</p></li>
+<li><p>Weather dependence: rain, fog, snow or low clouds scatter or absorb the laser beams and reduce accuracy, especially for airborne systems.</p></li>
+<li><p>Surface limitations: reflective surfaces like water or asphalt may distort data.</p></li>
+<li><p>Data complexity: requires advanced skills and specialised software for processing and interpretation.</p></li>
+<li><p>Large data volume: storing and processing large datasets can be time intensive.</p></li>
+</ul>
+<p>💡 <strong>Practical Tip</strong>: LiDAR sensors, which capture fine relief details, are ideal for erosion studies or slope modelling, while sensors that provide volumetric data are useful for calculating the amount of sediment or water stored in specific areas. In watershed management, a LiDAR-derived Digital Elevation Model (DEM) allows for precise analysis of water flow and direction.</p>
+</section>
+</section>
+<section id="imaging-sensors" class="level2" data-number="3.3">
+<h2 data-number="3.3" class="anchored" data-anchor-id="imaging-sensors"><span class="header-section-number">3.3</span> Imaging sensors</h2>
+<p>Imaging sensors capture spatially continuous data in the form of images, providing valuable information across a wide range of applications.</p>
+<p>Digital images, including those captured by imaging sensors like RGB, multispectral, and SAR, are composed of small units called pixels (picture elements). Each pixel represents a specific area on the ground and contains information about the surface characteristics at that location. The resolution of the image, often linked to the size of the pixels, determines how much detail is captured in the image. A higher pixel density (smaller pixels) means higher spatial resolution and more detail, while lower pixel density results in lower resolution.</p>
+<div id="fig-pixel-the-smallest-unit-of-inf" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-pixel-the-smallest-unit-of-inf-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/image31.png" class="img-fluid figure-img" style="width:75.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-pixel-the-smallest-unit-of-inf-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3.2: Pixel: the smallest unit of information that makes up a picture.
+</figcaption>
+</figure>
+</div>
+<p>Each pixel in a digital image also contains a numerical value known as the Digital Number (DN), which represents the intensity of the signal detected by the sensor in a particular spectral band. For example, in an RGB image, the DN values correspond to the intensity of red, green, and blue light received by the sensor. In multispectral images, the DN values are associated with the reflectance of specific wavelengths of light, such as near-infrared or shortwave infrared. These values are usually represented in a range, like 0 to 255 for an 8-bit image, where higher numbers represent stronger signals (brighter pixels), and lower numbers represent weaker signals (darker pixels). DN values are crucial for further processing, such as classifying land cover or detecting changes in vegetation, as they provide quantitative information that can be analysed in various applications across different fields.</p>
+<p>RGB sensors, commonly used in cameras and drones capture data in red, green, and blue bands, producing true-colour images similar to what the human eye sees. These are widely used in applications like urban mapping, vegetation monitoring, and disaster assessment. Multispectral sensors, on the other hand, capture data in multiple specific wavelength bands beyond the light visible to a human eye, such as near-infrared or shortwave infrared, allowing detailed analysis of phenomena like crop health, water quality, or land use classification. Synthetic Aperture Radar (SAR) imaging sensors take this further by using microwave signals to create detailed images of Earth's surface, even in cloudy or nighttime conditions. SAR is invaluable for applications like mapping terrain, monitoring deforestation, or detecting ground deformation after earthquakes. Together, these imaging sensors provide diverse tools for understanding and managing complex environmental and geospatial challenges.</p>
+</section>
+<section id="resolution-of-imaging-sensors" class="level2" data-number="3.4">
+<h2 data-number="3.4" class="anchored" data-anchor-id="resolution-of-imaging-sensors"><span class="header-section-number">3.4</span> Resolution of imaging sensors</h2>
+<p>The effectiveness of imaging sensors, whether RGB, multispectral, or SAR, depends not only on the type of data they capture but also on various image resolutions that define the quality and level of detail of the information. These resolutions—geometric, temporal, radiometric, and spectral—further shape how the captured images can be used for specific applications. Understanding these different types of resolutions is crucial when selecting the appropriate sensor for tasks like monitoring environmental changes, mapping terrain, or assessing agricultural health, as they determine how much detail, frequency, and sensitivity the data will provide.</p>
+<p><strong>Geometric resolution</strong> refers to the smallest spatial detail that an imaging sensor can capture in an image. In simpler terms, it defines the size of each pixel in the image and, therefore, how much of the Earth's surface is represented by each pixel. For all types of imaging sensors—whether RGB, multispectral, or SAR—the geometric resolution determines how finely the sensor can distinguish objects or features on the ground. It is typically expressed in metres, indicating the ground area each pixel corresponds to. For example, if a satellite image has a geometric resolution of 1 metre, each pixel in the image represents a 1-metre by 1-metre square on the ground. Higher geometric resolution means smaller pixels and more detailed images, allowing for the identification of finer features, like individual buildings, roads, or small vegetation patches. On the other hand, lower geometric resolution results in larger pixels and less detail, which might be more suitable for broad-scale monitoring, such as forest cover or oceanography. In remote sensing, different applications require different geometric resolutions. For instance, high-resolution images (e.g.&nbsp;0.3–1 metre) are essential for urban planning, disaster monitoring, or precision agriculture, where small objects need to be detected. On the other hand, lower-resolution images (e.g.&nbsp;10–30 metres) might be sufficient for global-scale environmental monitoring or climate studies.</p>
+<p>Geometric resolution is one of the key factors that influences the effectiveness of imaging sensors in meeting specific analytical needs, balancing the trade-off between the level of detail captured and the amount of data generated. For example, in RGB sensors, which capture true-colour images, higher geometric resolution means the ability to distinguish small objects like individual cars or buildings. Similarly, multispectral sensors, which capture data in multiple spectral bands, with higher geometric resolution provide detailed information on land cover types or vegetation health. For SAR sensors, which use radar waves to create images, higher geometric resolution allows for more precise detection of terrain features, even with cloud cover or in low-light conditions.</p>
+<p>The trade-off when using higher geometric resolution is that it often results in larger file sizes and increased data processing requirements. Higher-resolution images are ideal for applications that require fine detail, such as urban mapping or precision agriculture, while lower resolution may be sufficient for broader-scale studies, like regional land use monitoring or environmental surveys. The geometric resolution of an imaging sensor plays a key role in determining its suitability for a specific task, whether it's capturing detailed, small-scale features or broader, large-scale patterns.</p>
+<div id="fig-orthophoto-obtained-with-diffe" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-orthophoto-obtained-with-diffe-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/image32.jpg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-orthophoto-obtained-with-diffe-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3.3: Orthophoto obtained with different geometric resolutions. Source: https://www.geoportal.gov.pl/, processing: Lukasiewicz-Institute of Aviation
+</figcaption>
+</figure>
+</div>
+<p><strong>Temporal resolution</strong> refers to how frequently an imaging sensor captures data of the same location or area, and it plays a key role in understanding and monitoring dynamic changes over time. This type of resolution is crucial for tracking phenomena that change over short periods of time, such as weather patterns, vegetation growth, or urban expansion.</p>
+<p>For RGB, multispectral and SAR sensors, temporal resolution varies with the platform and its ability to revisit the same location. Optical satellites revisit the same area every few days to weeks (for example, every 5 days for the Sentinel-2 constellation at the equator), providing periodic snapshots that are ideal for gradual changes such as seasonal vegetation cycles or land cover shifts; however, cloud cover reduces the number of usable images. Radar (SAR) satellites have similar revisit cycles but acquire usable images regardless of clouds or daylight, which makes them well suited to monitoring events such as floods, ground movement or natural hazards. Drones can be flown whenever needed, weather and regulations permitting.</p>
+<p>The temporal resolution of an imaging sensor is crucial depending on the application. For tasks requiring frequent updates or real-time monitoring, higher temporal resolution is preferred, whereas lower temporal resolution may be adequate for broader, less time-sensitive applications.</p>
+<div id="fig-rgb-images-obtained-from-senti" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-rgb-images-obtained-from-senti-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/image33.jpg" class="img-fluid figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-rgb-images-obtained-from-senti-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3.4: RGB images obtained from Sentinel Hub in Wilanów, Warsaw (Poland) at three different times (2017, 2020 and 2024) to exemplify the passage of time. Source: Sentinel Hub, processing: Lukasiewicz-Institute of Aviation.
+</figcaption>
+</figure>
+</div>
+<p><strong>Spectral resolution</strong> refers to the ability of an imaging sensor to capture data across different wavelengths of light, which is essential for distinguishing various surface materials and detecting subtle changes in the environment. It defines the number and width of spectral bands that a sensor can detect, allowing it to capture detailed information about the composition of the Earth's surface.</p>
+<p>For RGB sensors, the spectral resolution is limited because they typically capture data in just three visible bands—red, green, and blue—similar to how the human eye perceives the world. While this is sufficient for creating true-colour images, it offers limited ability to differentiate between various materials or detect specific features like vegetation health or water quality. Multispectral sensors, in contrast, have higher spectral resolution as they capture data in several bands beyond the visible spectrum, including near-infrared and sometimes shortwave infrared bands. This enables more detailed analysis of the Earth’s surface, such as distinguishing between different types of vegetation, identifying water bodies, or monitoring changes in soil moisture. The more spectral bands a sensor can capture, the higher its spectral resolution, allowing for more refined analyses in fields like agriculture, land use planning, and environmental monitoring.</p>
+<p>SAR sensors, which use radar waves rather than optical light, have a different approach to spectral resolution. While they don't capture data in the traditional spectral bands, they measure the intensity of the radar signal reflected back from the Earth's surface at different wavelengths, typically in the microwave region. This allows SAR sensors to detect surface features and changes like soil moisture, forest biomass, or even ground deformation, regardless of weather conditions or light availability. Although SAR’s spectral resolution is not defined in the same way as optical sensors, the ability to capture data across various radar frequencies enhances its versatility for monitoring different types of surface conditions. The spectral resolution of imaging sensors is crucial in determining how well they can detect and distinguish specific materials or changes on the Earth's surface. Higher spectral resolution provides more detailed and accurate data for applications such as environmental monitoring, agriculture, and land cover classification.</p>
+<div id="fig-source-eo-college" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-source-eo-college-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/image34.png" class="img-fluid figure-img" style="width:50.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-source-eo-college-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3.5: Source: EO College.
+</figcaption>
+</figure>
+</div>
+<p><strong>Radiometric resolution</strong> refers to the ability of an imaging sensor to detect and record differences in the intensity of reflected or emitted energy from the Earth’s surface. It defines how well a sensor can distinguish variations in brightness, allowing it to capture subtle differences in the surface features being observed. The higher the radiometric resolution, the more levels of intensity the sensor can record, providing greater sensitivity to variations in the scene.</p>
+<p>For RGB, multispectral, and SAR sensors, radiometric resolution plays a key role in how detailed and precise the data will be. RGB sensors, which often use 8-bit or 10-bit depth, can capture a limited range of intensity levels, meaning they may not be able to detect very subtle differences in brightness. While this is suitable for visual representations, it can be less effective for tasks that require high sensitivity, such as monitoring vegetation health or detecting small changes in surface features. Multispectral sensors generally offer higher radiometric resolution, with 8-bit to 12-bit depth, enabling them to detect more nuanced variations in reflectance across different spectral bands. This allows for more accurate analysis of environmental features like vegetation types, water bodies, or land cover changes, providing richer information for applications such as agriculture or environmental monitoring. SAR sensors, while not capturing visible light, also have radiometric resolution in terms of the strength of the radar signal reflected from the Earth's surface. Higher radiometric resolution in SAR systems allows for the detection of smaller changes in surface conditions, such as ground deformation or variations in soil moisture. In general, higher radiometric resolution improves the quality of data by providing more precise measurements of intensity, which is crucial for applications requiring detailed and accurate monitoring of surface changes. However, it also results in larger data files, which need to be processed and stored more efficiently.</p>
+<div id="fig-source-processing-lukasiewicz" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-source-processing-lukasiewicz-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/image35.jpg" class="img-fluid figure-img" style="width:90.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-source-processing-lukasiewicz-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3.6: Source, processing: Lukasiewicz-Institute of Aviation
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="resolution-concepts-applied-to-non-imaging-sensors" class="level2" data-number="3.5">
+<h2 data-number="3.5" class="anchored" data-anchor-id="resolution-concepts-applied-to-non-imaging-sensors"><span class="header-section-number">3.5</span> Resolution concepts applied to non-imaging sensors</h2>
+<p>Geometric, temporal, spectral, and radiometric resolution all play critical roles in how both imaging and non-imaging sensors collect and process data, influencing their effectiveness for specific applications. Although these resolutions were defined for imaging sensors, they can be adapted to non-imaging ones. For example, Geometric resolution in non-imaging sensors, such as LiDAR or ground sensors like soil moisture probes, refers to the smallest spatial detail that can be detected: LiDAR can provide highly precise elevation data, distinguishing small features like buildings or trees. Meteorological stations can detect subtle changes in meteorology and climate, while soil sensors provide localised measurements of soil properties, such as moisture or temperature, at specific points on the ground.</p>
+<p>Temporal resolution is crucial for tracking dynamic changes over time with non-imaging sensors. For ground-based sensors, meteorological stations can record data such as temperature, humidity, and wind speed at regular intervals, often every minute or hour, helping monitor weather patterns and environmental changes. Temporal resolution ensures that sensors can capture real-time changes in environmental conditions or detect rapid changes like weather fluctuations or soil moisture shifts.</p>
+<p>Spectral resolution in non-imaging sensors. LiDAR measures the time it takes for laser pulses to bounce back from the surface, offering detailed 3D surface models. LiDAR systems ordinarily use a pulse in the NIR region with a specific narrow bandwidth (i.e.&nbsp;around 900-1000 nm). Spectral resolution in ground sensors for soil applications, such as spectrometers, determines their ability to differentiate between soil properties based on reflected or emitted wavelengths. These sensors analyse spectral signatures to assess soil composition, moisture content, organic matter, and nutrient levels. Higher spectral resolution improves the detection of subtle differences in soil characteristics, aiding precision agriculture and environmental monitoring. Ground-based spectrometers, like VIS-NIR and FTIR sensors, capture soil spectra directly in the field or laboratory. The resolution depends on the sensor's wavelength range, bandwidth, and detector accuracy but they don’t create images. Also ground sensors like soil moisture probes typically don’t measure across different spectral bands.</p>
+<p>Radiometric resolution in non-imaging sensors refers to the sensor’s ability to measure small variations in the intensity of the signals they capture. For LiDAR, higher radiometric resolution allows for more precise measurements of light intensity, improving the accuracy of surface modelling and elevation data. Ground-based sensors, such as meteorological stations, also benefit from high radiometric resolution to detect small variations in parameters like temperature and humidity, offering accurate environmental data for forecasting or climate studies.</p>
+<p>These resolution types allow non-imaging sensors, including radar, LiDAR, and ground-based sensors like meteorological stations and soil sensors, to collect detailed, precise data across various domains, from weather forecasting and agricultural monitoring to infrastructure health and environmental studies.</p>
+</section>
+<section id="self-assessment-quiz" class="level2" data-number="3.6">
+<h2 data-number="3.6" class="anchored" data-anchor-id="self-assessment-quiz"><span class="header-section-number">3.6</span> Self-assessment quiz</h2>
+<p><strong>Quiz questions (one or more correct answers)</strong></p>
+<ol type="1">
+<li><strong>What is the primary function of sensors in environmental monitoring?</strong></li>
+</ol>
+<!-- -->
+<ol type="A">
+<li><p>To replace human observation entirely.</p></li>
+<li><p>To provide quantitative data for decision-making.</p></li>
+<li><p>To generate subjective interpretations of the environment.</p></li>
+<li><p>To increase the cost of data collection.</p></li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Show answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Correct: B)</p>
+</div>
+</div>
+</div>
+<ol start="2" type="1">
+<li><strong>What is the main difference between imaging and non-imaging sensors?</strong></li>
+</ol>
+<!-- -->
+<ol type="A">
+<li><p>Imaging sensors record spatially distributed data, while non-imaging sensors collect point-based data.</p></li>
+<li><p>Non-imaging sensors capture images, whereas imaging sensors measure temperature.</p></li>
+<li><p>Imaging sensors are always installed on satellites, while non-imaging sensors are only used on the ground.</p></li>
+<li><p>Non-imaging sensors require direct contact, while imaging sensors always work remotely</p></li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Show answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Correct: A)</p>
+</div>
+</div>
+</div>
+<ol start="3" type="1">
+<li><strong>Which of the following is an example of a passive sensor?</strong></li>
+</ol>
+<!-- -->
+<ol type="A">
+<li><p>LiDAR.</p></li>
+<li><p>RADAR.</p></li>
+<li><p>Thermographic sensor.</p></li>
+<li><p>Snow-metre.</p></li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Show answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Correct: C)</p>
+</div>
+</div>
+</div>
+<ol start="4" type="1">
+<li><strong>What is the purpose of georeferencing in sensor data collection?</strong></li>
+</ol>
+<!-- -->
+<ol type="A">
+<li><p>To improve the speed of data processing.</p></li>
+<li><p>To ensure that data is tied to an accurate spatial location.</p></li>
+<li><p>To eliminate the need for remote sensing.</p></li>
+<li><p>To reduce the resolution of imaging sensors.</p></li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Show answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Correct: B)</p>
+</div>
+</div>
+</div>
+<ol start="5" type="1">
+<li><strong>How does spectral resolution affect the performance of an imaging sensor?</strong></li>
+</ol>
+<!-- -->
+<ol type="A">
+<li><p>It determines the number and width of spectral bands the sensor can detect.</p></li>
+<li><p>It defines how frequently an area is imaged over time.</p></li>
+<li><p>It controls the sensor’s ability to detect small temperature changes.</p></li>
+<li><p>It affects how much storage space an image will require.</p></li>
+</ol>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Show answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Correct: A)</p>
+</div>
+</div>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/Agrisat\.github\.io\/nbsoil-ssh-book\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./ch02-sources-of-data-platforms-an.html" class="pagination-link" aria-label="Sources of data: platforms and devices">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Sources of data: platforms and devices</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./ch04-extractable-information-biop.html" class="pagination-link" aria-label="Extractable information: biophysical variables and products">
+        <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Extractable information: biophysical variables and products</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Pareja-Serrano, Elena; Spiralski, Marcin; Kubiak, Katarzyna; De Petris, Samuele; Corrado Borgogno, Enrico; Wawer, Rafal; Olivas del Rey, Almudena; Latorre Pastor, Guayente; Coblinski, Joao / NBSOIL consortium · Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/Agrisat/nbsoil-ssh-book/edit/main/ch03-sensor-characteristics.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/Agrisat/nbsoil-ssh-book/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p>Funded by the European Union (Horizon Europe)</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>9&nbsp; Data integration – Soil Sensing Handbook (SSH)</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./ch10-spatial-and-temporal-analysi.html" rel="next">
+<link href="./level3.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-1eeddd6943a27f2b5ce09a73e3daf8dc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./level3.html">Integrating, analysing and modelling soil data</a></li><li class="breadcrumb-item"><a href="./ch09-data-integration.html"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Data integration</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Soil Sensing Handbook (SSH)</a> 
+        <div class="sidebar-tools-main">
+    <a href="https://github.com/Agrisat/nbsoil-ssh-book" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Download" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Download"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="./Soil-Sensing-Handbook--SSH-.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Download ePub
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="./Soil-Sensing-Handbook--SSH-.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Download PDF
+            </a>
+          </li>
+      </ul>
+    </div>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Introduction to the course</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./about-handbook.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">About this handbook</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./level1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Fundamentals of sensing for soil health</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch01-principles-of-sensing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Principles of sensing</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch02-sources-of-data-platforms-an.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Sources of data: platforms and devices</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch03-sensor-characteristics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Sensor characteristics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch04-extractable-information-biop.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Extractable information: biophysical variables and products</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./level2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Acquiring, processing and interpreting sensor data</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch05-data-acquisition.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Data acquisition</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch06-data-processing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Data processing</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch07-data-interpretation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Data interpretation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch08-case-studies-for-soil-data-i.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Case studies for soil data interpretation</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./level3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Integrating, analysing and modelling soil data</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch09-data-integration.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Data integration</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch10-spatial-and-temporal-analysi.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Spatial and temporal analysis</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch11-modelling-and-digital-tools.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Modelling and digital tools</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch12-case-study-monitoring-land-d.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Case study: monitoring land degradation in a deforested area (Sentinel-2, QGIS and Google Earth Pro)</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Glossary</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-a-commercially-available-s.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Commercially available sensors for measuring the main soil properties</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-b-lidar-sensors-currently.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">LiDAR sensors currently available on the market</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-c-main-satellite-based-rea.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Main satellite-based ready-to-use products</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-d-leading-drone-mounted-mu.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">Leading drone-mounted multispectral sensors for soil monitoring</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-e-drones-available-on-the.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">E</span>&nbsp; <span class="chapter-title">Drones available on the market (RGB cameras)</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-f-commercial-examples-of-s.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">Commercial examples of SWIR cameras for UAVs</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-g-commercial-examples-of-t.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">G</span>&nbsp; <span class="chapter-title">Commercial examples of thermal infrared (TIR) sensors</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#what-is-data-integration" id="toc-what-is-data-integration" class="nav-link active" data-scroll-target="#what-is-data-integration"><span class="header-section-number">9.1</span> What is data integration?</a>
+  <ul class="collapse">
+  <li><a href="#data-fusion-techniques" id="toc-data-fusion-techniques" class="nav-link" data-scroll-target="#data-fusion-techniques"><span class="header-section-number">9.1.1</span> Data fusion techniques</a></li>
+  </ul></li>
+  <li><a href="#data-compatibility-and-challenges" id="toc-data-compatibility-and-challenges" class="nav-link" data-scroll-target="#data-compatibility-and-challenges"><span class="header-section-number">9.2</span> Data compatibility and challenges</a></li>
+  <li><a href="#spatial-data-integration" id="toc-spatial-data-integration" class="nav-link" data-scroll-target="#spatial-data-integration"><span class="header-section-number">9.3</span> Spatial data integration</a></li>
+  <li><a href="#temporal-data-integration" id="toc-temporal-data-integration" class="nav-link" data-scroll-target="#temporal-data-integration"><span class="header-section-number">9.4</span> Temporal data integration</a>
+  <ul class="collapse">
+  <li><a href="#quiz-data-integration" id="toc-quiz-data-integration" class="nav-link" data-scroll-target="#quiz-data-integration">Quiz: data integration</a></li>
+  <li><a href="#practical-activity-comparing-data-sources-about-1-hour" id="toc-practical-activity-comparing-data-sources-about-1-hour" class="nav-link" data-scroll-target="#practical-activity-comparing-data-sources-about-1-hour">Practical activity: comparing data sources (about 1 hour)</a></li>
+  <li><a href="#practical-activity-reprojecting-and-resampling-about-2-hours" id="toc-practical-activity-reprojecting-and-resampling-about-2-hours" class="nav-link" data-scroll-target="#practical-activity-reprojecting-and-resampling-about-2-hours">Practical activity: reprojecting and resampling (about 2 hours)</a></li>
+  <li><a href="#practical-activity-fixing-a-data-mismatch-about-1.5-hours" id="toc-practical-activity-fixing-a-data-mismatch-about-1.5-hours" class="nav-link" data-scroll-target="#practical-activity-fixing-a-data-mismatch-about-1.5-hours">Practical activity: fixing a data mismatch (about 1.5 hours)</a></li>
+  <li><a href="#practical-activity-temporal-alignment-of-ndvi-and-soil-moisture-about-2-hours" id="toc-practical-activity-temporal-alignment-of-ndvi-and-soil-moisture-about-2-hours" class="nav-link" data-scroll-target="#practical-activity-temporal-alignment-of-ndvi-and-soil-moisture-about-2-hours">Practical activity: temporal alignment of NDVI and soil moisture (about 2 hours)</a></li>
+  </ul></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/Agrisat/nbsoil-ssh-book/edit/main/ch09-data-integration.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/Agrisat/nbsoil-ssh-book/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./level3.html">Integrating, analysing and modelling soil data</a></li><li class="breadcrumb-item"><a href="./ch09-data-integration.html"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Data integration</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Data integration</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Soil monitoring involves collecting various types of data to assess soil health, fertility, and environmental impact. However, data from different sources can be inconsistent or incomplete. Data integration and modelling help combine and analyse this information effectively, leading to better decision-making.</p>
+<section id="what-is-data-integration" class="level2" data-number="9.1">
+<h2 data-number="9.1" class="anchored" data-anchor-id="what-is-data-integration"><span class="header-section-number">9.1</span> What is data integration?</h2>
+<p>Soil data integration is the process of combining information from multiple sources — such as ground sensors, UAVs (drones), satellites, and laboratory analyses — into a single, unified dataset. This integration improves accuracy and decision-making by leveraging the strengths of each data source:</p>
+<ul>
+<li><p><strong>Ground sensors</strong> provide real-time, highly accurate measurements (e.g.&nbsp;moisture, pH), but they cover small areas.</p></li>
+<li><p><strong>UAV imagery</strong> offers very high-resolution images at the plot level.</p></li>
+<li><p><strong>Satellite data</strong> gives regular, wide-scale observations suitable for monitoring large regions over time.</p></li>
+<li><p><strong>Field surveys and lab tests</strong> add detailed chemical and physical soil characteristics (e.g.&nbsp;organic matter, contamination).</p></li>
+</ul>
+<p>By merging these datasets, land managers and farmers can detect soil degradation earlier, optimise resource use, and make informed decisions based on a fuller picture of the soil system.</p>
+<section id="data-fusion-techniques" class="level3" data-number="9.1.1">
+<h3 data-number="9.1.1" class="anchored" data-anchor-id="data-fusion-techniques"><span class="header-section-number">9.1.1</span> Data fusion techniques</h3>
+<p>To integrate and extract meaningful insights from multi-source datasets, various fusion approaches are used:</p>
+<ul>
+<li><p><strong>Interpolation</strong> (e.g.&nbsp;Kriging, IDW): transform sparse point data into continuous surface maps.</p></li>
+<li><p><strong>Layer stacking</strong>: combine raster datasets into multi-band images (e.g.&nbsp;stacking NDVI from UAVs with soil moisture maps from sensors).</p></li>
+<li><p><strong>Multivariate analysis</strong>: Use statistical models to explore relationships between layers.</p></li>
+<li><p><strong>Machine Learning</strong>: train models (e.g.&nbsp;Random Forests, Neural Networks) to predict soil health indicators using integrated data from multiple sources.</p></li>
+<li><p><strong>Bayesian Data Fusion</strong>: combine datasets probabilistically, incorporating uncertainty into predictions.</p></li>
+</ul>
+<p>These techniques are crucial for applications such as land degradation assessment, crop suitability mapping, and precision agriculture.</p>
+</section>
+</section>
+<section id="data-compatibility-and-challenges" class="level2" data-number="9.2">
+<h2 data-number="9.2" class="anchored" data-anchor-id="data-compatibility-and-challenges"><span class="header-section-number">9.2</span> Data compatibility and challenges</h2>
+<p>Soil data integration faces several obstacles:</p>
+<ul>
+<li><p><strong>Different formats</strong>: CSV, GeoTIFF, shapefiles, JSON, etc.</p></li>
+<li><p><strong>Unit inconsistencies</strong>: e.g.&nbsp;Celsius vs.&nbsp;Kelvin, mg/kg vs.&nbsp;ppm.</p></li>
+<li><p><strong>Temporal misalignment</strong>: different sampling frequencies.</p></li>
+<li><p><strong>Spatial discrepancies</strong>: different coordinate reference systems (CRS) and resolutions.</p></li>
+<li><p><strong>Collection variability</strong>: differences in sensor calibration, field methods, or lab procedures.</p></li>
+</ul>
+<p><strong><u>Solutions include</u></strong></p>
+<ul>
+<li><p><strong>Data standardisation</strong> by converting units and harmonising metadata.</p></li>
+<li><p><strong>Preprocessing workflows</strong>: cleaning, transforming, and normalising raw data.</p></li>
+<li><p><strong>Using interoperable formats</strong> with the help of platforms and schemas such OGC standards or ISO metadata.</p></li>
+</ul>
+</section>
+<section id="spatial-data-integration" class="level2" data-number="9.3">
+<h2 data-number="9.3" class="anchored" data-anchor-id="spatial-data-integration"><span class="header-section-number">9.3</span> Spatial data integration</h2>
+<p>Coordinate reference systems and georeferencing were introduced in Chapter 3; this section explains how to bring layers from different sources into a common reference.</p>
+<p>The importance of spatial reference coordinate systems cannot be overlooked in agricultural data integration. A spatial coordinate system ensures that all spatial data layers align correctly, preventing positional errors when combining information from different sources. Without a common spatial reference, inconsistencies in mapping soil properties, crop health indices, and environmental features can arise, leading to inaccurate analysis and decision-making. Geographic Coordinate Systems (GCS) and Projected Coordinate Systems (PCS) play vital roles in determining how data is represented on the Earth's surface. The choice of projection impacts measurements such as distance, area, and direction, which are critical for agricultural applications. Properly defining and converting coordinate systems allows for seamless integration of satellite imagery, UAV data, and ground-based sensor data, ensuring spatial accuracy and consistency across all datasets. This standardisation ultimately enhances the reliability of agricultural models, making spatial analysis more precise and reliable.</p>
+<p>Spatial coordinate reference systems (CRS) can be classified into different categories based on their function and scope. Local coordinate systems use an arbitrary reference point, typically for small-scale applications like farm plots or construction sites. These systems are useful for relative positioning but lack global consistency. In contrast, absolute coordinate systems use fixed references, such as latitude and longitude to ensure global accuracy and consistency in spatial analysis.</p>
+<p>Geographic and cartographic coordinate systems further refine spatial representation. Geographic coordinate systems (GCS) define locations using latitude and longitude on a three-dimensional model of the Earth, such as the widely used WGS84 (World Geodetic System 1984). These systems are essential for global mapping and satellite navigation. Cartographic, or projected coordinate systems (PCS), convert the Earth's curved surface into a two-dimensional representation using projections like UTM and Lambert Conformal Conic, making them suitable for detailed regional and local mapping with minimal distortion.</p>
+<p>To integrate spatial data accurately, all layers must share the same Coordinate Reference System (CRS). The spatial datasets are often referenced using Coordinate Reference System (CRS) identifiers, commonly designated by EPSG codes (from the registry created by the European Petroleum Survey Group and now maintained by IOGP). These numerical codes correspond to specific coordinate systems and projections, ensuring compatibility between GIS applications and datasets. For example, EPSG:4326 refers to WGS84, a global standard for latitude and longitude, while EPSG:32633 represents UTM Zone 33N. Proper CRS selection and transformation are crucial for accurate spatial data integration, allowing seamless interoperability between different geospatial sources and technologies.</p>
+<p>To ensure spatial consistency across datasets, GIS data often needs to be reprojected and resampled to a common CRS. Reprojection involves transforming spatial data from one CRS to another, which can be achieved using GIS software such as QGIS, ArcGIS, or the GDAL library, which can also be scripted in Python (e.g.&nbsp;rasterio) or R (e.g.&nbsp;terra). This process ensures that different datasets align correctly and maintain accuracy in spatial analysis. Resampling, on the other hand, is essential for adjusting the spatial resolution of raster datasets when integrating imagery from various sources. Common resampling methods include nearest neighbour, bilinear interpolation, and cubic convolution, each serving specific purposes depending on the data type and required precision. By properly reprojecting and resampling GIS data, analysts can improve the compatibility of spatial datasets, enhancing their usability for soil and crop applications.</p>
+<p>Integrating spatial datasets ensures geographic alignment across sources. This includes:</p>
+<ul>
+<li><p><strong>Georeferencing</strong>: assigning spatial coordinates to data points.</p></li>
+<li><p><strong>Coordinate Reference Systems (CRS)</strong>: aligning datasets to a common CRS such as WGS84 or UTM.</p></li>
+<li><p><strong>Projection transformations</strong>: converting spatial data to a unified reference frame.</p></li>
+<li><p><strong>Spatial resolution harmonisation</strong>: resampling or aggregating raster layers to a common grid size.</p></li>
+</ul>
+<p>These steps are essential for producing reliable composite maps and enabling spatial overlay analysis.</p>
+</section>
+<section id="temporal-data-integration" class="level2" data-number="9.4">
+<h2 data-number="9.4" class="anchored" data-anchor-id="temporal-data-integration"><span class="header-section-number">9.4</span> Temporal data integration</h2>
+<p>Integrating and harmonising temporal data is as crucial as spatial data integration while working in environmental resources management. Temporal harmonisation ensures that datasets collected at different times align properly for accurate analysis and decision-making. With various data sources such as satellite imagery, UAV observations, ground sensors, and historical cartographic records, achieving consistency in time is essential for effective monitoring and prediction of soil and crop dynamics.</p>
+<p>Temporal coordinate systems provide a standardised way to reference time in geospatial datasets. Just as spatial reference systems ensure location accuracy, temporal coordinate systems define how timestamps are recorded and interpreted. These systems can follow absolute time references, such as UTC (Coordinated Universal Time) or local time zones, ensuring synchronisation across different datasets. Some common temporal coordinate systems include:</p>
+<ul>
+<li><p><strong>UTC (Coordinated Universal Time)</strong>: a globally accepted time standard used in most geospatial applications.</p></li>
+<li><p><strong>GPS Time</strong>: used in Global Positioning System (GPS) applications, GPS time started on January 6, 1980, and does not account for leap seconds.</p></li>
+<li><p><strong>Unix Time (Epoch Time)</strong>: the number of milliseconds or seconds elapsed since January 1, 1970 (Unix epoch), commonly used in computing and geospatial databases.</p></li>
+<li><p><strong>TAI (International Atomic Time)</strong>: a high-precision time standard used in scientific applications, running continuously without leap seconds.</p></li>
+<li><p><strong>Local Time Zones</strong>: time systems adjusted for specific geographic locations, often used for regional datasets.</p></li>
+</ul>
+<p>Proper use of time standards is necessary to prevent misalignment when integrating information from multiple sources, such as satellite passes, UAV flights, and in-situ sensor measurements.</p>
+<p>Just like spatial alignment, time alignment is critical when integrating data from sensors, UAVs, and satellites. One of the major challenges in temporal data harmonisation is dealing with inconsistent observation intervals and missing data. Different sensors and platforms collect data at varying frequencies, leading to temporal gaps that can hinder comprehensive analysis. For instance, satellite observations may be available every few days or weeks, while ground-based sensors provide real-time or hourly measurements. To bridge these gaps, temporal interpolation techniques are used to estimate missing values and create a continuous time series for analysis.</p>
+<p>Temporal interpolation methods include linear interpolation, spline interpolation, and machine-learning-based approaches. Linear interpolation estimates values between known observations by assuming a constant rate of change, while spline interpolation provides smoother transitions between data points. Advanced machine-learning models can also predict missing values based on historical trends and multi-source correlations, improving accuracy in long-term agricultural monitoring.</p>
+<p>By ensuring temporal harmonisation, advisors can generate more reliable insights into soil/vegetation dynamics, soil moisture behaviours, and environmental changes. Combining temporal harmonisation with spatial consistency allows for more precise modelling of agricultural systems, leading to improved yield predictions, resource optimisation, and sustainable land management strategies. Proper integration of time-referenced data enhances decision-support systems, making them more robust for real-time monitoring and forecasting applications in precision agriculture.</p>
+<p>Temporal integration aligns datasets collected at different time intervals, durations, or frequencies. Key components include:</p>
+<ul>
+<li><p><strong>Time coordinate systems</strong>: unifying timestamp formats (e.g.&nbsp;ISO 8601).</p></li>
+<li><p><strong>Time-series alignment</strong>: matching or resampling time steps across datasets.</p></li>
+<li><p><strong>Gap-filling and interpolation</strong>: estimating missing values using statistical or model-based methods.</p></li>
+<li><p><strong>Temporal granularity</strong>: aggregating hourly data into daily/weekly means for comparative analysis.</p></li>
+</ul>
+<p>This harmonisation allows for coherent trend detection and temporal modelling across sources.</p>
+<section id="quiz-data-integration" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="quiz-data-integration">Quiz: data integration</h3>
+<p>Which data source provides the broadest spatial coverage for soil monitoring?</p>
+<p>A) UAV imagery.</p>
+<p>B) Laboratory analysis.</p>
+<p>C) Satellite data.</p>
+<p>D) Soil sensors.</p>
+<p><strong><em>Correct: C)</em></strong></p>
+<p>Why is integrating ground and satellite data useful in agriculture?</p>
+<p>A) It reduces hardware costs.</p>
+<p>B) It allows skipping fieldwork.</p>
+<p>C) It balances local precision with regional coverage.</p>
+<p>D) It makes data analysis unnecessary.</p>
+<p><strong><em>Correct: C)</em></strong></p>
+</section>
+<section id="practical-activity-comparing-data-sources-about-1-hour" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="practical-activity-comparing-data-sources-about-1-hour">Practical activity: comparing data sources (about 1 hour)</h3>
+<p><strong>Task:</strong> provide students with a table listing UAV, satellite, sensor, and lab data (<em>Excel file: Practical Activity (~ 1 Hour) - Compare data sources</em>).</p>
+<ul>
+<li>Based on the data samples provided (UAV, satellite, sensor, and lab), match each data type to its strength and limitation. Use evidence from the datasets to support your reasoning.</li>
+</ul>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 9%">
+<col style="width: 44%">
+<col style="width: 45%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Data type</strong></th>
+<th><strong>Observed strength</strong></th>
+<th><strong>Observed limitation</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>UAV (Drone)</td>
+<td>Very high spatial resolution; flexible deployment over small areas</td>
+<td>Limited coverage; weather-dependent; requires manual operation</td>
+</tr>
+<tr class="even">
+<td>Satellite</td>
+<td>Wide area coverage; consistent revisit times; useful for classification</td>
+<td>Lower resolution; cloud interference; less detail for small-scale analysis</td>
+</tr>
+<tr class="odd">
+<td>Ground sensor</td>
+<td>Real-time continuous data; precise moisture readings at different depths</td>
+<td>Only covers specific points; needs maintenance; no spatial overview</td>
+</tr>
+<tr class="even">
+<td>Lab analysis</td>
+<td>Detailed chemical composition; high accuracy</td>
+<td>Time-consuming; expensive; not scalable for large areas</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Using your analysis of the data types, choose the most suitable combination of sources for each of the following use cases: irrigation management, erosion detection, and land-use planning. You may select one or more data types per case. Justify your choices based on the nature of the task, data resolution, coverage, and practicality.</li>
+</ul>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 37%">
+<col style="width: 61%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Use case</strong></th>
+<th><strong>Recommended data sources</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Irrigation management</td>
+<td>UAV + ground sensor</td>
+</tr>
+<tr class="even">
+<td>Erosion detection</td>
+<td>Satellite + UAV</td>
+</tr>
+<tr class="odd">
+<td>Land-use planning</td>
+<td>Satellite + Lab analysis</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Output</strong>: submit a 1-page table and rationale (Moodle assignment or forum).</p>
+<ol type="1">
+<li><strong>What is one of the main challenges when integrating data from different sources?</strong></li>
+</ol>
+<p>A) Data are often in vector format only.</p>
+<p>B) All datasets use the same coordinate system.</p>
+<p>C) Sensors collect data in different units and formats.</p>
+<p>D) Ground data are always more accurate.</p>
+<p><strong><em>Correct answer: C)</em></strong></p>
+<ol start="2" type="1">
+<li><strong>Which of the following is a spatial inconsistency?</strong></li>
+</ol>
+<p>A) Missing attribute data.</p>
+<p>B) NDVI values in decimals.</p>
+<p>C) Two layers using different CRS.</p>
+<p>D) Temperature values in Celsius.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Show answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Correct: C)</p>
+</div>
+</div>
+</div>
+<ol start="3" type="1">
+<li><strong>What does EPSG:4326 refer to?</strong></li>
+</ol>
+<p>A) UTM projection.</p>
+<p>B) WGS84 geographic coordinates.</p>
+<p>C) Local farm coordinate system.</p>
+<p>D) Satellite altimetry model.</p>
+<p><strong><em>Correct: B)</em></strong></p>
+<ol start="4" type="1">
+<li><strong>Which method helps align rasters of different resolutions?</strong></li>
+</ol>
+<p>A) Buffering.</p>
+<p>B) Geocoding.</p>
+<p>C) Resampling.</p>
+<p>D) Digitisation.</p>
+<p><strong><em>Correct: C)</em></strong></p>
+<ol start="5" type="1">
+<li><strong>What is the main purpose of reprojection in GIS?</strong></li>
+</ol>
+<p>A) Increase image resolution.</p>
+<p>B) Adjust spatial data to a common coordinate system.</p>
+<p>C) Reduce data file size.</p>
+<p>D) Create 3D models</p>
+<p><strong><em>Correct: B)</em></strong></p>
+</section>
+<section id="practical-activity-reprojecting-and-resampling-about-2-hours" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="practical-activity-reprojecting-and-resampling-about-2-hours">Practical activity: reprojecting and resampling (about 2 hours)</h3>
+<p><strong>Task:</strong> provide two rasters with different projections and resolutions (e.g.&nbsp;30m and 10m).</p>
+<ul>
+<li><p>Use QGIS to reproject both rasters to UTM Zone 32N.</p></li>
+<li><p>Resample both rasters to 10m using bilinear interpolation.</p></li>
+<li><p>Overlay to verify alignment.</p></li>
+<li><p>Export and submit new files and one map screenshot.</p></li>
+</ul>
+</section>
+<section id="practical-activity-fixing-a-data-mismatch-about-1.5-hours" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="practical-activity-fixing-a-data-mismatch-about-1.5-hours">Practical activity: fixing a data mismatch (about 1.5 hours)</h3>
+<p><strong>Task:</strong> provide 3 soil data layers.</p>
+<ul>
+<li><p>Raster NDVI in EPSG:3857.</p></li>
+<li><p>Point moisture data in WGS84 (EPSG:4326).</p></li>
+<li><p>Polygon land use in UTM Zone 32N.</p></li>
+</ul>
+<p><strong>Goal:</strong></p>
+<ul>
+<li><p>Reproject all to a common CRS (e.g.&nbsp;EPSG:32632).</p></li>
+<li><p>Submit screenshots of the corrected layers aligned in QGIS.</p></li>
+<li><p>Reflect on what was wrong and how it was fixed.</p></li>
+</ul>
+<ol start="6" type="1">
+<li><strong>What is a common method for filling gaps in time series data?</strong></li>
+</ol>
+<p>A) Spatial overlay.</p>
+<p>B) Buffering.</p>
+<p>C) Temporal interpolation.</p>
+<p>D) Georeferencing.</p>
+<p><strong><em>Correct: C)</em></strong></p>
+<ol start="7" type="1">
+<li><strong>Why is temporal harmonisation important?</strong></li>
+</ol>
+<p>A) It speeds up satellite downloads</p>
+<p>B) It helps align observations from different times for analysis</p>
+<p>C) It changes time zones to UTC</p>
+<p>D) It improves spatial resolution.</p>
+<p><strong><em>Correct answer: B)</em></strong></p>
+</section>
+<section id="practical-activity-temporal-alignment-of-ndvi-and-soil-moisture-about-2-hours" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="practical-activity-temporal-alignment-of-ndvi-and-soil-moisture-about-2-hours">Practical activity: temporal alignment of NDVI and soil moisture (about 2 hours)</h3>
+<p><strong>Task:</strong> provide monthly NDVI rasters and daily soil moisture data for 6 months.</p>
+<ul>
+<li><p>Aggregate the daily data to monthly averages (QGIS or Excel).</p></li>
+<li><p>Create a two-line chart comparing NDVI and moisture trends.</p></li>
+<li><p>Submit the chart and a short reflection (100–150 words): “What do you notice?”</p></li>
+</ul>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/Agrisat\.github\.io\/nbsoil-ssh-book\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./level3.html" class="pagination-link" aria-label="Integrating, analysing and modelling soil data">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Integrating, analysing and modelling soil data</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./ch10-spatial-and-temporal-analysi.html" class="pagination-link" aria-label="Spatial and temporal analysis">
+        <span class="nav-page-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Spatial and temporal analysis</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Pareja-Serrano, Elena; Spiralski, Marcin; Kubiak, Katarzyna; De Petris, Samuele; Corrado Borgogno, Enrico; Wawer, Rafal; Olivas del Rey, Almudena; Latorre Pastor, Guayente; Coblinski, Joao / NBSOIL consortium · Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/Agrisat/nbsoil-ssh-book/edit/main/ch09-data-integration.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/Agrisat/nbsoil-ssh-book/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p>Funded by the European Union (Horizon Europe)</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

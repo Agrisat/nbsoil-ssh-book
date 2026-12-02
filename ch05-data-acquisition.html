@@ -1,0 +1,1496 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>5&nbsp; Data acquisition – Soil Sensing Handbook (SSH)</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./ch06-data-processing.html" rel="next">
+<link href="./level2.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-1eeddd6943a27f2b5ce09a73e3daf8dc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./level2.html">Acquiring, processing and interpreting sensor data</a></li><li class="breadcrumb-item"><a href="./ch05-data-acquisition.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Data acquisition</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Soil Sensing Handbook (SSH)</a> 
+        <div class="sidebar-tools-main">
+    <a href="https://github.com/Agrisat/nbsoil-ssh-book" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Download" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Download"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="./Soil-Sensing-Handbook--SSH-.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Download ePub
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="./Soil-Sensing-Handbook--SSH-.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Download PDF
+            </a>
+          </li>
+      </ul>
+    </div>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Introduction to the course</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./about-handbook.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">About this handbook</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./level1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Fundamentals of sensing for soil health</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch01-principles-of-sensing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Principles of sensing</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch02-sources-of-data-platforms-an.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Sources of data: platforms and devices</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch03-sensor-characteristics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Sensor characteristics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch04-extractable-information-biop.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Extractable information: biophysical variables and products</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./level2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Acquiring, processing and interpreting sensor data</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch05-data-acquisition.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Data acquisition</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch06-data-processing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Data processing</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch07-data-interpretation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Data interpretation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch08-case-studies-for-soil-data-i.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Case studies for soil data interpretation</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./level3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Integrating, analysing and modelling soil data</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch09-data-integration.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Data integration</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch10-spatial-and-temporal-analysi.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Spatial and temporal analysis</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch11-modelling-and-digital-tools.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Modelling and digital tools</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch12-case-study-monitoring-land-d.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Case study: monitoring land degradation in a deforested area (Sentinel-2, QGIS and Google Earth Pro)</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Glossary</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-a-commercially-available-s.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Commercially available sensors for measuring the main soil properties</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-b-lidar-sensors-currently.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">LiDAR sensors currently available on the market</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-c-main-satellite-based-rea.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Main satellite-based ready-to-use products</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-d-leading-drone-mounted-mu.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">Leading drone-mounted multispectral sensors for soil monitoring</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-e-drones-available-on-the.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">E</span>&nbsp; <span class="chapter-title">Drones available on the market (RGB cameras)</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-f-commercial-examples-of-s.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">Commercial examples of SWIR cameras for UAVs</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-g-commercial-examples-of-t.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">G</span>&nbsp; <span class="chapter-title">Commercial examples of thermal infrared (TIR) sensors</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#planning-data-acquisition" id="toc-planning-data-acquisition" class="nav-link active" data-scroll-target="#planning-data-acquisition"><span class="header-section-number">5.1</span> Planning data acquisition</a></li>
+  <li><a href="#criteria-for-selecting-data-and-planning-surveys" id="toc-criteria-for-selecting-data-and-planning-surveys" class="nav-link" data-scroll-target="#criteria-for-selecting-data-and-planning-surveys"><span class="header-section-number">5.2</span> Criteria for selecting data and planning surveys</a></li>
+  <li><a href="#data-acquisition-with-drones-uavs" id="toc-data-acquisition-with-drones-uavs" class="nav-link" data-scroll-target="#data-acquisition-with-drones-uavs"><span class="header-section-number">5.3</span> Data acquisition with drones (UAVs)</a>
+  <ul class="collapse">
+  <li><a href="#key-rules-for-safe-and-legal-drone-operation" id="toc-key-rules-for-safe-and-legal-drone-operation" class="nav-link" data-scroll-target="#key-rules-for-safe-and-legal-drone-operation"><span class="header-section-number">5.3.1</span> Key rules for safe and legal drone operation</a></li>
+  <li><a href="#regulations-and-categories-of-drone-operations" id="toc-regulations-and-categories-of-drone-operations" class="nav-link" data-scroll-target="#regulations-and-categories-of-drone-operations"><span class="header-section-number">5.3.2</span> Regulations and categories of drone operations</a></li>
+  <li><a href="#choosing-the-right-drone-for-soil-analysis" id="toc-choosing-the-right-drone-for-soil-analysis" class="nav-link" data-scroll-target="#choosing-the-right-drone-for-soil-analysis"><span class="header-section-number">5.3.3</span> Choosing the right drone for soil analysis</a></li>
+  <li><a href="#pre-flight-checks" id="toc-pre-flight-checks" class="nav-link" data-scroll-target="#pre-flight-checks"><span class="header-section-number">5.3.4</span> Pre-flight checks</a></li>
+  <li><a href="#factors-to-consider-before-flying" id="toc-factors-to-consider-before-flying" class="nav-link" data-scroll-target="#factors-to-consider-before-flying"><span class="header-section-number">5.3.5</span> Factors to consider before flying</a></li>
+  <li><a href="#mission-planning" id="toc-mission-planning" class="nav-link" data-scroll-target="#mission-planning"><span class="header-section-number">5.3.6</span> Mission planning</a></li>
+  <li><a href="#field-data-collection" id="toc-field-data-collection" class="nav-link" data-scroll-target="#field-data-collection"><span class="header-section-number">5.3.7</span> Field data collection</a></li>
+  <li><a href="#ground-control-points" id="toc-ground-control-points" class="nav-link" data-scroll-target="#ground-control-points"><span class="header-section-number">5.3.8</span> Ground control points</a></li>
+  </ul></li>
+  <li><a href="#data-acquisition-with-satellites" id="toc-data-acquisition-with-satellites" class="nav-link" data-scroll-target="#data-acquisition-with-satellites"><span class="header-section-number">5.4</span> Data acquisition with satellites</a>
+  <ul class="collapse">
+  <li><a href="#introduction-to-satellite-earth-observation" id="toc-introduction-to-satellite-earth-observation" class="nav-link" data-scroll-target="#introduction-to-satellite-earth-observation"><span class="header-section-number">5.4.1</span> Introduction to satellite Earth observation</a></li>
+  <li><a href="#satellite-orbits" id="toc-satellite-orbits" class="nav-link" data-scroll-target="#satellite-orbits"><span class="header-section-number">5.4.2</span> Satellite orbits</a></li>
+  <li><a href="#satellite-data-acquisition" id="toc-satellite-data-acquisition" class="nav-link" data-scroll-target="#satellite-data-acquisition"><span class="header-section-number">5.4.3</span> Satellite data acquisition</a></li>
+  <li><a href="#the-copernicus-programme" id="toc-the-copernicus-programme" class="nav-link" data-scroll-target="#the-copernicus-programme"><span class="header-section-number">5.4.4</span> The Copernicus programme</a></li>
+  </ul></li>
+  <li><a href="#data-acquisition-with-soil-sensors" id="toc-data-acquisition-with-soil-sensors" class="nav-link" data-scroll-target="#data-acquisition-with-soil-sensors"><span class="header-section-number">5.5</span> Data acquisition with soil sensors</a>
+  <ul class="collapse">
+  <li><a href="#soil-sensor-installation-and-data-collection" id="toc-soil-sensor-installation-and-data-collection" class="nav-link" data-scroll-target="#soil-sensor-installation-and-data-collection"><span class="header-section-number">5.5.1</span> Soil sensor installation and data collection</a></li>
+  <li><a href="#methods-for-retrieving-soil-sensor-data" id="toc-methods-for-retrieving-soil-sensor-data" class="nav-link" data-scroll-target="#methods-for-retrieving-soil-sensor-data"><span class="header-section-number">5.5.2</span> Methods for retrieving soil sensor data</a></li>
+  <li><a href="#hands-on-practice-retrieving-data-from-a-zl6-datalogger" id="toc-hands-on-practice-retrieving-data-from-a-zl6-datalogger" class="nav-link" data-scroll-target="#hands-on-practice-retrieving-data-from-a-zl6-datalogger"><span class="header-section-number">5.5.3</span> Hands-on practice: retrieving data from a ZL6 datalogger</a></li>
+  </ul></li>
+  <li><a href="#data-acquisition-with-weather-stations" id="toc-data-acquisition-with-weather-stations" class="nav-link" data-scroll-target="#data-acquisition-with-weather-stations"><span class="header-section-number">5.6</span> Data acquisition with weather stations</a>
+  <ul class="collapse">
+  <li><a href="#installation-and-data-collection" id="toc-installation-and-data-collection" class="nav-link" data-scroll-target="#installation-and-data-collection"><span class="header-section-number">5.6.1</span> Installation and data collection</a></li>
+  <li><a href="#methods-for-retrieving-weather-station-data" id="toc-methods-for-retrieving-weather-station-data" class="nav-link" data-scroll-target="#methods-for-retrieving-weather-station-data"><span class="header-section-number">5.6.2</span> Methods for retrieving weather station data</a></li>
+  </ul></li>
+  <li><a href="#self-assessment-quiz" id="toc-self-assessment-quiz" class="nav-link" data-scroll-target="#self-assessment-quiz"><span class="header-section-number">5.7</span> Self-assessment quiz</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/Agrisat/nbsoil-ssh-book/edit/main/ch05-data-acquisition.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/Agrisat/nbsoil-ssh-book/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./level2.html">Acquiring, processing and interpreting sensor data</a></li><li class="breadcrumb-item"><a href="./ch05-data-acquisition.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Data acquisition</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Data acquisition</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="planning-data-acquisition" class="level2" data-number="5.1">
+<h2 data-number="5.1" class="anchored" data-anchor-id="planning-data-acquisition"><span class="header-section-number">5.1</span> Planning data acquisition</h2>
+<p>Data acquisition is a fundamental process in any soil monitoring project, serving as the backbone for informed decision-making, analysis, and long-term planning. It involves the systematic gathering of information from various sources—ground-based, airborne, satellite, or embedded soil sensors—with the aim of understanding the condition, behaviour, and evolution of natural resources like soil and vegetation.</p>
+<p>Effective data acquisition starts with clearly defining the objectives: What specific information is needed, and why? This clarity guides every subsequent decision, from the selection of data sources to the methods of collection and interpretation. Relevance is key—only data that directly supports the goals of the study should be collected. Just as important is quality: data must be accurate, reliable, and consistent. Coverage also plays a vital role; spatial and temporal gaps can weaken the study’s conclusions, so it's essential to ensure all necessary areas and time frames are included.</p>
+<p><img src="images/image65.jpeg" class="img-fluid" style="width:70.0%"></p>
+<p>Once objectives are set, the next step is choosing suitable sampling techniques. Depending on the study’s purpose, this could involve random, systematic, or stratified sampling methods. Determining how frequently samples should be taken is also crucial to capture meaningful changes over time. Beyond methodology, logistical elements such as organising personnel, equipment, and transportation must be factored in. Budget constraints often influence these decisions, so it’s important to balance cost with the value of the data collected.</p>
+<p>There are three main types of data acquisition technologies:</p>
+<ul>
+<li><p><strong>Ground-based systems</strong>: involve direct measurements using physical instruments or manual surveys. They offer high accuracy but may be limited in coverage and frequency.</p></li>
+<li><p><strong>Airborne systems</strong>: include drones and airplanes equipped with cameras and sensors to capture data over larger areas with flexibility and moderate resolution.</p></li>
+<li><p><strong>Satellite systems</strong>: provide consistent, large-scale data over time, ideal for tracking long-term trends, although they may lack the fine detail of ground or airborne systems.</p></li>
+</ul>
+<p>Selecting the right mix of these technologies depends on the project’s scope, objectives, budget, and the required spatial and temporal resolution.</p>
+<p>In summary, successful data acquisition for soil monitoring requires thoughtful planning, methodological rigor, and strategic use of technology. By aligning data sources with research goals and practical constraints, projects can generate meaningful insights to support sustainable environmental and agricultural management.</p>
+</section>
+<section id="criteria-for-selecting-data-and-planning-surveys" class="level2" data-number="5.2">
+<h2 data-number="5.2" class="anchored" data-anchor-id="criteria-for-selecting-data-and-planning-surveys"><span class="header-section-number">5.2</span> Criteria for selecting data and planning surveys</h2>
+<p>Information and communication technologies (ICT) allow technicians to develop operational tools that are also suitable for non-specialists and that are capable of:</p>
+<ul>
+<li><p>Performing complex analyses of agro-forestry and territorial data in a guided, simple and economical way.</p></li>
+<li><p>Supporting planning and design decisions of operations according to standardised, reproducible workflows.</p></li>
+<li><p>Promoting integration between technicians, sector operators, policy makers and the social community, while ensuring the transparency of the management operations of agro-forestry assets, on the basis of shared, standardised and highly accessible information platforms (e.g.&nbsp;Web-GIS and mobile applications).</p></li>
+</ul>
+<p>While aerial and satellite remote sensing allow continuous data acquisition over large territories, in-situ soil sensors strengthen the accuracy and relevance of the data. Ground-based sensors that monitor soil moisture, pH, temperature, electrical conductivity or nutrient levels provide real-time, local information that complements the spatially broader but temporally discrete data from airborne and spaceborne platforms.</p>
+<p>Thanks to the integration of medium- to low-cost sensors and platforms, applications for monitoring vegetated surfaces and underlying soil conditions have become more accessible. Aircrafts and drones equipped with spectral and photogrammetric sensors provide high-resolution data on vegetation structure and condition. Simultaneously, <strong>soil sensors enable continuous, on-site monitoring</strong>, facilitating site-specific management decisions and adaptive interventions.</p>
+<p>The current availability of freely accessible multispectral satellite data further enables integrated monitoring scenarios, wherein spectral, morphometric, and soil data converge to form a more comprehensive understanding of land and soil dynamics.</p>
+<p>With these premises, both remote and proximal sensing arrive at a new paradigm in the context of soil management. The synergy between spaceborne, airborne, and in-situ data sources contributes to a robust decision-support framework. In particular, soil sensors introduce an essential dimension for continuous monitoring and calibration of remote-sensing models, enhancing the reliability and resolution of derived management strategies.</p>
+<p>From the perspective of technicians and land managers, identifying the most suitable technical features for using sensing technologies —whether remote or ground-based— is a strategic priority. Although many processed remote sensing products are readily available, <strong>integrating them with real-time data from field-based soil sensors allows for a more nuanced and responsive approach</strong> to soil and vegetation management.</p>
+<p>It is essential to understand the difference between raw data, pre-processed data and ready-to-use products. Raw data require radiometric and geometric calibration, which is usually carried out by specialists. Pre-processed images (e.g.&nbsp;Sentinel-2 Level-2A surface reflectance) and remote-sensing-derived products such as NDVI, leaf area index or soil moisture maps are far more accessible to non-expert users.</p>
+<p>In this extended monitoring ecosystem, <strong>soil sensors play a key role in validating and fine-tuning satellite or aerial interpretations</strong>. For example, a spike in NDVI may indicate healthy vegetation, but without soil moisture or nutrient data, its sustainability cannot be confirmed. Thus, real-time sensor networks enhance the analytical depth of remote observations and support precision agriculture and sustainable forestry practices.</p>
+<p>Finally, when selecting remotely sensed imagery or planning airborne surveys, users must consider phenological stages, weather conditions, and the temporal dynamics of the target area. Similarly, deploying soil sensors requires careful calibration, correct spatial distribution, and ongoing maintenance to ensure data consistency.</p>
+<p><img src="images/image66.jpeg" class="img-fluid" style="width:35.0%"></p>
+</section>
+<section id="data-acquisition-with-drones-uavs" class="level2" data-number="5.3">
+<h2 data-number="5.3" class="anchored" data-anchor-id="data-acquisition-with-drones-uavs"><span class="header-section-number">5.3</span> Data acquisition with drones (UAVs)</h2>
+<p>The use of drones, or Unmanned Aerial Vehicles (UAVs), has transformed the way we monitor and manage agriculture and the environment. These devices allow for precise mapping of large areas for tasks such as soil erosion management, pest and weed monitoring, vegetation mapping, and irrigation control. Maps created by drones make it possible to monitor the health of plants and animals, helping to identify changes or threats before they become major issues. Furthermore, UAVs can detect soil and irrigation problems before they have a critical impact on agriculture and wildlife.</p>
+<p>While detailed soil analysis still requires actual soil sampling, drones equipped with multispectral and RGB sensors can identify critical areas of concern. This helps to analyse mineral levels, detect topsoil degradation, and spot topographical changes before they cause irreversible damage. Additionally, drones can be paired with soil sensors to directly measure soil properties like moisture content, temperature, and pH. This combined approach allows for more detailed and accurate monitoring, making it easier to detect issues such as soil compaction or nutrient imbalances before they negatively affect crop yields.</p>
+<p>When flying a drone, it’s important to remember that there are many formalities to follow before taking off. These include requirements for the pilot/operator as well as technical specifications for the drone system. In this section, we will focus on how to capture aerial photography using UAVs in the European Union. The rules and regulations for drone operations in Europe are set by EASA (European Union Aviation Safety Agency).</p>
+<div id="fig-infographic-on-the-european-ru" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-infographic-on-the-european-ru-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/image67.png" class="img-fluid figure-img" style="width:80.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-infographic-on-the-european-ru-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5.1: Infographic on the European rules for drones. Source: https://www.easa.europa.eu/en/document-library/general-publications/infographics-drones.
+</figcaption>
+</figure>
+</div>
+<section id="key-rules-for-safe-and-legal-drone-operation" class="level3" data-number="5.3.1">
+<h3 data-number="5.3.1" class="anchored" data-anchor-id="key-rules-for-safe-and-legal-drone-operation"><span class="header-section-number">5.3.1</span> Key rules for safe and legal drone operation</h3>
+<p>Operating a drone involves following certain safety rules. Here are the most important things you need to know:</p>
+<ol type="1">
+<li><p>You are responsible for each flight – follow the rules and the drone’s instruction manual.</p></li>
+<li><p>Register as a drone operator.</p></li>
+<li><p>Complete the online training and tests.</p></li>
+<li><p>Always keep your drone in sight.</p></li>
+<li><p>Do not fly higher than 120 m above the ground.</p></li>
+<li><p>Keep the proper distance from people and properties.</p></li>
+<li><p>Stay away from airfields, airports, and aircraft.</p></li>
+<li><p>Check where you are allowed to fly.</p></li>
+<li><p>Know how to operate your drone.</p></li>
+<li><p>Prepare your drone before each flight.</p></li>
+<li><p>Respect people's privacy.</p></li>
+</ol>
+</section>
+<section id="regulations-and-categories-of-drone-operations" class="level3" data-number="5.3.2">
+<h3 data-number="5.3.2" class="anchored" data-anchor-id="regulations-and-categories-of-drone-operations"><span class="header-section-number">5.3.2</span> Regulations and categories of drone operations</h3>
+<p>Regulations (EU) 2019/947 and 2019/945, applicable since 31 December 2020, govern drone operations in all EU Member States and in the other EASA member countries (Norway, Iceland, Liechtenstein and Switzerland). They classify operations into three categories according to risk: open, specific and certified. This section focuses on the open category, which covers most general drone use in agriculture and environmental monitoring. Always check the current national implementation and any updates published by EASA before flying.</p>
+<div id="fig-categories-of-operations-and-d" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-categories-of-operations-and-d-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/image68.png" class="img-fluid figure-img" style="width:85.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-categories-of-operations-and-d-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5.2: Categories of operations and drone classes. Source: https://www.easa.europa.eu/en/document-library/general-publications/infographics-drones.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="choosing-the-right-drone-for-soil-analysis" class="level3" data-number="5.3.3">
+<h3 data-number="5.3.3" class="anchored" data-anchor-id="choosing-the-right-drone-for-soil-analysis"><span class="header-section-number">5.3.3</span> Choosing the right drone for soil analysis</h3>
+<p>Remote sensing and optical sensors such as RGB, multispectral, SWIR and thermal cameras and LiDAR play a crucial role in soil monitoring for precision agriculture and environmental protection (see Chapter 4). Each tool has advantages and disadvantages, so all aspects should be considered carefully before use to ensure that the task is carried out effectively in terms of quality, time and cost.</p>
+<p>Once you have defined your task and needs, the next step is selecting the right drone. Here are the main factors to consider when making your choice:</p>
+<ol type="1">
+<li><p><strong>Mapping Area Size</strong> – If your area is large or remote, look for drones with longer flight times. A drone with greater endurance allows you to cover more ground without having to return frequently to base.</p></li>
+<li><p>Payload capacity – the drone's ability to carry different sensors. Make sure the drone can carry the camera or sensor you need and that sensors are easy to swap if necessary.</p></li>
+<li><p><strong>Drone Software</strong> – Modern drones are equipped with advanced software that handles flight planning, GPS navigation, and even autonomous flight, reducing the complexity for users.</p></li>
+</ol>
+<p>💡 Always read the user manual before using the drone.</p>
+</section>
+<section id="pre-flight-checks" class="level3" data-number="5.3.4">
+<h3 data-number="5.3.4" class="anchored" data-anchor-id="pre-flight-checks"><span class="header-section-number">5.3.4</span> Pre-flight checks</h3>
+<p>Before every flight, you need to perform a series of checks to ensure the drone is ready:</p>
+<ol type="1">
+<li><p><strong>Inspect the UAV</strong> – Check the overall condition of the drone, including the payload and gimbal.</p></li>
+<li><p><strong>Motors and Propellers</strong> – Ensure the motors and propellers are in good condition and securely fastened.</p></li>
+<li><p><strong>Controller and Battery</strong> – Check the condition of the controller and the battery levels.</p></li>
+<li><p><strong>Flight Permissions</strong> – Verify the airspace permissions for the area. Each country has its own way of checking airspace; before the flight, the pilot should check the NOTAM/AUP/UUP, notifications provided by aviation authorities to inform pilots about the operation of aircraft in specific areas or airspace.</p></li>
+<li><p><strong>Weather Conditions</strong> – Ensure the weather is suitable for flying. Cloud cover, rain, fog, or strong winds can interfere with drone imaging or even lead to mission cancellation.</p></li>
+<li><p><strong>Memory and Storage</strong> – Check that the drone has enough storage space for the data it will collect.</p></li>
+<li><p><strong>Calibration</strong> – If using a multispectral camera, ensure that the calibration panel is ready.</p></li>
+</ol>
+</section>
+<section id="factors-to-consider-before-flying" class="level3" data-number="5.3.5">
+<h3 data-number="5.3.5" class="anchored" data-anchor-id="factors-to-consider-before-flying"><span class="header-section-number">5.3.5</span> Factors to consider before flying</h3>
+<p>Once you've chosen the right <strong>sensor</strong> (camera or other type of sensor) based on your project needs, the next step is to plan the <strong>flight</strong>. The way you fly—altitude, direction, speed, and how much images overlap—<strong>directly affects the quality and accuracy of your data</strong>.</p>
+<p>Let’s break it down into simple concepts.</p>
+<p><strong>Resolution of the acquired data</strong></p>
+<p>When we capture aerial images to study the soil, they are usually in a <strong>raster format</strong>, meaning a grid made up of pixels. Each pixel represents a small area on the ground, and the size of that area is called the <strong>spatial resolution</strong> or <strong>GSD (Ground Sample Distance)</strong>. It can be calculated according to the following formula:</p>
+<p><img src="images/image69.png" class="img-fluid" style="width:15.0%"></p>
+<ul>
+<li><p>H: flight altitude.</p></li>
+<li><p>f: focal length of the camera.</p></li>
+<li><p>P: physical size of the pixel on the sensor.</p></li>
+</ul>
+<p>The GSD depends then on the height of the drone or aircraft during flight, and on the type of camera (its lens and pixel size).</p>
+<p><strong>The smaller the GSD, the more ground detail we can see in the image.</strong></p>
+<p>For example:</p>
+<ul>
+<li><p>For plant-level observations (individual plants, weeds, early stress), a GSD of 1–5 cm is recommended; for field-scale crop mapping and 3D terrain models, 5–20 cm is usually sufficient.</p></li>
+<li><p>For forest areas, a GSD of 20–50 cm is often enough.</p></li>
+<li><p>Some sensors (e.g.&nbsp;thermal or hyperspectral cameras) are usually flown with a larger GSD to increase the signal-to-noise ratio.</p></li>
+</ul>
+<p>There are also other important types of resolution:</p>
+<ul>
+<li><p><strong>Spectral resolution</strong> refers to the range of wavelengths (or "colours") a sensor can capture.</p>
+<ul>
+<li><p>RGB cameras capture only 3 bands: red, green, and blue. These are used to produce true-colour images.</p></li>
+<li><p>Thermal cameras capture a single band in the thermal infrared range, which shows temperature differences.</p></li>
+<li><p>Multispectral and hyperspectral sensors capture many bands and can be used to identify and analyse vegetation types and conditions.</p></li>
+</ul></li>
+<li><p><strong>Temporal resolution</strong> refers to how often images of the same area can be taken.</p>
+<ul>
+<li><p>Satellites provide regular, systematic revisits of the same area (every few days), although clouds can reduce the number of usable optical images.</p></li>
+<li><p>Drones and aircraft can be flown on demand, but in practice repeat surveys are less frequent because flights depend on weather, cost and logistics.</p></li>
+</ul></li>
+</ul>
+<p><strong>3D precision</strong></p>
+<p>When a set of aerial images is captured, it must be processed to extract useful information for soil and vegetation analysis. This is done using digital photogrammetry, which creates 3D models from overlapping images.</p>
+<p>The 3D precision—how accurate the height and position measurements are—depends on:</p>
+<ul>
+<li><p>The flight altitude.</p></li>
+<li><p>The flight plan (especially the spacing between images).</p></li>
+<li><p>The camera’s technical specifications (focal length and pixel size).</p></li>
+</ul>
+<p>Usually, the <strong>vertical precision</strong> (height accuracy) is the most limited. This can be estimated before the flight to make sure the results will meet the needs of your project.</p>
+<p>For example:</p>
+<ul>
+<li><p>In agroforestry, your maps should be accurate enough to match the scale of existing maps.</p></li>
+<li><p>The height precision must be good enough to correctly describe the shape and size of crops or trees.</p></li>
+</ul>
+<p><strong>Image overlap</strong></p>
+<p>To cover the entire area, the aircraft must fly in parallel lines, like mowing a lawn. The distance between these lines depends on the size of each image and the required lateral overlap. To create good quality 3D models and avoid "holes" in the data, each image must overlap with the next ones:</p>
+<ul>
+<li><p><strong>Frontal overlap</strong> = how much each photo overlaps with the next one in the flight direction.</p></li>
+<li><p><strong>Side overlap</strong> = how much each row of photos overlaps with the next row, sideways.</p></li>
+</ul>
+<div id="fig-image-overlap-during-a-drone-f" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-image-overlap-during-a-drone-f-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/image70.png" class="img-fluid figure-img" style="width:90.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-image-overlap-during-a-drone-f-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5.3: Image overlap during a drone flight. source: https://www.aerotas.com/overlap-flight-pattern.
+</figcaption>
+</figure>
+</div>
+<p>This ensures a complete coverage, better 3D reconstruction, and fewer errors during processing.</p>
+<p><strong>Speed and timing</strong></p>
+<p>The drone or aircraft must take photos at regular intervals, based on:</p>
+<ul>
+<li><p>The <strong>distance between two photos</strong> (called the <em>baseline</em>).</p></li>
+<li><p>The <strong>speed of the aircraft.</strong></p></li>
+</ul>
+<p>From these, the shutter interval (the time between two consecutive photos) is calculated.</p>
+<p>🟡 Important: the shutter interval must not be shorter than the minimum interval the camera can handle (typically 1–3 s for mapping cameras). If the computed interval is too short, the camera will not have time to take the next photo: reduce the flight speed (or fly higher, if a coarser GSD is acceptable).</p>
+</section>
+<section id="mission-planning" class="level3" data-number="5.3.6">
+<h3 data-number="5.3.6" class="anchored" data-anchor-id="mission-planning"><span class="header-section-number">5.3.6</span> Mission planning</h3>
+<p>When planning a drone flight for mapping, it’s crucial to consider the following factors:</p>
+<ol type="1">
+<li><p><strong>Flight Altitude</strong> – The lower you fly, the more accurate the images. Ensure the altitude is consistent across the entire mission.</p></li>
+<li><p>Flight speed – the drone must fly at a speed that allows the camera to capture every image. The maximum speed is v = B / tₛ, where B is the baseline (the distance between consecutive photo centres, B = (1 − frontal overlap) × along-track image footprint) and tₛ is the minimum shutter interval of the camera.</p></li>
+<li><p><strong>Flight path</strong> – To create an orthoimage or scan a large area, the drone needs to follow a specific flight path.</p>
+<ol type="a">
+<li><p><strong>Side overlap</strong>: for regular photos, it should be at least 70-80%, and for LiDAR data, it should be around 30-40%.</p></li>
+<li><p><strong>Frontal overlap</strong>: for the best results, it should be at least 80%.</p></li>
+</ol></li>
+<li><p>Ground sampling distance (GSD) – check the GSD before the mission; otherwise you risk collecting inaccurate data or a map that is not useful. Free online calculators can be used to check the expected accuracy before the mission.</p></li>
+</ol>
+<div id="fig-low-versus-high-gsd-source-htt" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-low-versus-high-gsd-source-htt-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/image71.jpg" class="img-fluid figure-img" style="width:70.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-low-versus-high-gsd-source-htt-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5.4: Low versus high GSD. Source: https://www.hammermissions.com/post/ground-sampling-distance-gsd.
+</figcaption>
+</figure>
+</div>
+<ol start="5" type="1">
+<li><strong>Geotagging</strong> – Using RTK (Real Time Kinematic) geotagging ensures that each image captured by the drone is assigned precise geographic coordinates, typically with accuracy down to a few centimetres. This allows the images to be aligned with the correct coordinate system, making it easier to compare data from other sources. RTK geotagging provides high-quality, accurate results, and some UAV manufacturers offer this service, ensuring that the images are ready for precise analysis and mapping.</li>
+</ol>
+<p>💡 <strong>Practical Tip</strong>: you can use <strong>mission planning software</strong> (like <a href="https://ardupilot.org/planner/">Mission Planner</a>). These tools are especially helpful if the terrain is uneven, or if your sensor has limitations (e.g.&nbsp;big pixels or a narrow lens).</p>
+</section>
+<section id="field-data-collection" class="level3" data-number="5.3.7">
+<h3 data-number="5.3.7" class="anchored" data-anchor-id="field-data-collection"><span class="header-section-number">5.3.7</span> Field data collection</h3>
+<p>Most drone manufacturers offer dedicated mission-planning software, but not all systems include it, so this should be checked before choosing a UAV system.</p>
+<div id="fig-how-aerial-data-collection-wor" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-how-aerial-data-collection-wor-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/image72.png" class="img-fluid figure-img" style="width:95.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-how-aerial-data-collection-wor-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5.5: How aerial data collection works. Source: https://www.landpoint.net/services/aerial-data-collection-uav-uas-drones/.
+</figcaption>
+</figure>
+</div>
+<p>This section uses the flight app of DJI, one of the most widespread drone manufacturers, to illustrate the procedure (menu names may differ between apps and versions):</p>
+<ul>
+<li><p>From the main menu choose Flight Route.</p></li>
+<li><p>Click “Create a Route” or import prepared KMZ file.</p></li>
+<li><p>Choose Route type (usually Mapping will be the best choice).</p></li>
+</ul>
+<p><img src="images/image73.png" class="img-fluid" style="width:60.0%"></p>
+<ul>
+<li>Tap the screen to define the target area.</li>
+</ul>
+<p><img src="images/image74.png" class="img-fluid" style="width:65.0%"></p>
+<ul>
+<li><p>Select area to map, put the name of the job, Select Camera, and flight route altitude.</p></li>
+<li><p>The terrain-follow option allows the UAV to follow the terrain. Two options are available: Real-Time Follow and DSM (Digital Surface Model) Follow.</p></li>
+<li><p>Set the take-off speed (maximum 15 m/s) and the speed when performing the flight route (remember that the flight speed should depend on the flight altitude and the shutter camera speed), Course Angle – by default course angle will be calculated for the shortest mission time. You can adjust the angle manually if needed.</p></li>
+<li><p>Elevation optimisation – if set on, the aircraft will take an extra group of photos to optimise the elevation data.</p></li>
+</ul>
+<p><img src="images/image75.png" class="img-fluid" style="width:65.0%"></p>
+<ul>
+<li><p>Upon Completion - defines the action, after the mission is completed. Choose Return To Home.</p></li>
+<li><p>Go to Advanced Settings, this is one of the most important parts of the procedure. In this place we will set up the Overlap, it refers to the degree to which successive aerial images overlap each other. A high degree of overlap ensures greater accuracy and quality of data, which is crucial in the process of creating maps and terrain models. The overlapping of images allows for better triangulation of key points and enhances the accuracy of resulting 3D maps. However, increasing the coverage (especially side overlap ratio) reduces the distance between flight lines, thereby increasing the number of flight lines, which significantly extends the flight time. For the best result use recommended settings:</p>
+<ul>
+<li><p>Side Overlap Ratio &gt; 70 %</p></li>
+<li><p>Frontal Overlap Ratio &gt; 80 %</p></li>
+</ul></li>
+</ul>
+<p><img src="images/image76.png" class="img-fluid" style="width:70.0%"></p>
+<ul>
+<li><p>Photo mode – the best results are obtained with Distance Interval Shot.</p></li>
+<li><p>After setting all parameters, tap the save icon to save the mission.</p></li>
+<li><p>Perform the mission by pressing this button.</p></li>
+<li><p>During the mission pay attention to battery life, RTK (Real Time Kinematic) status, Image Exposure and microSD card storage, obstacle avoidance and the mission progress.</p></li>
+<li><p>After the mission is finished land the aircraft, check and transfer data to a computer.</p></li>
+</ul>
+</section>
+<section id="ground-control-points" class="level3" data-number="5.3.8">
+<h3 data-number="5.3.8" class="anchored" data-anchor-id="ground-control-points"><span class="header-section-number">5.3.8</span> Ground control points</h3>
+<p>Before the flight, you can mark and measure several ground control points for data accuracy. Control points in photogrammetry are physical markers or features with precisely known geographic coordinates. These points serve as reference points for accurately aligning and orienting images during the photogrammetric process. They are typically established using highly accurate surveying techniques such as GNSS (Global Navigation Satellite System) or TS (Total Station). They are strategically positioned across the area of interest to ensure proper georeferencing and spatial accuracy in the resulting products.</p>
+<div id="fig-example-of-the-location-of-gro" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-example-of-the-location-of-gro-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/image77.png" class="img-fluid figure-img" style="width:50.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-example-of-the-location-of-gro-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5.6: Example of the location of ground control points (GCPs). Source: Łukasiewicz – Institute of Aviation.
+</figcaption>
+</figure>
+</div>
+<div id="fig-examples-of-ground-control-poi" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-examples-of-ground-control-poi-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/image78.png" class="img-fluid figure-img" style="width:45.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-examples-of-ground-control-poi-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5.7: Examples of ground control point markers. Source: Łukasiewicz – Institute of Aviation.
+</figcaption>
+</figure>
+</div>
+</section>
+</section>
+<section id="data-acquisition-with-satellites" class="level2" data-number="5.4">
+<h2 data-number="5.4" class="anchored" data-anchor-id="data-acquisition-with-satellites"><span class="header-section-number">5.4</span> Data acquisition with satellites</h2>
+<section id="introduction-to-satellite-earth-observation" class="level3" data-number="5.4.1">
+<h3 data-number="5.4.1" class="anchored" data-anchor-id="introduction-to-satellite-earth-observation"><span class="header-section-number">5.4.1</span> Introduction to satellite Earth observation</h3>
+<p>The objective of satellite remote sensing is Earth observation (EO), i.e.&nbsp;observing objects on the Earth's surface. Satellites acquire georeferenced data by scanning the Earth's surface as they orbit the planet.</p>
+<div id="fig-satellite-acquiring-georeferen" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-satellite-acquiring-georeferen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/image79.png" class="img-fluid figure-img" style="width:40.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-satellite-acquiring-georeferen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5.8: Satellite acquiring georeferenced data from the Earth's surface along its orbit.
+</figcaption>
+</figure>
+</div>
+<p>The scanning technique used by satellites is similar to that used by aircraft or drones but differs in that satellites scan the Earth's surface from space, in specific orbits.</p>
+<div id="fig-several-earth-observation-sate" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-several-earth-observation-sate-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/image80.png" class="img-fluid figure-img" style="width:40.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-several-earth-observation-sate-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5.9: Several Earth observation satellites acquiring data, each following a specific orbit.
+</figcaption>
+</figure>
+</div>
+<p>For the satellite data acquisition, satellites transport sensors capable of measuring the amount of electromagnetic radiation reflected or emitted by small areas of the Earth's surface (pixels) using active or passive methods, as seen in Level 1. The mosaic composition of these pixels forms what is known as a digital image. These digital images provide a constant and repeated overview of large geographical areas, which is useful for the continuous monitoring of large areas in space and time.</p>
+<p>The interest in satellite information is growing because products that are already available and free of charge are becoming increasingly common. In recent years, satellites have been launched for various purposes, including communications, Earth observation, navigation and astronomy. Some examples are:</p>
+<ul>
+<li><p>Earth observation satellites: Landsat, SPOT, ERS, Envisat, RESURS and the Copernicus Sentinels.</p></li>
+<li><p>ESA Earth Explorer missions: research satellites of ESA's FutureEO programme, such as GOCE, SMOS and CryoSat-2.</p></li>
+<li><p>High-resolution commercial optical satellites, such as IKONOS, QuickBird, WorldView or Pléiades, which differ mainly in spatial resolution (from about 0.3 m to a few metres), revisit capability and price; their images generally have to be purchased.</p></li>
+</ul>
+<p>By contrast, Sentinel-2 data are free. Sentinel-2 images have a pixel size of 10 m × 10 m in the visible and near-infrared bands, which allows the analysis of within-field variability in fields larger than about 0.5 ha, with a revisit frequency of five days that is suitable for agricultural applications.</p>
+<p>The number and type of bands on a satellite are designed to represent the spectral signature of objects on the Earth's surface. For instance, each Sentinel-2 satellite carries a MultiSpectral Instrument (MSI) that records 13 spectral bands in the visible, near-infrared and short-wave infrared ranges. The red-edge bands, for example, are sensitive to chlorophyll content and photosynthetic activity. These bands support land cover classification, change detection, atmospheric correction and cloud and snow discrimination, with applications in land use planning, forest and vegetation monitoring, crop monitoring and the management of natural resources such as carbon and water. Sentinel-2 data are freely available to all users under the Copernicus open data policy and can be accessed through the Copernicus Data Space Ecosystem (https://dataspace.copernicus.eu), including its Copernicus Browser, or through cloud platforms such as Google Earth Engine.</p>
+<p>A digital image is a matrix or grid in which each square, or pixel, records a number that corresponds to the amount of electromagnetic radiation received by the sensor. These numbers are commonly referred to as digital numbers (DN) and are transferred to the corresponding pixel, which is georeferenced with its coordinates (x, y). The size of the pixels, i.e.&nbsp;the spatial resolution of the satellite image, depends on the sensitivity of the sensors, the satellite's distance from the Earth's surface, and the field of view.</p>
+<p>The sensor data is sent to ground centres in raw format, where it is processed, stored and distributed. The most common distribution format for satellite images is raster, which is widely used in Geographic Information Systems. Image processing is necessary for proper manipulation and interpretation. This process requires georeferencing of the information and light correction, depending on the type of sensor, orbital altitude, and position of the sensor relative to the Earth's surface. Depending on the level of processing, for example, progressively more processed Copernicus products are obtained, from unprocessed raw data (Level 0) through radiometrically and geometrically corrected data (Level 1) to data corrected for atmospheric effects (Level 2); see Chapter 6.</p>
+<p>Finally, manipulation and interpretation must be performed in accordance with the objective of the geospatial analysis. For example, a map can illustrate the distribution of a single aspect, such as temperature or photosynthetic activity, in the space using a single band; in this case, the design of the colour legend is crucial (see Chapter 7). A detailed representation allows fine distinctions between cells to be perceived, whereas detail is lost if values are grouped into too few classes. Furthermore, multiple bands can be used in a false colour composition, or the map can be manipulated by adding, subtracting, multiplying or dividing other maps or data sources. The map can also be interpreted by analysing the numerical values using simple geospatial analysis techniques, such as histograms.</p>
+<p>Before continuing, let us take a brief look at the history of satellite data acquisition.</p>
+<p>During the First World War, the precursors of modern remote sensing systems were developed, and aerial photography played a crucial role in this. Reconnaissance aircrafts equipped with conventional cameras flew over enemy territory to observe troop movements. Examining these photographs made it possible to determine the position and strength of enemy forces.</p>
+<p>This technique was developed even further during World War II. As part of the preparations for the Normandy landings (D-Day), aerial photographs were used to map the coastal conditions in order to identify the most suitable landing sites. By measuring the waves near the coast, it was possible to determine the wavelength and thus calculate the water depths. In addition, infrared film was used to identify green vegetation and distinguish it from camouflage nets.</p>
+<p>The 1960s saw the development of film sensitive to different wavelengths, which could be used to map different types of vegetation, for example. At the same time, mapping experiments were carried out using airborne radar systems. In 1960, TIROS 1, the first meteorological satellite, was launched into orbit. This satellite provided the US Weather Bureau with daily images of cloud formations and was a milestone in weather forecasting.</p>
+<p>Following the launch of Landsat 1 (originally named ERTS-1) in 1972, the first satellite of the Landsat programme, non-photographic remote sensing advanced rapidly. Landsat 1 carried a new type of sensor, the Multispectral Scanner (MSS), a considerable advance that led to major developments in digital image processing.</p>
+<p>Another milestone was the launch of the Copernicus Sentinel-2 mission in 2015. With its wide coverage and five-day revisit, Sentinel-2 provides continuity with, and extends the capabilities of, the French SPOT and US Landsat missions.</p>
+</section>
+<section id="satellite-orbits" class="level3" data-number="5.4.2">
+<h3 data-number="5.4.2" class="anchored" data-anchor-id="satellite-orbits"><span class="header-section-number">5.4.2</span> Satellite orbits</h3>
+<p>Sensors mounted on satellites collect georeferenced data from the Earth's surface by scanning Earth from space as they move around it on specific orbits.</p>
+<p>An orbit is defined as the path travelled by an object in space due to the gravitational pull of another object, in this case, the Earth. The orbital height is the distance between the satellite and the Earth. For applications that require high-resolution images of a specific area, such as monitoring a lake or vegetation density, a high-resolution sensor must be used. Typically, this type of sensor captures a narrow strip and is located on a low Earth orbit (LEO) satellite, typically between about 450 km and 800 km above the Earth, as in the case of QuickBird (about 450 km) or Sentinel-2 (786 km).</p>
+<div id="fig-illustration-of-different-sate" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-illustration-of-different-sate-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/image81.png" class="img-fluid figure-img" style="width:60.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-illustration-of-different-sate-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5.10: Illustration of different satellite orbits around Earth — including Low Earth Orbit (LEO), Medium Earth Orbit (MEO), Geostationary Earth Orbit (GEO), and Earth Observation (EO) satellites — each positioned at varying altitudes for specific applications.
+</figcaption>
+</figure>
+</div>
+<p>A satellite stays in orbit because its high horizontal speed balances the Earth's gravitational pull: it is continuously 'falling' around the Earth. Because there is almost no air resistance at these altitudes, its speed remains nearly constant. The lower the orbit, the stronger the gravitational pull and the faster the satellite must travel: a satellite at about 800 km moves at roughly 27,000 km/h and completes an orbit in about 100 minutes.</p>
+<p>The orbital period, together with the swath width of the sensor and the orbit design, determines how often the satellite passes over the same area, i.e.&nbsp;its revisit time or temporal resolution. A sun-synchronous satellite completes about 14 orbits a day, but because the Earth rotates beneath it, each orbit observes a different strip; the satellite returns to exactly the same ground track only after a complete repeat cycle. For example, each Sentinel-2 satellite has a revisit time of 10 days at the equator; with two satellites in the same orbit, 180° apart, the revisit improves to 5 days, and even more often at higher latitudes, where adjacent swaths overlap.</p>
+<p><strong>Low Earth orbits (LEO)</strong></p>
+<p>The low Earth orbit (LEO) is circular (or elliptical) and is located at an altitude of between 200 km and 2,000 km. The orbital period varies between 88 minutes and 127 minutes. Satellites in this orbit travel at around 27,000 km/h and make between 12 and 16 revolutions around the Earth per day. However, due to their proximity to Earth, their coverage area is smaller than that of other types of satellites. Constellations of LEO satellites are often launched in groups to form a network surrounding the Earth. In this way, they can cover large areas simultaneously by working together. This orbit is used by most Earth observation satellites (including Sentinel-1, -2 and -3), the International Space Station and the Hubble Space Telescope.</p>
+<p>Two special cases of this type of orbit are the polar orbit and the sun-synchronous orbit. In a polar orbit, satellites pass approximately over the poles; its inclination (the angle between the orbital plane and the equator) is close to 90°. This allows the satellite eventually to pass over nearly every point on Earth, which makes it ideal for global observation. The sun-synchronous orbit (SSO) is a near-polar orbit (inclination of about 98°), usually at 600–800 km, whose orbital plane keeps the same orientation with respect to the Sun throughout the year.</p>
+<div id="fig-satellite-in-a-sun-synchronous" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-satellite-in-a-sun-synchronous-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/image82.png" class="img-fluid figure-img" style="width:80.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-satellite-in-a-sun-synchronous-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5.11: Satellite in a Sun Synchronous Orbit (SSO), illustrating its consistent Sun-Earth alignment and near-polar trajectory at an altitude between 600 km and 800 km.
+</figcaption>
+</figure>
+</div>
+<p>The orbital inclination and altitude of these spacecraft are calibrated so that they always cross a given location at the same local solar time. This ensures that the lighting conditions for obtaining images are constant, making these satellites the ideal choice among all types of passive satellites for Earth observation and environmental monitoring.</p>
+<p>This also means that historical and current images from SSO satellites are very well suited for detecting changes such as crop growth dynamics, deforestation, forest fire prevention and monitoring, flooding and changes in the coastline.</p>
+<p>Passive optical sensors, commonly flown on sun-synchronous satellites, depend on sunlight. To compare images recorded over a period, measurements should be taken at the same local solar time so that illumination conditions are as similar as possible. The sun-synchronous orbit ensures this: the satellite always crosses a given latitude at the same local time (e.g.&nbsp;10:30 for Sentinel-2). The Sun's elevation still changes with the seasons, so seasonal differences in illumination and shadows remain; they must be taken into account, for example by comparing images from the same season or by applying corrections.</p>
+<p><strong>Other orbits</strong></p>
+<p>Medium Earth orbits (MEO) lie between about 2,000 km and 35,786 km and are mainly used by navigation satellites such as GPS, Galileo and GLONASS. Geostationary orbits (GEO) lie at 35,786 km above the equator.</p>
+<p>Satellites in geostationary orbit appear motionless from the Earth because their orbital period equals the Earth's rotation period (23 h 56 min 4 s, the sidereal day). They therefore view the same region permanently and can record images at very short intervals, which is particularly important for weather observation (e.g.&nbsp;the Meteosat satellites), although their spatial resolution is coarse because of the large distance.</p>
+</section>
+<section id="satellite-data-acquisition" class="level3" data-number="5.4.3">
+<h3 data-number="5.4.3" class="anchored" data-anchor-id="satellite-data-acquisition"><span class="header-section-number">5.4.3</span> Satellite data acquisition</h3>
+<p>Earth observation satellites vary depending on the type of orbit they follow, the payload they carry, and, in terms of remote sensing instruments, the spatial resolution, spectral characteristics, and swath width of the sensors.</p>
+<p>The type of orbit determines the spatial and temporal resolution of the images generated. Therefore, when choosing the type of orbit, all these parameters are defined at the beginning of the mission, considering its purpose, the data to be obtained and the services to be offered. Likewise, the objectives of monitoring missions determine the type of sensors used.</p>
+<p>In this section, we will explore how the chosen orbit impacts image acquisition and determines the data processing required, with a special focus on the Copernicus Sentinel-2 mission, the most widely used for vegetation monitoring.</p>
+</section>
+<section id="the-copernicus-programme" class="level3" data-number="5.4.4">
+<h3 data-number="5.4.4" class="anchored" data-anchor-id="the-copernicus-programme"><span class="header-section-number">5.4.4</span> The Copernicus programme</h3>
+<p>This section focuses on the European Union's Copernicus programme, whose space component is coordinated by the European Space Agency (ESA), because of its high value for environmental observation in Europe and worldwide.</p>
+<p>The Copernicus programme was specifically designed to provide global data in near real time, which would also be applicable to local and regional needs, allowing us to better understand our planet and sustainably manage the environment in which we live.</p>
+<p>Copernicus operates its own satellites, the Sentinels, organised into families (Sentinel-1 to Sentinel-6) according to their mission objectives and instruments. Each family consists of one or more satellites working together, and they are complemented by contributing missions, i.e.&nbsp;other commercial or public satellites whose data are made available to Copernicus. The families most relevant to soil monitoring are:</p>
+<ul>
+<li><p>Sentinel-1: C-band synthetic aperture radar (SAR) imaging, day and night and in all weather conditions.</p></li>
+<li><p>Sentinel-2: high-resolution multispectral optical imaging of land surfaces.</p></li>
+<li><p>Sentinel-3: medium-resolution optical and thermal imaging and altimetry of land and ocean surfaces (e.g.&nbsp;land surface temperature).</p></li>
+<li><p>Sentinel-4 and Sentinel-5: atmospheric composition monitoring from geostationary and polar orbits, respectively (Sentinel-5P has been in orbit since 2017). Technical documentation for all missions is available on the Copernicus SentiWiki (https://sentiwiki.copernicus.eu).</p></li>
+</ul>
+<p>The programme became operational in 2014 with the launch of Sentinel-1A and is continuously being renewed and expanded: Sentinel-1C (2024) and Sentinel-1D (2025) ensure the continuity of the radar mission, and several new expansion missions are in preparation.</p>
+<p>Sentinel-2 provides systematic global coverage of land surfaces. The mission was designed as a constellation of two identical satellites in the same sun-synchronous orbit at 786 km, phased 180° apart to optimise coverage. Sentinel-2A was launched on 23 June 2015 and Sentinel-2B on 7 March 2017. Sentinel-2C, launched in September 2024, took over the operational role of Sentinel-2A on 21 January 2025, while Sentinel-2A continued in an extended campaign providing additional acquisitions. Sentinel-2D will eventually replace Sentinel-2B.</p>
+<p>By synchronising the orbit of the satellite with the Sun’s angle, the angle of sunlight on the Earth's surface remains approximately constant during measurement, which minimises the potential impact of shadows and changes in ground illumination levels. The orbit inclination is 98.62°, and the Mean Local Solar Time (MLST) at the descending node occurs at 10:30 a.m. This MLST value was chosen as a compromise between an adequate level of solar illumination and minimisation of potential cloud cover. The MLST value is close to the local pass time of Landsat and almost identical to that of SPOT-5, which facilitates the integration of Sentinel-2 data with these existing and historical missions and contributes to the collection of time series data. The images and measurements collected by Sentinel-2 are compiled and processed at the Copernicus Ground Segment, where data are corrected, calibrated, and organised into global mosaics and time series products that are then made available to users through dedicated online platforms.</p>
+<p>The mission coverage (between latitudes 56° south and 84° north), together with the large field of view (covering an orbital swath width of 290 km) and its high revisit frequency (of 10 days at the equator with one satellite and 5 days with two satellites under cloud-free conditions), facilitate the monitoring and surveillance of variability in land surface conditions through the production of geospatial information at local, regional, national and international scales, covering land surfaces, large islands and coastal waters.</p>
+<div id="fig-example-of-copernicus-satellit" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-example-of-copernicus-satellit-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/image83.jpg" class="img-fluid figure-img" style="width:80.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-example-of-copernicus-satellit-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5.12: Example of Copernicus satellite imagery showing wide-swath coverage under partially cloudy conditions, used to monitor land surfaces and coastal regions across multiple spatial scales.
+</figcaption>
+</figure>
+</div>
+<p>The relative orbit positions of the Sentinel-2 satellites for a complete repeat cycle (143 orbits) are available as a KML file on the Sentinel-2 pages of the Copernicus SentiWiki.</p>
+</section>
+</section>
+<section id="data-acquisition-with-soil-sensors" class="level2" data-number="5.5">
+<h2 data-number="5.5" class="anchored" data-anchor-id="data-acquisition-with-soil-sensors"><span class="header-section-number">5.5</span> Data acquisition with soil sensors</h2>
+<p>Satellite imagery and drone-based surveys offer valuable aerial perspectives, but they often require ground validation to ensure accuracy. Soil sensors complement these technologies by delivering continuous, localised data from beneath the surface.</p>
+<p>The use of ground-based soil sensors has revolutionised how we monitor and manage agricultural systems and natural environments. These devices provide real-time, in-situ data about essential soil properties, enabling more precise and sustainable land management practices. From monitoring soil moisture and temperature to tracking pH and nutrient levels, soil sensors play a critical role in improving irrigation efficiency, optimising fertiliser application, and detecting potential issues like compaction or salinity before they impact crop productivity. This allows farmers and environmental scientists to gain a deeper understanding of the soil’s health and behaviour across different seasons and weather conditions.</p>
+<p>When integrated into smart farming systems, soil sensors contribute to data-driven decisions that reduce resource waste, boost yields, and support long-term soil conservation. They are also used in educational and citizen science contexts to teach environmental monitoring principles.</p>
+<p>Before deploying soil sensors, it's important to consider factors such as sensor placement, calibration, and compatibility with data management platforms. This section focuses on how to effectively use soil sensors for environmental monitoring and precision agriculture, providing best practices for installation, data collection, and interpretation.</p>
+<section id="soil-sensor-installation-and-data-collection" class="level3" data-number="5.5.1">
+<h3 data-number="5.5.1" class="anchored" data-anchor-id="soil-sensor-installation-and-data-collection"><span class="header-section-number">5.5.1</span> Soil sensor installation and data collection</h3>
+<p>Proper <strong>sensor installation</strong> ensures accurate <strong>data collection</strong>.</p>
+<p>The <em>depth</em> at which sensors are placed depends on the crop type. For shallow-rooted crops, sensors are typically installed at depths of 10–20 cm, whereas deeper-rooted crops require placement at 30–60 cm. To obtain a comprehensive soil profile, it's advisable to use sensors at multiple depths.</p>
+<p>Sensor <em>location</em> is equally important. Sensors should be installed in at least two different locations within the study area to capture variations across different areas. This ensures that data reflects natural heterogeneity and improves the reliability of the analysis. It is not about verifying if both sensors give identical results but rather capturing meaningful differences across the terrain. Avoid placing sensors near field edges, tractor tracks, or any areas with irregular soil conditions. Instead, select representative areas with homogeneous soil properties. In fields with significant variability, deploying multiple sensors across different zones helps ensure reliable data collection.</p>
+<p>Sensor <em>stability</em> is crucial for consistent readings. Sensors must be in firm contact with the soil to avoid air gaps, which can lead to inaccurate measurements. In dry conditions, pre-wetting the soil before insertion can improve sensor-soil contact.</p>
+<p>The <strong>frequency</strong> of data collection should align with the monitoring objectives. For applications like irrigation scheduling, data might be collected every 15–30 minutes. Seasonal or long-term crop health monitoring typically requires 2–4 data points per day, while research projects may need custom or high-frequency collection schedules. Do consider how to balance frequency with available resources: for example, higher frequency also increases demands on data storage and transmission. Before implementing, ask yourself: do you have the resources to implement your planned frequency data collection schedule? Regular <strong>calibration</strong> is vital to maintain sensor accuracy. While factory calibration provides a baseline, field calibration is often necessary — especially for sensors measuring moisture and salinity — to account for specific soil characteristics. Over time, sensors can drift, so periodic verification using manual soil samples or laboratory analysis is recommended.</p>
+</section>
+<section id="methods-for-retrieving-soil-sensor-data" class="level3" data-number="5.5.2">
+<h3 data-number="5.5.2" class="anchored" data-anchor-id="methods-for-retrieving-soil-sensor-data"><span class="header-section-number">5.5.2</span> Methods for retrieving soil sensor data</h3>
+<p>Collecting data from soil sensors is a key step in monitoring environmental conditions and ensuring accurate analysis. Data can be retrieved through local storage methods or via remote transmission, depending on the sensor system and available infrastructure.</p>
+<p><strong>A) Local storage</strong></p>
+<p>In this method, the sensor or datalogger stores measurements internally (e.g.&nbsp;in flash memory or on an SD card). Data must be <strong>manually downloaded</strong> by connecting the device to a computer or by accessing the memory card.</p>
+<p>To retrieve the information:</p>
+<ul>
+<li><p>Power off the device (if required).</p></li>
+<li><p>Remove the SD card or connect the sensor/datalogger using a USB cable.</p></li>
+<li><p>Transfer the data files to your computer.</p></li>
+<li><p>Open the files using spreadsheet software (e.g.&nbsp;Excel or Google Sheets). Files are typically in <strong>.csv format</strong>, with each column representing a variable such as time, soil moisture, or temperature.</p></li>
+</ul>
+<div id="fig-example-of-a-csv-file-with-sen" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-example-of-a-csv-file-with-sen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/image84.png" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-example-of-a-csv-file-with-sen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5.13: Example of a .csv file with sensor data.
+</figcaption>
+</figure>
+</div>
+<p>💡 <strong>Practical Tip</strong>: rename files with the date and location to keep your dataset organised.</p>
+<p><strong>B) Remote transmission</strong></p>
+<p>Advanced systems allow for <strong>wireless data transfer</strong> using technologies like Wi-Fi, or mobile networks (4G/5G). In these setups, data is sent to a <strong>cloud platform</strong> and can be accessed through a <strong>mobile app</strong>:</p>
+<ul>
+<li><p>Open the platform's web or mobile interface (e.g.&nbsp;the manufacturer's cloud service, such as METER ZENTRA Cloud).</p></li>
+<li><p>Log in with your credentials.</p></li>
+<li><p>Select the sensor or site.</p></li>
+<li><p>View data in real time or access historical records through tables and graphs.</p></li>
+<li><p>Use the “Export” or “Download” function to retrieve data in formats like <strong>.csv</strong> or <strong>.xlsx</strong>.</p></li>
+</ul>
+</section>
+<section id="hands-on-practice-retrieving-data-from-a-zl6-datalogger" class="level3" data-number="5.5.3">
+<h3 data-number="5.5.3" class="anchored" data-anchor-id="hands-on-practice-retrieving-data-from-a-zl6-datalogger"><span class="header-section-number">5.5.3</span> Hands-on practice: retrieving data from a ZL6 datalogger</h3>
+<p>💡 Practical example: how to obtain data from a METER ZL6 datalogger, a widely used model.</p>
+<p><strong>Downloading the data</strong></p>
+<ul>
+<li><strong>USB Cable Connection</strong>: connect the ZL6 to a computer or tablet using a USB cable to download stored data manually.</li>
+</ul>
+<p><img src="images/image85.png" class="img-fluid" style="width:45.0%"></p>
+<ul>
+<li><strong>Or use your Bluetooth with the ZENTRA Utility App</strong>: use the <strong>ZENTRA Utility</strong> mobile app to wirelessly download data via Bluetooth. The app also allows device configuration and management.</li>
+</ul>
+<p><img src="images/image86.png" class="img-fluid" style="width:100.0%"></p>
+<ul>
+<li><strong>Or use the ZENTRA Cloud (Mobile Connection):</strong></li>
+</ul>
+<p>The ZL6 includes a <strong>built-in SIM card</strong> that transmits data to <strong>ZENTRA Cloud</strong>, provided a <strong>yearly subscription</strong> is active.</p>
+<p><img src="images/image87.jpg" class="img-fluid" style="width:50.0%"></p>
+<p>Users can monitor data in near real time, access historical trends, download data remotely, and configure devices online through the ZENTRA Cloud dashboard or the ZENTRA Utility software for Windows.</p>
+<p>A stable <strong>mobile network signal</strong> is required at the installation site.</p>
+<p>To activate cloud services, the <strong>Serial Number</strong> and <strong>Password</strong> (found inside the device) are needed.</p>
+<p><img src="images/image88.png" class="img-fluid" style="width:60.0%"></p>
+<p><strong>Visualising the data</strong></p>
+<p>Once the data is retrieved, it’s essential to visualise and analyse it effectively. The <strong>recommended tool for graphing soil sensor data is a spreadsheet program</strong>, such as <strong>Microsoft Excel or Google Sheets</strong>. These applications allow users to plot variables like soil moisture, temperature, or salinity over time, making it easier to identify patterns, track trends, and make informed decisions. Creating graphs from sensor data helps highlight fluctuations that might not be obvious in raw numbers, supporting better interpretation and communication of findings.</p>
+</section>
+</section>
+<section id="data-acquisition-with-weather-stations" class="level2" data-number="5.6">
+<h2 data-number="5.6" class="anchored" data-anchor-id="data-acquisition-with-weather-stations"><span class="header-section-number">5.6</span> Data acquisition with weather stations</h2>
+<p>The use of weather stations has significantly enhanced the way we monitor and understand local climate conditions in both agricultural and environmental contexts. These systems collect accurate, real-time data on key atmospheric variables such as temperature, humidity, wind speed, rainfall, solar radiation, and barometric pressure. By providing hyper-local weather information, weather stations support better decision-making in areas like irrigation scheduling, pest and disease forecasting, crop protection, and natural resource management.</p>
+<p>Although weather forecasts from national services and satellite data provide valuable regional insights, on-site weather stations offer the granularity needed for precision agriculture and localised environmental monitoring. When integrated into farm management systems or environmental models, these stations help identify microclimate patterns and track weather-related risks, such as frost, drought, or excessive rainfall, and prepare plans to mitigate (or avoid) significant damage. This enables farmers and researchers to respond proactively and optimise operations based on real conditions rather than general forecasts.</p>
+<p>Setting up a weather station involves selecting the right sensors, ensuring proper placement, and configuring data logging or transmission systems. This section focuses on how to install and operate weather stations for field monitoring, with an emphasis on ensuring data accuracy and long-term reliability.</p>
+<section id="installation-and-data-collection" class="level3" data-number="5.6.1">
+<h3 data-number="5.6.1" class="anchored" data-anchor-id="installation-and-data-collection"><span class="header-section-number">5.6.1</span> Installation and data collection</h3>
+<p>To ensure accurate data collection, proper installation and site selection are essential. Air temperature and humidity sensors should be mounted 1.2–2.0 m above the ground, and wind sensors are typically installed at 2 m (agrometeorological stations) or 10 m (standard WMO height). The location of the station strongly influences data reliability: it should be placed in an open area, away from buildings, trees or other obstructions that can interfere with airflow or create artificial temperature fluctuations, ideally over natural grass or bare soil, since nearby concrete or asphalt surfaces distort temperature readings because they absorb and re-radiate heat.</p>
+<p><strong>Logging intervals</strong> vary depending on the parameter being monitored and the specific application. Soil moisture data may be logged every 15 to 60 minutes to support responsive irrigation planning. Rainfall is often recorded at 10- to 15-minute intervals for runoff modelling during storm events. For temperature-based analyses such as frost tracking or growing degree day calculations, hourly to daily intervals are typically sufficient.</p>
+<p>Maintaining the accuracy and longevity of weather station components requires regular <strong>calibration and upkeep</strong>. For example, temperature and humidity sensors usually require factory recalibration annually. In terms of maintenance, it is important to keep sensors clean and free from debris or corrosion that could interfere with measurements. Additionally, checking for firmware updates and verifying signal strength ensures consistent data transmission and system reliability.</p>
+</section>
+<section id="methods-for-retrieving-weather-station-data" class="level3" data-number="5.6.2">
+<h3 data-number="5.6.2" class="anchored" data-anchor-id="methods-for-retrieving-weather-station-data"><span class="header-section-number">5.6.2</span> Methods for retrieving weather station data</h3>
+<p><strong>Data</strong> from weather stations can be <strong>collected and stored</strong> through a variety of methods. Many stations are equipped with onboard loggers that store data on internal memory or SD cards for manual download. Others use wireless transmission technologies such as LoRa, Zigbee, Wi-Fi, or mobile networks (3G/4G), depending on the distance between the station and the receiving system, as well as the landscape. Increasingly, weather stations are integrated with cloud platforms that enable real-time data access, historical tracking, and automated alerts through web interfaces or mobile apps.</p>
+<p>To enhance the interpretation of soil moisture patterns, it is highly beneficial to <strong>compare sensor readings with local weather data</strong>, particularly <strong>precipitation and temperature</strong>. Weather conditions have a direct impact on soil water availability—rainfall increases moisture levels, while high temperatures and wind can accelerate evaporation and drying. By correlating these climate variables with soil sensor data, researchers and farmers can better understand the causes behind observed trends, validate anomalies, and improve irrigation and land management decisions. This integrated approach helps ensure that changes in soil moisture are interpreted within the broader context of environmental conditions.</p>
+</section>
+</section>
+<section id="self-assessment-quiz" class="level2" data-number="5.7">
+<h2 data-number="5.7" class="anchored" data-anchor-id="self-assessment-quiz"><span class="header-section-number">5.7</span> Self-assessment quiz</h2>
+<p>Quiz questions (★ = suggested core question if the quiz is reduced to about ten questions)</p>
+<p><strong>★ Which of the following is NOT a characteristic of pre-processed remotely sensed data?</strong></p>
+<p>A) They have already undergone geometric and radiometric calibration.</p>
+<p>B) They are typically provided by international space agencies such as NASA or ESA.</p>
+<p>C) They require specialised technicians to perform calibration before use.</p>
+<p>D) They allow spatial and multi-temporal comparisons at a global scale.</p>
+<p><strong><em>Correct answer: C</em></strong></p>
+<p>Feedback: pre-processed data and products have already been calibrated by the provider, so they can be used by non-experts; A, B and D are true characteristics of pre-processed data.</p>
+<p>Why are satellite missions often preferred for continuous soil or vegetation monitoring?</p>
+<p>A) They acquire data systematically and frequently over the same areas and keep long archives.</p>
+<p>B) They provide higher geometric resolution than aerial surveys.</p>
+<p>C) They do not require any calibration before use.</p>
+<p>D) They only capture data during leaf-off periods, ensuring soil visibility.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Show answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Correct answer: A</p>
+<p>Feedback: satellites revisit the same area on a fixed schedule and provide multi-year archives; their geometric resolution is usually coarser than that of aerial surveys (B), they still require calibration (C) and they acquire data all year round (D).</p>
+</div>
+</div>
+</div>
+<p><strong>What is one of the primary benefits of using drones equipped with sensors in agro-forestry management?</strong></p>
+<p>A) They eliminate the need for Geographic Information Systems (GIS).</p>
+<p>B) They provide high-resolution data for measuring vegetation structure and morphometry.</p>
+<p>C) They replace the need for satellite remote sensing data.</p>
+<p>D) They can only be used for small-scale agricultural monitoring.</p>
+<p><strong><em>Correct answer: B</em></strong></p>
+<p><em>Feedback: drones provide very high-resolution data on vegetation structure and morphometry; they complement, but do not replace, GIS (A) and satellite data (C), and they are not limited to small agricultural plots (D).</em></p>
+<p><strong>★ Which factor is crucial when selecting remotely sensed images for soil and vegetation analysis?</strong></p>
+<p>A) The availability of low-cost aerial surveys only.</p>
+<p>B) The sensor’s technical attributes and the phenological cycle of the vegetation.</p>
+<p>C) The assumption that all remote sensing data are suitable for any application.</p>
+<p>D) The use of only raw images, as they do not require processing.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Show answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Correct answer: B</p>
+<p>Feedback: the choice of images must match the sensor's technical attributes and the phenological stage of the vegetation; not all data suit every application, and raw images do require processing.</p>
+</div>
+</div>
+</div>
+<p><strong>★ What does Ground Sample Distance (GSD) represent in aerial imagery?</strong></p>
+<p>A) The total number of pixels in an image.</p>
+<p>B) The physical size of the camera sensor.</p>
+<p>C) The ground dimension of a pixel in the image.</p>
+<p>D) The altitude of the satellite capturing the image.</p>
+<p><strong><em>Correct answer: C</em></strong></p>
+<p><em>Feedback: GSD is the ground distance covered by one pixel; it is not the number of pixels (A), the sensor size (B) or the platform altitude (D).</em></p>
+<p><strong>★ Which parameter in the GSD formula can be adjusted in the flight plan design?</strong></p>
+<p>A) The camera’s focal length (f).</p>
+<p>B) The relative flight altitude (H).</p>
+<p>C) The physical size of the pixel on the sensor (p).</p>
+<p>D) The spectral resolution of the sensor.</p>
+<p><strong><em>Correct answer: B</em></strong></p>
+<p><em>Feedback: focal length and pixel size are fixed by the camera; the flight altitude is the parameter set in the flight plan.</em></p>
+<p>Why are thermal and hyperspectral sensors often flown with a larger GSD?</p>
+<p>A) To improve the image's colour accuracy.</p>
+<p>B) To increase the signal-to-noise ratio of these sensors.</p>
+<p>C) To capture more bands in the visible spectrum.</p>
+<p>D) To increase the frequency of data acquisition.</p>
+<p><strong><em>Correct answer: B</em></strong></p>
+<p><em>Feedback: a larger ground pixel collects more energy, which increases the signal-to-noise ratio; GSD does not affect colour accuracy, the visible bands captured or the acquisition frequency.</em></p>
+<p>What is the primary advantage of high spectral resolution in agroforestry applications?</p>
+<p>A) It improves the ability to differentiate and recognise vegetation.</p>
+<p>B) It reduces the need for aerial surveys.</p>
+<p>C) It eliminates the influence of weather conditions on image quality.</p>
+<p>D) It decreases the cost of remote sensing technologies.</p>
+<p><strong><em>Correct answer: A</em></strong></p>
+<p><em>Feedback: more and narrower bands allow finer discrimination of vegetation types and conditions; spectral resolution does not remove the need for surveys, the influence of weather or costs.</em></p>
+<p>Why do satellite missions usually provide more frequent repeat observations than airborne surveys?</p>
+<p>A) They operate at lower altitudes.</p>
+<p>B) They use higher-resolution cameras.</p>
+<p>C) They can conduct frequent observations without high operational costs.</p>
+<p>D) They are unaffected by weather conditions.</p>
+<p><strong><em>Correct answer: C</em></strong></p>
+<p><em>Feedback: once in orbit, satellites revisit the same area systematically at no extra operational cost; they fly much higher than aircraft (A), usually have coarser resolution (B), and optical sensors are affected by clouds (D).</em></p>
+<p><strong>★ What does the baseline (B) between frames depend on?</strong></p>
+<p>A) The size of the aircraft.</p>
+<p>B) The latitudinal overlap of the images.</p>
+<p>C) The flight altitude and image overlap percentage.</p>
+<p>D) The camera's spectral resolution.</p>
+<p><strong><em>Correct answer: C</em></strong></p>
+<p><em>Feedback: the baseline is the distance between consecutive photo centres; it depends on the image footprint (a function of flight altitude and camera) and on the required overlap.</em></p>
+<p>★ If the calculated shutter interval (tₛ) is shorter than the minimum interval allowed by the camera, what should be done?</p>
+<p>A) Increase the altitude of the flight.</p>
+<p>B) Reduce the aircraft's speed.</p>
+<p>C) Increase the focal length of the camera.</p>
+<p>D) Increase the physical pixel size of the sensor.</p>
+<p><strong><em>Correct answer: B</em></strong></p>
+<p><em>Feedback: reducing the speed lengthens the time between photos for the same baseline. Increasing the altitude also lengthens the baseline but makes the GSD coarser, so it is only an option if a coarser GSD is acceptable.</em></p>
+<p>Why is flight planning software such as Mission Planner useful?</p>
+<p>A) It eliminates the need for remote sensing data calibration.</p>
+<p>B) It automates the entire data acquisition process without human intervention.</p>
+<p>C) It helps define flight characteristics such as altitude, speed, and coverage to meet survey requirements.</p>
+<p>D) It replaces the need for photogrammetric processing.</p>
+<p><strong><em>Correct answer: C</em></strong></p>
+<p><em>Feedback: planning software calculates altitude, speed, flight lines and overlap to meet the survey requirements; calibration, supervision and photogrammetric processing are still needed.</em></p>
+<p><strong>Which type of sensor is required to detect thermal anomalies or evapotranspiration balances?</strong></p>
+<p>A) RGB sensor.</p>
+<p>B) Hyperspectral sensor.</p>
+<p>C) Thermographic sensor.</p>
+<p>D) LiDAR sensor.</p>
+<p><strong><em>Correct answer: C</em></strong></p>
+<p><em>Feedback: thermal anomalies and evapotranspiration are related to surface temperature, which only thermal (thermographic) sensors measure.</em></p>
+<p><strong>★ Why is it important to install sensors in at least two different locations within the study area?</strong></p>
+<p>A) To measure different moisture levels in different parts of the soil.</p>
+<p>B) To ensure that both sensors give the same data.</p>
+<p>C) Because they only work correctly in pairs.</p>
+<p>D) For the sensors to measure air temperature as well.</p>
+<p><strong><em>Correct answer: A)</em></strong></p>
+<p><em>Feedback: two or more locations capture the natural variability of the field; the aim is not to obtain identical readings, and sensors do not need to work in pairs.</em></p>
+<p><strong>Which tool is recommended for plotting soil sensors data?</strong></p>
+<p>A) A spreadsheet (such as Excel).</p>
+<p>B) A text editor (such as Word).</p>
+<p>C) Image processing software.</p>
+<p>D) Map editing tools.</p>
+<p><strong><em>Correct answer: A)</em></strong></p>
+<p><em>Feedback: spreadsheets (or similar tools) plot time series of sensor readings easily; text editors, image software and map editors are not designed for this.</em></p>
+<p><strong>★ What additional data is useful to compare with the observed moisture patterns?</strong></p>
+<p>A) Climatic data for the study area (such as precipitation or temperature).</p>
+<p>B) Historical land use data.</p>
+<p>C) Aerial photographs of the area.</p>
+<p>D) Topographic maps.</p>
+<p><strong><em>Correct answer: A)</em></strong></p>
+<p><em>Feedback: precipitation and temperature directly explain increases and decreases in soil moisture; the other data are useful context but do not explain short-term changes.</em></p>
+<p><strong>What type of sensor needs to emit radiation to obtain images?</strong></p>
+<p>A) Thermal sensor</p>
+<p>B) Active (radar) sensor</p>
+<p>C) Hyperspectral sensor</p>
+<p>D) Multispectral sensor</p>
+<p><strong><em>Correct answer: B)</em></strong></p>
+<p><em>Feedback: radar is an active sensor: it emits microwaves and records the backscattered signal; thermal, hyperspectral and multispectral sensors are passive.</em></p>
+<p><strong>★ Which type of orbit is best suited to monitor an area at the same local time each day?</strong></p>
+<p>A) Geostationary</p>
+<p>B) Heliosynchronous (SSO)</p>
+<p>C) Medium (MEO)</p>
+<p>D) Low (LEO)</p>
+<p><strong><em>Correct answer: B)</em></strong></p>
+<p><em>Feedback: a sun-synchronous orbit crosses each latitude at the same local solar time; a geostationary satellite sees the same area permanently but at very coarse resolution.</em></p>
+<p>Which of these satellites was the first to carry a multispectral scanner (MSS)?</p>
+<p>A) Sentinel-2.</p>
+<p>B) SPOT.</p>
+<p>C) LANDSAT-1.</p>
+<p>D) IKONOS</p>
+<p><strong><em>Correct answer: C)</em></strong></p>
+<p><em>Feedback: Landsat 1 (1972) carried the first Multispectral Scanner (MSS); SPOT, IKONOS and Sentinel-2 were launched later.</em></p>
+<p><strong>What is the advantage of using LEO satellite constellations such as Sentinel-2A and 2B?</strong></p>
+<p>A) Lower launch cost.</p>
+<p>B) Higher thermal resolution.</p>
+<p>C) Higher revisit frequency and global coverage.</p>
+<p>D) Better images at night</p>
+<p><strong><em>Correct answer: C)</em></strong></p>
+<p><em>Feedback: two satellites in the same orbit, 180° apart, halve the revisit time (5 days for Sentinel-2) and provide systematic global coverage.</em></p>
+<p><strong>★ What does "Level 2" represent in the Copernicus data processing levels?</strong></p>
+<p>A) Uncalibrated and uncorrected data.</p>
+<p>B) Grayscale display only.</p>
+<p>C) Ready-to-use thematic maps.</p>
+<p>D) Atmospherically and geometrically corrected data, ready for quantitative analysis</p>
+<p><strong><em>Correct answer: D)</em></strong></p>
+<p><em>Feedback: Level-2A products are orthorectified, atmospherically corrected surface reflectance, ready for quantitative analysis; Level-0 and Level-1 data are less processed.</em></p>
+<p><strong>What is the main reason for discarding satellite images in agricultural analysis?</strong></p>
+<p>A) Poor thermal calibration.</p>
+<p>B) Presence of persistent clouds.</p>
+<p>C) Very small pixel size.</p>
+<p>D) Low zoom level.</p>
+<p><strong><em>Correct answer: B)</em></strong></p>
+<p><em>Feedback: persistent clouds hide the surface in optical images and are the most frequent reason for discarding scenes.</em></p>
+<p><strong>What happens if geometric errors in satellite imagery are not corrected?</strong></p>
+<p>A) True colour is lost.</p>
+<p>B) Images are not correctly aligned with the terrain.</p>
+<p>C) Spectral resolution is reduced.</p>
+<p>D) NDVI cannot be calculated.</p>
+<p><strong><em>Correct answer: B)</em></strong></p>
+<p><em>Feedback: uncorrected geometric errors misalign images with the terrain and with other layers, which prevents accurate comparisons.</em></p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/Agrisat\.github\.io\/nbsoil-ssh-book\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./level2.html" class="pagination-link" aria-label="Acquiring, processing and interpreting sensor data">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Acquiring, processing and interpreting sensor data</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./ch06-data-processing.html" class="pagination-link" aria-label="Data processing">
+        <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Data processing</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Pareja-Serrano, Elena; Spiralski, Marcin; Kubiak, Katarzyna; De Petris, Samuele; Corrado Borgogno, Enrico; Wawer, Rafal; Olivas del Rey, Almudena; Latorre Pastor, Guayente; Coblinski, Joao / NBSOIL consortium · Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/Agrisat/nbsoil-ssh-book/edit/main/ch05-data-acquisition.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/Agrisat/nbsoil-ssh-book/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p>Funded by the European Union (Horizon Europe)</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

@@ -1,0 +1,1521 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>11&nbsp; Modelling and digital tools – Soil Sensing Handbook (SSH)</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./ch12-case-study-monitoring-land-d.html" rel="next">
+<link href="./ch10-spatial-and-temporal-analysi.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-1eeddd6943a27f2b5ce09a73e3daf8dc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./level3.html">Integrating, analysing and modelling soil data</a></li><li class="breadcrumb-item"><a href="./ch11-modelling-and-digital-tools.html"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Modelling and digital tools</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Soil Sensing Handbook (SSH)</a> 
+        <div class="sidebar-tools-main">
+    <a href="https://github.com/Agrisat/nbsoil-ssh-book" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <div class="dropdown">
+      <a href="" title="Download" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Download"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="./Soil-Sensing-Handbook--SSH-.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Download ePub
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="./Soil-Sensing-Handbook--SSH-.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Download PDF
+            </a>
+          </li>
+      </ul>
+    </div>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Introduction to the course</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./about-handbook.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">About this handbook</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./level1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Fundamentals of sensing for soil health</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch01-principles-of-sensing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Principles of sensing</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch02-sources-of-data-platforms-an.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Sources of data: platforms and devices</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch03-sensor-characteristics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Sensor characteristics</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch04-extractable-information-biop.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Extractable information: biophysical variables and products</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./level2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Acquiring, processing and interpreting sensor data</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch05-data-acquisition.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Data acquisition</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch06-data-processing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Data processing</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch07-data-interpretation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Data interpretation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch08-case-studies-for-soil-data-i.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Case studies for soil data interpretation</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./level3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Integrating, analysing and modelling soil data</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch09-data-integration.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Data integration</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch10-spatial-and-temporal-analysi.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Spatial and temporal analysis</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch11-modelling-and-digital-tools.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Modelling and digital tools</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch12-case-study-monitoring-land-d.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Case study: monitoring land degradation in a deforested area (Sentinel-2, QGIS and Google Earth Pro)</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Glossary</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-a-commercially-available-s.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Commercially available sensors for measuring the main soil properties</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-b-lidar-sensors-currently.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">LiDAR sensors currently available on the market</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-c-main-satellite-based-rea.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Main satellite-based ready-to-use products</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-d-leading-drone-mounted-mu.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">Leading drone-mounted multispectral sensors for soil monitoring</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-e-drones-available-on-the.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">E</span>&nbsp; <span class="chapter-title">Drones available on the market (RGB cameras)</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-f-commercial-examples-of-s.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">Commercial examples of SWIR cameras for UAVs</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./annex-g-commercial-examples-of-t.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">G</span>&nbsp; <span class="chapter-title">Commercial examples of thermal infrared (TIR) sensors</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#introduction-to-modelling-networks-in-soil-sensing" id="toc-introduction-to-modelling-networks-in-soil-sensing" class="nav-link active" data-scroll-target="#introduction-to-modelling-networks-in-soil-sensing"><span class="header-section-number">11.1</span> Introduction to modelling networks in soil sensing</a></li>
+  <li><a href="#predictive-modelling" id="toc-predictive-modelling" class="nav-link" data-scroll-target="#predictive-modelling"><span class="header-section-number">11.2</span> Predictive modelling</a></li>
+  <li><a href="#spatial-modelling-and-gis" id="toc-spatial-modelling-and-gis" class="nav-link" data-scroll-target="#spatial-modelling-and-gis"><span class="header-section-number">11.3</span> Spatial modelling and GIS</a></li>
+  <li><a href="#digital-tools" id="toc-digital-tools" class="nav-link" data-scroll-target="#digital-tools"><span class="header-section-number">11.4</span> Digital tools</a>
+  <ul class="collapse">
+  <li><a href="#qgis" id="toc-qgis" class="nav-link" data-scroll-target="#qgis"><span class="header-section-number">11.4.1</span> QGIS</a></li>
+  <li><a href="#guided-exercise-mapping-soil-moisture-and-ndvi-together" id="toc-guided-exercise-mapping-soil-moisture-and-ndvi-together" class="nav-link" data-scroll-target="#guided-exercise-mapping-soil-moisture-and-ndvi-together">Guided exercise: mapping soil moisture and NDVI together</a></li>
+  <li><a href="#fast-navigator" id="toc-fast-navigator" class="nav-link" data-scroll-target="#fast-navigator"><span class="header-section-number">11.4.2</span> FaST Navigator</a></li>
+  <li><a href="#exercise-designing-a-fertilisation-plan-with-fast-navigator" id="toc-exercise-designing-a-fertilisation-plan-with-fast-navigator" class="nav-link" data-scroll-target="#exercise-designing-a-fertilisation-plan-with-fast-navigator">Exercise: designing a fertilisation plan with FaST Navigator</a></li>
+  <li><a href="#quiz-modelling-and-digital-tools" id="toc-quiz-modelling-and-digital-tools" class="nav-link" data-scroll-target="#quiz-modelling-and-digital-tools">Quiz: modelling and digital tools</a></li>
+  <li><a href="#practical-activity-model-evaluation-basic" id="toc-practical-activity-model-evaluation-basic" class="nav-link" data-scroll-target="#practical-activity-model-evaluation-basic">Practical activity: model evaluation (basic)</a></li>
+  <li><a href="#practical-activity-creating-a-suitability-map" id="toc-practical-activity-creating-a-suitability-map" class="nav-link" data-scroll-target="#practical-activity-creating-a-suitability-map">Practical activity: creating a suitability map</a></li>
+  </ul></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/Agrisat/nbsoil-ssh-book/edit/main/ch11-modelling-and-digital-tools.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/Agrisat/nbsoil-ssh-book/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./level3.html">Integrating, analysing and modelling soil data</a></li><li class="breadcrumb-item"><a href="./ch11-modelling-and-digital-tools.html"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Modelling and digital tools</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Modelling and digital tools</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="introduction-to-modelling-networks-in-soil-sensing" class="level2" data-number="11.1">
+<h2 data-number="11.1" class="anchored" data-anchor-id="introduction-to-modelling-networks-in-soil-sensing"><span class="header-section-number">11.1</span> Introduction to modelling networks in soil sensing</h2>
+<p>Modelling networks are structured systems that use multiple data sources — satellite images, UAVs, ground sensors, weather — to simulate or predict soil behaviour over space and time. Data modelling involves using mathematical, statistical, and computational methods to simulate real-world soil processes and generate predictions. In soil monitoring, models support better decision-making by translating complex datasets (e.g.&nbsp;interactions between vegetation indices, rainfall, and soil texture) into actionable insights. They can be used to predict changes in soil moisture based on weather conditions, estimate nutrient depletion over time or assess risks of erosion or degradation in vulnerable areas.</p>
+<p>Different model types are chosen based on the objective and the available data. Each has strengths and limitations:</p>
+<div id="tbl-types-of-models" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-types-of-models-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;11.1: Types of models.
+</figcaption>
+<div aria-describedby="tbl-types-of-models-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 13%">
+<col style="width: 86%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Model Type</strong></th>
+<th><strong>Description</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Empirical</strong></td>
+<td>Based on observed relationships. Quick to apply but limited in generalizability. Example: NDVI vs.&nbsp;soil moisture regression.</td>
+</tr>
+<tr class="even">
+<td><strong>Mechanistic / Process-based</strong></td>
+<td>Simulate physical, chemical, or biological processes (e.g.&nbsp;infiltration, evaporation, nutrient cycling). More robust and realistic but require more complex input.</td>
+</tr>
+<tr class="odd">
+<td><strong>Machine Learning</strong></td>
+<td>Use AI algorithms to analyse large, complex datasets. Good at pattern recognition (e.g.&nbsp;classifying soil types or predicting soil health indicators), but require extensive data and may be less interpretable.</td>
+</tr>
+<tr class="even">
+<td><strong>Hybrid</strong></td>
+<td>Combine two or more approaches. Often used to enhance accuracy and flexibility.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><strong>Examples of modelling networks</strong></p>
+<ul>
+<li><p><strong>Bayesian networks</strong>: probabilistic models representing conditional dependencies among variables.</p></li>
+<li><p><strong>Decision trees</strong>: visual tools for guiding predictions based on feature inputs.</p></li>
+<li><p><strong>Ensemble models</strong>: combine several models (e.g.&nbsp;Random Forest) to improve performance and reduce overfitting.</p></li>
+<li><p><strong>Neural networks</strong>: use layers of weighted connections to detect complex patterns in large datasets.</p></li>
+</ul>
+<p><strong>Network-based modelling typically involves:</strong></p>
+<ul>
+<li><p><strong>Data collection</strong>: aggregating inputs from satellites, in-situ sensors, UAVs, lab analyses, and weather stations.</p></li>
+<li><p><strong>Spatial prediction</strong>: estimating soil conditions at unsampled locations using interpolation, remote sensing, and predictive analytics.</p></li>
+<li><p><strong>Continuous updating</strong>: integrating new data over time to refine predictions and adapt strategies.</p></li>
+</ul>
+<p>These networks enable near real-time monitoring over large geographic areas—an essential capability for scalable and responsive soil management.</p>
+<p><strong>Uncertainty and model validation</strong></p>
+<p>All models involve uncertainty. To ensure reliability and transparency, it is essential to:</p>
+<ul>
+<li><p>Apply <strong>cross-validation</strong> techniques (e.g.&nbsp;k-fold).</p></li>
+<li><p>Report <strong>performance</strong> using appropriate metrics (e.g.&nbsp;accuracy, RMSE, confusion matrices).</p></li>
+<li><p>Consider both the model’s <strong>predictive power and interpretability</strong>, especially when used in operational or policy settings.</p></li>
+</ul>
+</section>
+<section id="predictive-modelling" class="level2" data-number="11.2">
+<h2 data-number="11.2" class="anchored" data-anchor-id="predictive-modelling"><span class="header-section-number">11.2</span> Predictive modelling</h2>
+<p>Predictive modelling uses statistical or machine learning algorithms to estimate unknown values based on available data. For example, estimate soil carbon using satellite imagery and lab tests, or predict erosion risk using slope and rainfall. This is a cornerstone of digital soil mapping.</p>
+<p><strong>Predictive modelling workflow</strong></p>
+<ol type="1">
+<li><p><strong>Data preprocessing</strong></p>
+<ul>
+<li><p><strong>Cleaning</strong>: remove missing or outlier data.</p></li>
+<li><p><strong>Normalisation</strong>: scale input values (0–1 or Z-score).</p></li>
+<li><p><strong>Encoding</strong>: convert categorical to numeric (if necessary).</p></li>
+</ul></li>
+<li><p><strong>Variable selection</strong></p>
+<ul>
+<li><p><strong>Correlation analysis</strong>: identify redundant inputs.</p></li>
+<li><p><strong>Principal Component Analysis</strong> (PCA): reduce dimensionality.</p></li>
+</ul></li>
+<li><p><strong>Model training and testing</strong></p>
+<ul>
+<li><p><strong>Split data</strong>: e.g.&nbsp;70% for training, 30% for testing</p></li>
+<li><p>Use supervised <strong>learning algorithms</strong>. Some common algorithms are:</p></li>
+</ul></li>
+</ol>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 17%">
+<col style="width: 45%">
+<col style="width: 36%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Algorithm</strong></th>
+<th><strong>Description</strong></th>
+<th><strong>Suitability</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Linear regression</td>
+<td>Fits a straight line to model relationships between variables</td>
+<td>Simple relationships and quick interpretation</td>
+</tr>
+<tr class="even">
+<td>Random forest</td>
+<td>Ensemble of decision trees that vote or average predictions</td>
+<td>Robust, handles noisy data, and easy to interpret</td>
+</tr>
+<tr class="odd">
+<td>Support vector machine</td>
+<td>Finds the optimal boundary that separates data classes</td>
+<td>Best for complex, high-dimensional datasets</td>
+</tr>
+</tbody>
+</table>
+<ol start="4" type="1">
+<li><strong>Model Evaluation through statistical metrics:</strong></li>
+</ol>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 83%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Metric</strong></th>
+<th><strong>Description</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R² (R-squared)</td>
+<td>Proportion of variance in the target variable explained by the model (0 to 1)</td>
+</tr>
+<tr class="even">
+<td>RMSE</td>
+<td>Root Mean Square Error – penalizes large prediction errors</td>
+</tr>
+<tr class="odd">
+<td>MAE</td>
+<td>Mean Absolute Error – average of the absolute differences between predictions and actual values</td>
+</tr>
+<tr class="even">
+<td>Confusion matrix</td>
+<td>Used for classification – shows how many instances were correctly and incorrectly predicted</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="spatial-modelling-and-gis" class="level2" data-number="11.3">
+<h2 data-number="11.3" class="anchored" data-anchor-id="spatial-modelling-and-gis"><span class="header-section-number">11.3</span> Spatial modelling and GIS</h2>
+<p>Spatial modelling refers to techniques that use spatial relationships to create maps or derive new spatial products (e.g.&nbsp;suitability, risk, or interpolation maps). GIS platforms play a crucial role in spatial modelling by integrating, processing and visualising geographically referenced data. Applications include:</p>
+<ul>
+<li><p><strong>Soil mapping</strong>: generating high-resolution digital soil maps using model outputs.</p></li>
+<li><p><strong>Risk analysis</strong>: identifying erosion-prone areas or nutrient-depleted zones.</p></li>
+<li><p><strong>Zoning and classification</strong>: supporting land-use decisions through spatial analysis layers.</p></li>
+<li><p><strong>Decision support tools</strong>: providing farmers and land managers with model-driven recommendations.</p></li>
+</ul>
+<p>Spatial models also integrate terrain data, hydrology, land cover, and climatic factors for holistic assessments.</p>
+<p><strong>Spatial interpolation</strong></p>
+<p>Used to estimate values in unsampled locations based on known sample points.</p>
+<ul>
+<li><p><strong>IDW</strong> (Inverse Distance Weighting): closer points weigh more.</p></li>
+<li><p><strong>Kriging</strong>: geostatistical interpolation with spatial autocorrelation.</p></li>
+<li><p><strong>Spline</strong>: smooth surface based on local polynomials.</p></li>
+</ul>
+<p><strong>Map algebra</strong></p>
+<p>Combine raster layers using mathematical operations. For example: suitability = 0.5 × slope score + 0.3 × rainfall score + 0.2 × organic matter score, where each layer has first been rescaled to a common 0–1 score (with the slope score inverted so that gentler slopes score higher).</p>
+<p><strong>Multi-criteria evaluation (MCE)</strong></p>
+<ul>
+<li><p>Assign weights to layers based on importance.</p></li>
+<li><p>Use multi-criteria decision analysis (MCDA/AHP) plugins in QGIS, or the Raster Calculator.</p></li>
+<li><p>Apply normalisation and overlay.</p></li>
+</ul>
+<p><strong>GIS tools</strong></p>
+<ul>
+<li><p><strong>QGIS</strong>: open-source GIS software with support for raster/vector operations.</p></li>
+<li><p><strong>GRASS / SAGA plugins</strong>: advanced spatial analysis modules.</p></li>
+</ul>
+</section>
+<section id="digital-tools" class="level2" data-number="11.4">
+<h2 data-number="11.4" class="anchored" data-anchor-id="digital-tools"><span class="header-section-number">11.4</span> Digital tools</h2>
+<section id="qgis" class="level3" data-number="11.4.1">
+<h3 data-number="11.4.1" class="anchored" data-anchor-id="qgis"><span class="header-section-number">11.4.1</span> QGIS</h3>
+<p>QGIS (https://qgis.org) is a free, open-source GIS used for visualising, analysing, and processing spatial data. It is a versatile platform for monitoring soil conditions by importing and integrating satellite imagery, soil samples, drone data, and other spatial datasets. It supports both simple and advanced spatial analysis operations, making it ideal for land managers, researchers, and non-experts.</p>
+<p><strong>📌 Key uses for soil monitoring</strong></p>
+<ul>
+<li><p>Visualising and mapping soil properties (e.g.&nbsp;pH, moisture, organic matter).</p></li>
+<li><p>Processing UAV imagery (e.g.&nbsp;NDVI, thermal, soil moisture maps).</p></li>
+<li><p>Performing spatial interpolation (e.g.&nbsp;Kriging, IDW).</p></li>
+<li><p>Conducting raster calculations and map algebra.</p></li>
+<li><p>Analysing soil-plant relationships through data fusion.</p></li>
+<li><p>Visualising time-series trends from remote sensing data.</p></li>
+</ul>
+<p><strong>🔗 Getting started</strong></p>
+<p><strong>1. Importing your data into QGIS</strong></p>
+<p><strong>Load Point Sensor Data:</strong></p>
+<p>Start by importing your point sensor data (e.g.&nbsp;soil moisture readings, NDVI values, temperature) from CSV or shapefiles:</p>
+<ul>
+<li><p>Go to <strong>Layer → Add Layer → Add Delimited Text Layer</strong> (for CSV files).</p></li>
+<li><p>Or choose <strong>Add Vector Layer</strong> (for shapefiles).</p></li>
+<li><p>Make sure the data contains geographic coordinates (latitude and longitude) for proper georeferencing.</p></li>
+</ul>
+<p><strong>Load Raster Data:</strong></p>
+<p>To add raster files (e.g.&nbsp;NDVI from UAVs or satellite imagery):</p>
+<ul>
+<li><p>Go to <strong>Layer → Add Raster Layer</strong> and select your raster file (e.g.&nbsp;GeoTIFF format).</p></li>
+<li><p>These layers can be overlaid with point data or other raster layers for spatial comparison.</p></li>
+</ul>
+<p><strong>2. Using interpolation methods (kriging, IDW) to create continuous maps</strong></p>
+<p>Interpolation helps convert scattered point data into continuous surface maps for spatial analysis.</p>
+<p><strong>Kriging:</strong></p>
+<ul>
+<li><p>A geostatistical method that considers spatial correlation between data points</p></li>
+<li><p>Kriging is not available in the QGIS core menus: run it from the Processing Toolbox with the SAGA or GRASS providers (e.g.&nbsp;ordinary kriging), or install a plugin such as Smart-Map.</p></li>
+<li><p>Select the point layer and the field with measurement values (e.g.&nbsp;pH, moisture).</p></li>
+<li><p>Set resolution and extent → Click <strong>Run</strong> to generate the interpolated surface.</p></li>
+</ul>
+<p><strong>IDW (Inverse Distance Weighting):</strong></p>
+<ul>
+<li><p>Assigns more influence on nearby points.</p></li>
+<li><p>Go to Processing Toolbox → Interpolation → IDW interpolation.</p></li>
+<li><p>Choose the appropriate field and define the output raster parameters.</p></li>
+</ul>
+<p><strong>3. Combining NDVI from UAVs and soil moisture from ground sensors</strong></p>
+<p><strong>Import Both Layers:</strong> NDVI typically as raster; soil moisture as point data.</p>
+<p><strong>Spatial Join:</strong></p>
+<ul>
+<li><p>Link point and raster data by location to assess relationships.</p></li>
+<li><p>Go to Processing Toolbox → Raster analysis → Sample raster values.</p></li>
+<li><p>Select the moisture points as the input layer and the NDVI raster as the raster layer; the NDVI value under each point is added to the attribute table.</p></li>
+</ul>
+<p><strong>Analysing the Combined Data:</strong></p>
+<ul>
+<li><p>Identify patterns such as low NDVI in low-moisture zones.</p></li>
+<li><p>Use symbology and layer transparency to create meaningful overlays.</p></li>
+</ul>
+<p><strong>Creating a Composite Map:</strong></p>
+<ul>
+<li><p>Use the <strong>Layer Styling</strong> panel to control visibility and colour ramps.</p></li>
+<li><p>Export maps as images or PDFs for reporting and presentations.</p></li>
+</ul>
+<p><strong>4. Advanced analysis in QGIS</strong></p>
+<p><strong>Raster Calculations:</strong></p>
+<ul>
+<li><p>Combine layers using <strong>Raster → Raster Calculator</strong>.</p></li>
+<li><p>Example: (normalised NDVI × 0.6) + (normalised moisture × 0.4) to create a simple vegetation–moisture index (both layers rescaled to 0–1 first).</p></li>
+<li><p>Apply conditional thresholds to highlight problem areas (e.g.&nbsp;drought stress).</p></li>
+</ul>
+<p><strong>Hotspot Analysis:</strong></p>
+<ul>
+<li><p>Identify critical areas with poor soil-vegetation status using cluster analysis or manually flagged zones.</p></li>
+<li><p>Useful for targeting interventions or monitoring degradation.</p></li>
+</ul>
+<p><strong>5. Time-series analysis in QGIS</strong></p>
+<p><strong>Load Temporal Raster Data:</strong></p>
+<ul>
+<li><p>Import multiple Sentinel-2 NDVI or moisture images (different dates).</p></li>
+<li><p>Use the Copernicus Data Space Ecosystem or USGS EarthExplorer to download imagery.</p></li>
+</ul>
+<p><strong>Activate the Temporal Controller:</strong></p>
+<ul>
+<li><p>Go to <strong>View → Panels → Temporal Controller</strong>.</p></li>
+<li><p>Enable and configure time properties for your raster layers.</p></li>
+</ul>
+<p><strong>Animate or Compare Time Steps:</strong></p>
+<ul>
+<li><p>Create animated sequences to observe changes across seasons or years.</p></li>
+<li><p>Useful for monitoring vegetation cycles, drought impacts, or recovery trends.</p></li>
+</ul>
+<p><strong>Apply Raster Calculations Over Time:</strong></p>
+<ul>
+<li><p>Compute NDVI differences between dates (e.g.&nbsp;NDVI_June - NDVI_April).</p></li>
+<li><p>Highlight changes in vegetation greenness or moisture content.</p></li>
+</ul>
+<p><strong>Generate Time-Series Graphs:</strong></p>
+<ul>
+<li><p>Use the DataPlotly plugin or the Temporal/Spectral Profile Tool plugin.</p></li>
+<li><p>Extract pixel trends from key zones or sample points.</p></li>
+<li><p>Export results as CSV or PNG graphs.</p></li>
+</ul>
+<p><strong>📖 Further resources and training</strong></p>
+<ul>
+<li><strong>QGIS Training Manual</strong>:</li>
+</ul>
+<p><a href="https://docs.qgis.org/latest/en/docs/training_manual/" class="uri">https://docs.qgis.org/latest/en/docs/training_manual/</a>.</p>
+<ul>
+<li>Plugins to explore: DataPlotly, Semi-Automatic Classification Plugin (SCP) and GEE Timeseries Explorer.</li>
+</ul>
+<p><strong>🔑 Key takeaways</strong></p>
+<ul>
+<li><p>QGIS provides powerful tools for visualising and analysing soil and environmental data.</p></li>
+<li><p>Interpolation methods like Kriging and IDW help generate continuous surfaces from sparse measurements.</p></li>
+<li><p>Combining drone (NDVI) and in-situ sensor data offers enhanced insights into vegetation and soil dynamics.</p></li>
+<li><p>Time-series capabilities support long-term monitoring and early warning.</p></li>
+<li><p>With free plugins and community resources, QGIS is a flexible and scalable platform for digital soil monitoring and spatial decision-making.</p></li>
+</ul>
+<p><strong>Summary</strong></p>
+<p>By combining data integration, predictive algorithms, and GIS-based spatial analysis, modelling enables a comprehensive understanding of soil dynamics. These tools not only enhance scientific research but also empower non-experts—like farmers, technicians, and policy-makers—to make <strong>data-driven decisions</strong> for improving soil sustainability and agricultural productivity.</p>
+</section>
+<section id="guided-exercise-mapping-soil-moisture-and-ndvi-together" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="guided-exercise-mapping-soil-moisture-and-ndvi-together">Guided exercise: mapping soil moisture and NDVI together</h3>
+<ul>
+<li><p><strong>Step 1:</strong> load UAV NDVI raster and ground moisture sensor data in QGIS.</p></li>
+<li><p><strong>Step 2:</strong> apply <strong>Inverse Distance Weighting (IDW)</strong> to create a moisture map.</p></li>
+<li><p><strong>Step 3:</strong> overlay the two maps to identify problem areas.</p></li>
+<li><p><strong>Step 4 (Quiz for Self-Assessment in Moodle):</strong></p>
+<ul>
+<li><p>Where is soil moisture highest?</p></li>
+<li><p>Why might some areas have low moisture?</p></li>
+<li><p>How do NDVI and soil moisture correlate?</p></li>
+<li><p>What actions would you recommend?</p></li>
+</ul></li>
+</ul>
+</section>
+<section id="fast-navigator" class="level3" data-number="11.4.2">
+<h3 data-number="11.4.2" class="anchored" data-anchor-id="fast-navigator"><span class="header-section-number">11.4.2</span> FaST Navigator</h3>
+<p>FaST Navigator is a free web-based platform developed to assist users in making informed decisions about soil fertility and sustainable fertilisation practices. It is designed to be accessible for non-experts such as farmers, advisors, and land managers, offering visual and data-driven outputs to support agronomic planning.</p>
+<p><strong>📌 Key uses for soil monitoring and fertilisation planning</strong></p>
+<ul>
+<li><p>Generate nutrient recommendations (N, P, K) based on plot-specific data.</p></li>
+<li><p>Estimate environmental risks and nitrogen balances.</p></li>
+<li><p>Compare alternative fertilisation scenarios.</p></li>
+<li><p>Integrate user-provided field data with scientific models.</p></li>
+<li><p>Support sustainable land and nutrient management.</p></li>
+</ul>
+<p><strong>🔗 Getting started with FaST Navigator</strong></p>
+<p><strong>1. Accessing the platform</strong></p>
+<p>FaST Navigator is available online. You can open it in your browser without installation:</p>
+<p>🌐 <a href="http://navigator-dev.teledeteccionysig.es/" class="uri">http://navigator-dev.teledeteccionysig.es/</a></p>
+<p>The interface is multilingual and intuitive, designed to guide users step-by-step through the process.</p>
+<p><img src="images/image107.jpg" class="img-fluid" style="width:95.0%"></p>
+<p>To perform a fertilisation analysis in FaST Navigator, users must first navigate to the “<strong>Nutrients</strong>” tab on the platform. This section allows you to run a nutrient recommendation simulation based on the information provided in the input blocks (crop, soil, plot, and fertilisation data).</p>
+<p><img src="images/image108.png" class="img-fluid" style="width:55.0%"></p>
+<p>Once inside the Nutrients section, the tool follows a structured methodology organised into <strong>four key functional steps</strong>, known as <strong>F1 to F4</strong>. These steps represent increasing levels of data integration and complexity, progressively enhancing the quality and specificity of the recommendations. Here's how each one works:</p>
+<p><strong>F1 – Daily monitoring and indicators</strong></p>
+<p>In this first stage, the platform collects essential daily data to establish the current status of the field. It helps to get a real-time picture of crop and soil conditions. It includes:</p>
+<ul>
+<li><p>Daily nutrient balance.</p></li>
+<li><p>Water balance (hydrological).</p></li>
+<li><p>Fertilisation efficiency indicators.</p></li>
+<li><p>NDVI (Normalised Difference Vegetation Index) based on satellite data.</p></li>
+</ul>
+<p><strong>F2 – Data filtering and specific analysis</strong></p>
+<p>F2 allows you to <strong>filter and refine</strong> the information from F1 to focus on more specific areas or indicators. It narrows down the data to help identify trends or problem zones, so it focuses the analysis on key issues or zones within the plot. It includes:</p>
+<ul>
+<li><p>Daily nutrient and water balances.</p></li>
+<li><p>Fertilisation adjustment tools.</p></li>
+</ul>
+<p><strong>F3 – Framing seasonal trends (core step)</strong></p>
+<p>This is the <strong>most important analytical step</strong> of the platform. Instead of focusing on day-to-day data, F3 moves into a <strong>seasonal perspective</strong> to help users understand medium-term patterns and behaviours, so understanding the full-cycle context to make smarter, more sustainable decisions. It includes:</p>
+<ul>
+<li><p><strong>Seasonal nutrient balance</strong> – identifying cumulative nutrient surpluses or deficits.</p></li>
+<li><p><strong>Advanced fertilisation guidance</strong> – based on full-season needs.</p></li>
+</ul>
+<p><strong>📌 Why F3 matters</strong></p>
+<p>F3 builds a structured framework that explains why certain nutrient or water trends are occurring by connecting crop type, rainfall, soil conditions, and practices. It gives a bigger picture, helping detect:</p>
+<ul>
+<li><p>Risk of soil degradation.</p></li>
+<li><p>Long-term nutrient imbalance.</p></li>
+<li><p>Strategic intervention points.</p></li>
+</ul>
+<p><strong>F4 – Forecast and recommendations</strong></p>
+<p>This final step F4 offers many of the benefits of F3, but with a <strong>reduced data burden</strong>. It is designed for users who have some sensor, lab, or remote data, but not the full range required for a complete F3 analysis. Perfect for farmers or technicians with access to limited digital tools or recent measurements. It provides:</p>
+<ul>
+<li><p>Simplified nutrient recommendations using key available inputs.</p></li>
+<li><p>Practical results adapted to real-life constraints and available resources.</p></li>
+</ul>
+<!-- -->
+<ul>
+<li>Nutrient management recommendations with environmental considerations.</li>
+</ul>
+<p>🔍 <em>In this guide, we will focus especially on step F3 – Framing Seasonal Trends, as it is the most practical and useful for understanding soil behaviour over time and supporting real-world fertilisation planning.</em></p>
+<p><strong>2. Entering your data into FaST Navigator</strong></p>
+<p>To generate a fertiliser recommendation, you’ll be asked to provide data across four input blocks. Each section includes tooltips and predefined values to help users complete the fields even with limited technical background.</p>
+<p><img src="images/image109.png" class="img-fluid" style="width:95.0%"></p>
+<p><strong>🌾 Block 1: Crop information</strong></p>
+<ul>
+<li><p><strong>Crop</strong> (e.g.&nbsp;wheat, corn, legumes).</p></li>
+<li><p><strong>PK strategy</strong>. If you have a soil test, choose from the first three options; if not, choose a maintenance strategy.</p></li>
+</ul>
+<p><img src="images/image110.png" class="img-fluid" style="width:20.0%"></p>
+<ul>
+<li><p><strong>Sufficiency strategy</strong>: apply P and K only when the content given in the soil analysis is below the minimum sufficiency threshold for the soil type considered.</p></li>
+<li><p><strong>Accumulation and maintenance strategy</strong> (minimum fertiliser): add fertiliser to compensate for the P and K exported by the crop, and also progressively increase the soil content to the minimum threshold values, only in case the current content is below the threshold.</p></li>
+<li><p><strong>Accumulation and maintenance strategy</strong> (maximum yield): similar to the previous strategy but, in this case, using the parameters leading to maximum yield.</p></li>
+<li><p><strong>Maintenance strategy</strong>: in case no soil analysis is available, this strategy consists of adding fertilisers to compensate for the P and K exported by the harvestable part of the crop. It is assumed that the user considers that the levels of P and K in the soil are not limiting for the crop yield, this being a "zero balance" approach.</p></li>
+</ul>
+<!-- -->
+<ul>
+<li><p><strong>Expected yield</strong> (kg/ha).</p></li>
+<li><p><strong>Export residue</strong> (%). Percentage of residue removed from the harvest.</p></li>
+<li><p><strong>Percentage of harvest</strong> (%). Percentage of the total harvest retained by the farmer.</p></li>
+<li><p>Coefficient of variation (%): variability of the expected yield (leave the default value).</p></li>
+<li><p><strong>Nutrients</strong> (NPK, %).</p></li>
+</ul>
+<p><img src="images/image111.png" class="img-fluid" style="width:95.0%"></p>
+<p>Default factors that can be modified by the user if he/she is aware of these data.</p>
+<p><strong>🌱 Block 2: Soil data</strong></p>
+<ul>
+<li><p><strong>Soil texture</strong>.</p></li>
+<li><p><strong>Tillage</strong>.</p></li>
+<li><p><strong>Cation exchange capacity</strong> (CEC).</p></li>
+<li><p><strong>Pc</strong> <strong>Method</strong>.</p></li>
+<li><p><strong>Concentration of nutrients in the soil</strong> (initial soil N, final soil N, P, K).</p></li>
+<li><p><strong>pH</strong>.</p></li>
+<li><p><strong>Organic matter content</strong> (OM).</p></li>
+<li><p><strong>Soil depth</strong>.</p></li>
+</ul>
+<p><img src="images/image112.png" class="img-fluid" style="width:95.0%"></p>
+<p>Default factors that the user can modify if they are aware of them. Therefore, and to get the most out of the platform, it is recommended to carry out soil analyses.</p>
+<p><strong>Important: review the units and methodology for obtaining the parameters.</strong></p>
+<div id="fig-example-of-soil-analysis" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-example-of-soil-analysis-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/image113.png" class="img-fluid figure-img" style="width:60.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-example-of-soil-analysis-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;11.1: Example of soil analysis.
+</figcaption>
+</figure>
+</div>
+<p><strong>📍 Block 3: Plot information</strong></p>
+<ul>
+<li><strong>Climate zone</strong>. Select one from the list according to the following map:<img src="images/image114.png" style="width:1.40774in;height:0.28117in"></li>
+</ul>
+<!-- -->
+<ul>
+<li><p>Alpine.</p></li>
+<li><p>Atlantic.</p></li>
+<li><p>Continental.</p></li>
+<li><p>North.</p></li>
+<li><p>South.</p></li>
+</ul>
+<p><img src="images/image115.png" class="img-fluid" style="width:35.0%"></p>
+<ul>
+<li><p><strong>Vulnerability to N</strong>.</p></li>
+<li><p><strong>Water supply</strong> and <strong>type of irrigation</strong>.</p></li>
+<li><p>Irrigation volume (m³/ha or mm) and efficiency (%).</p></li>
+<li><p><strong>Nitrate concentration in water</strong> (ppm).</p></li>
+<li><p>Annual and autumn–winter precipitation (mm).</p></li>
+</ul>
+<p><img src="images/image116.png" class="img-fluid" style="width:95.0%"></p>
+<p>Default factors that can be modified by the user if he/she is aware of these data.</p>
+<p><strong>It is advisable to test your irrigation water for nitrate content.</strong></p>
+<p><strong>💧 Block 4: Fertiliser information</strong></p>
+<ul>
+<li><p><strong>Listings of available fertilisers and price updates</strong>. You can use the default document and then update it to current prices.</p></li>
+<li><p><strong>Selection of fertilisers best suited to the farmer's needs</strong>.</p></li>
+<li><p><strong>Selection of previous fertilisations, mineral and organic.</strong></p>
+<ol type="a">
+<li><p><strong>Yes</strong>: choose fertilisers from the drop-down menu, indicate whether it has been applied in sowing or top-dressing, whether the application is annual or biannual, quantity and price.</p></li>
+<li><p>No: leave blank.</p></li>
+</ol></li>
+</ul>
+<p><img src="images/image117.png" class="img-fluid" style="width:95.0%"></p>
+<p><strong>3. Balance and fertilisation recommendations</strong></p>
+<p>Once all four input blocks are filled, click the “Nutrients” button.</p>
+<p><img src="images/image118.png" class="img-fluid" style="width:40.0%"></p>
+<p>The platform processes your inputs and generates:</p>
+<ul>
+<li><strong>Nutrients balance report</strong>. It is divided into inputs (mineralisation, fixation, irrigation, initial soil, applied fertiliser, recommended fertiliser) and outputs (leaching, absorption, end of soil, denitrification, volatilisation).</li>
+</ul>
+<p><img src="images/image119.png" class="img-fluid" style="width:95.0%"></p>
+<ul>
+<li><strong>Recommended fertilisation</strong>. Best technical-economic combination of fertilisers to be used by the farmer to apply the NPK units resulting from the balance.</li>
+</ul>
+<p><img src="images/image120.png" class="img-fluid" style="width:95.0%"></p>
+<p>When finished, we can generate a PDF output with a summary of our inputs and the results obtained.</p>
+<p><img src="images/image121.png" style="width:3.04187in;height:3.52514in"> <img src="images/image122.png" style="width:3.18898in;height:3.04518in"></p>
+<p><strong>4. Saving and reloading your work</strong></p>
+<p>Once you have completed your fertilisation analysis in FaST Navigator, you can save your work for future use. To do this:</p>
+<ul>
+<li><p>Navigate to the “Save” tab in the main menu.</p></li>
+<li><p>Choose the file format you prefer: JSON or CSV.</p>
+<ul>
+<li><p><strong>JSON</strong>: ideal for reloading the full project with all input details and settings.</p></li>
+<li><p><strong>CSV</strong>: suitable for reviewing and sharing data in spreadsheet format.</p></li>
+</ul></li>
+</ul>
+<p><img src="images/image123.png" class="img-fluid" style="width:55.0%"></p>
+<p>After saving your file, you can return to FaST Navigator at any time and upload your saved project to continue working without starting from scratch.</p>
+<p><img src="images/image124.png" class="img-fluid" style="width:45.0%"></p>
+<p>This feature is especially useful for comparing multiple fertilisation strategies or maintaining a record of different fields and seasons.</p>
+<p>✅ <strong>Tip</strong>: Use clear file names (e.g.&nbsp;"Wheat_Field_Spring2025.json") to easily identify your projects later.</p>
+<p>A short video explaining the FaST Navigator tool (in Spanish, with subtitles in other languages) is available [link to be added].</p>
+<p>FaST Navigator effectively integrates agronomic and environmental data to support fertilisation decisions, providing users with both clear numeric recommendations and intuitive visual outputs. Its guided interface and structured input system make it accessible even to non-experts, enabling a broad range of users—from farmers to advisors—to navigate the tool with ease. Additionally, the ability to compare multiple fertilisation scenarios empowers users to make more informed and sustainable management choices based on their specific field conditions and objectives.</p>
+</section>
+<section id="exercise-designing-a-fertilisation-plan-with-fast-navigator" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="exercise-designing-a-fertilisation-plan-with-fast-navigator">Exercise: designing a fertilisation plan with FaST Navigator</h3>
+<p>In this exercise, you will have to choose a <strong>real use case</strong> (not a fictional example!) from your own work in agriculture, land management, or advisory services to use the <strong>FaST Navigator</strong> platform.</p>
+<p>Using FaST Navigator to assess a <strong>real fertilisation plan</strong> is a valuable exercise. It helps generate field-specific nutrient recommendations, identify risks of nutrient imbalance or inefficiencies, and compare alternative fertilisation strategies over time.</p>
+<p>The main objective of this exercise is to evaluate one field or plot using the FaST Navigator tool, focusing especially on the <strong>F3 – Framing Seasonal Trends step</strong>. This part of the tool helps build a medium-term understanding of soil and crop behaviour, supporting more sustainable fertilisation planning.</p>
+<p>You should <strong>use your own data</strong> (crop, soil, plot, fertilisation) wherever possible. If you don’t have complete data available, you may use a <strong>standard dataset</strong> provided by the instructors.</p>
+<p>To complete the assessment, you will need information from your own records or soil analyses. You may also find that some additional data needs to be collected in order to assess all input blocks properly.</p>
+<p>Once your analysis is complete, you are expected to include a <strong>short interpretation of the results</strong>, discussing the fertilisation recommendations, balance outputs, and possible improvements or concerns identified.</p>
+</section>
+<section id="quiz-modelling-and-digital-tools" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="quiz-modelling-and-digital-tools">Quiz: modelling and digital tools</h3>
+<ol type="1">
+<li><strong>A researcher is analysing soil maps generated from ground sensor data and UAV imagery. What interpolation technique could they use to estimate soil moisture in areas without sensors?</strong></li>
+</ol>
+<p>A) Contour mapping.</p>
+<p>B) Kriging or Inverse Distance Weighting (IDW).</p>
+<p>C) Direct visual analysis of the maps.</p>
+<p>D) Random sampling without spatial modelling.</p>
+<p><strong><em>Correct Answer: B)</em></strong></p>
+<ol start="2" type="1">
+<li><strong>A city is using spatial analysis to identify contamination hotspots in urban soils. What data combination would provide the most accurate insights?</strong></li>
+</ol>
+<p>A) Soil sensor readings and historical pollution records.</p>
+<p>B) NDVI maps alone, since vegetation indicates soil health.</p>
+<p>C) LiDAR elevation models to detect contamination.</p>
+<p>D) Thermal images of roads and buildings.</p>
+<p><strong><em>Correct Answer: A)</em></strong></p>
+<ol start="3" type="1">
+<li><strong>A conservationist is mapping deforestation impact using spatial data. What would indicate a significant environmental threat?</strong></li>
+</ol>
+<p>A) Increasing NDVI and stable land surface temperatures.</p>
+<p>B) Declining forest cover with rising LST and reduced soil moisture.</p>
+<p>C) High vegetation index values across all regions.</p>
+<p>D) Random variations in vegetation cover over short periods.</p>
+<p><strong><em>Correct Answer: B)</em></strong></p>
+<ol start="4" type="1">
+<li><strong>Which data combination is most suitable for assessing soil health during overcast conditions?</strong></li>
+</ol>
+<p>A) NDVI from Sentinel-2 only.</p>
+<p>B) RGB UAV imagery and temperature sensors.</p>
+<p>C) Soil moisture sensors + Sentinel-1 SAR.</p>
+<p>D) NDVI from UAV only.</p>
+<p><strong><em>Correct Answer: C)</em></strong></p>
+<ol start="5" type="1">
+<li><strong>Match the spatial analysis method with its purpose.</strong></li>
+</ol>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 40%">
+<col style="width: 59%">
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Method</strong></th>
+<th><strong>Purpose</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Kriging</td>
+<td>Interpolating values based on spatial correlation</td>
+</tr>
+<tr class="even">
+<td>Inverse Distance Weighting (IDW)</td>
+<td>Estimating values using distance-based weights</td>
+</tr>
+</tbody>
+</table>
+<p><strong><em>Correct Answer: Kriging-Interpolating values...; IDW-Estimating values...</em></strong></p>
+<ol start="6" type="1">
+<li><strong>NDVI rasters from UAVs and Sentinel-2 can be overlaid on sensor data in QGIS.</strong></li>
+</ol>
+<p>A) True</p>
+<p>B) False.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Show answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Correct Answer: A)</p>
+</div>
+</div>
+</div>
+<ol start="7" type="1">
+<li>After interpolation, a zone shows an NDVI value of 0.25 and an interpolated soil moisture of 38%. Based on the thresholds given in Section 7.1.1, does this indicate a drainage problem?</li>
+</ol>
+<p>A) Yes.</p>
+<p>B) No.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Show answer
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Correct Answer: B) No – 38% is within the optimal range for most soils, so the low NDVI should be explained by other causes (crop stage, nutrients, pests or soil compaction).</p>
+</div>
+</div>
+</div>
+<ol start="8" type="1">
+<li><strong>Which model type simulates physical or chemical processes in soil?</strong></li>
+</ol>
+<p>A) Empirical.</p>
+<p>B) Mechanistic.</p>
+<p>C) Random.</p>
+<p>D) Visual.</p>
+<p><strong><em>Correct answer: B)</em></strong></p>
+<ol start="9" type="1">
+<li><strong>Which of these is a machine learning algorithm?</strong></li>
+</ol>
+<p>A) Linear interpolation.</p>
+<p>B) NDVI difference.</p>
+<p>C) Random Forest.</p>
+<p>D) Buffer tool.</p>
+<p><strong><em>Correct answer: C)</em></strong></p>
+<ol start="10" type="1">
+<li><strong>Why is cross-validation important in modelling?</strong></li>
+</ol>
+<p>A) It makes the map prettier.</p>
+<p>B) It removes missing values.</p>
+<p>C) It helps test model accuracy.</p>
+<p>D) It increases resolution.</p>
+<p><strong><em>Correct answer: C)</em></strong></p>
+<p>Which FaST Navigator step analyses seasonal nutrient balances?</p>
+<p>A) F1.</p>
+<p>B) F2.</p>
+<p>C) F3.</p>
+<p>D) F4.</p>
+<p><strong><em>Correct answer: C)</em></strong></p>
+<p>What does FaST Navigator require to generate a fertilisation plan?</p>
+<p>A) Just an NDVI image.</p>
+<p>B) Crop, soil, plot (including climate) and fertiliser data.</p>
+<p>C) GPS coordinates only.</p>
+<p>D) A drone flight.</p>
+<p><strong><em>Correct answer: B)</em></strong></p>
+</section>
+<section id="practical-activity-model-evaluation-basic" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="practical-activity-model-evaluation-basic">Practical activity: model evaluation (basic)</h3>
+<p><strong>Task</strong>: provide a small dataset (CSV) with known values of soil organic carbon and input variables (e.g.&nbsp;NDVI, slope, clay content).</p>
+<p><em>(Excel file Practical Activity - Model Evaluation (Basic)).</em></p>
+<p>Students will:</p>
+<ol type="1">
+<li><p>Use a pre-filled spreadsheet or notebook (Python or Excel)</p></li>
+<li><p>Train a simple regression or Random Forest model</p></li>
+<li><p>Calculate R² and RMSE</p></li>
+<li><p>Submit metrics and 3-line interpretation</p></li>
+</ol>
+<p><strong>Questions</strong>:</p>
+<ol type="1">
+<li><strong>Which of the following is part of a model training workflow?</strong></li>
+</ol>
+<p>A) Changing coordinate systems.</p>
+<p>B) Joining shapefiles.</p>
+<p>C) Splitting data into training and test sets.</p>
+<p>D) Exporting NDVI images.</p>
+<p><strong><em>Correct answer: C)</em></strong></p>
+<ol start="2" type="1">
+<li><strong>What does R² (R-squared) indicate?</strong></li>
+</ol>
+<p>A) The speed of interpolation.</p>
+<p>B) The amount of noise in a CSV.</p>
+<p>C) The percent of variance explained by a model.</p>
+<p>D) The distance between GPS points.</p>
+<p><strong><em>Correct answer: C)</em></strong></p>
+<ol start="3" type="1">
+<li><strong>Which method is used to combine raster layers mathematically?</strong></li>
+</ol>
+<p>A) Map Algebra.</p>
+<p>B) Raster Export.</p>
+<p>C) Vector Join.</p>
+<p>D) Image Clipping.</p>
+<p><strong><em>Correct answer: A)</em></strong></p>
+<ol start="4" type="1">
+<li><strong>In spatial interpolation, what does IDW stand for?</strong></li>
+</ol>
+<p>A) Internal Data Width.</p>
+<p>B) Inverse Distance Weighting.</p>
+<p>C) Interpolated Digital Wetness.</p>
+<p>D) Input Data Workflow.</p>
+<p><strong><em>Correct answer: B)</em></strong></p>
+</section>
+<section id="practical-activity-creating-a-suitability-map" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="practical-activity-creating-a-suitability-map">Practical activity: creating a suitability map</h3>
+<p><strong>Task</strong>: provide a raster slope map, a raster organic matter map and raster rainfall map.</p>
+<p>Students will identify zones suitable for wheat cultivation:</p>
+<ol type="1">
+<li><p>Normalise rasters (scale to 0–1)</p></li>
+<li><p>Use the Raster Calculator to apply weights (e.g.&nbsp;0.5 × slope score + 0.3 × rainfall score + 0.2 × OM score, with the slope score inverted so that gentle slopes score high).</p></li>
+<li><p>Style output and export as PDF</p></li>
+<li><p>Submit the map and a 100-word interpretation</p></li>
+</ol>
+<p><strong>Questions</strong>:</p>
+<ol type="1">
+<li><strong>What is the purpose of normalising rasters in the suitability map exercise?</strong></li>
+</ol>
+<p>A) To increase the resolution of the rasters.</p>
+<p>B) To remove unnecessary data from the rasters.</p>
+<p>C) To scale raster values to a range of 0–1 for comparability.</p>
+<p>D) To convert all raster values to the same unit of measurement.</p>
+<p><strong><em>Correct answer: C)</em></strong></p>
+<ol start="2" type="1">
+<li><strong>Which tool in QGIS is used to combine normalised rasters with weights to create a suitability map?</strong></li>
+</ol>
+<p>A) Reproject Layer.</p>
+<p>B) Raster Calculator.</p>
+<p>C) Hillshade Analysis.</p>
+<p>D) Clip Raster by Mask Layer.</p>
+<p><strong><em>Correct answer: B)</em></strong></p>
+<ol start="3" type="1">
+<li><strong>Why is it important to export the final suitability map as a PDF?</strong></li>
+</ol>
+<p>A) To reduce the file size of the raster data.</p>
+<p>B) To provide a high-quality, shareable output for interpretation.</p>
+<p>C) To make the map editable in other GIS software.</p>
+<p>D) To ensure the map is georeferenced.</p>
+<p><strong><em>Correct answer: B)</em></strong></p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/Agrisat\.github\.io\/nbsoil-ssh-book\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./ch10-spatial-and-temporal-analysi.html" class="pagination-link" aria-label="Spatial and temporal analysis">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Spatial and temporal analysis</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./ch12-case-study-monitoring-land-d.html" class="pagination-link" aria-label="Case study: monitoring land degradation in a deforested area (Sentinel-2, QGIS and Google Earth Pro)">
+        <span class="nav-page-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Case study: monitoring land degradation in a deforested area (Sentinel-2, QGIS and Google Earth Pro)</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Pareja-Serrano, Elena; Spiralski, Marcin; Kubiak, Katarzyna; De Petris, Samuele; Corrado Borgogno, Enrico; Wawer, Rafal; Olivas del Rey, Almudena; Latorre Pastor, Guayente; Coblinski, Joao / NBSOIL consortium · Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/Agrisat/nbsoil-ssh-book/edit/main/ch11-modelling-and-digital-tools.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/Agrisat/nbsoil-ssh-book/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p>Funded by the European Union (Horizon Europe)</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
